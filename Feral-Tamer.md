@@ -1,0 +1,21 @@
+# FERAL TAMER - HELP DOCUMENTATION
+
+Feral Tamer adds two key mechanics - Conversion / Research (an alternative to catching) and Menu-Based Evolution (for handling larger and more branching evolution methods). These are loose adaptations of how these function in the Digimon Story games. This page goes through installation, settings and usage methods.
+## INSTALLATION
+* Add the Plugin to your Essentials install in the traditional method, merging the relevant folders. The Plugin consists of three Folders, \Graphics, \Plugins and \PBS. \Graphics and \Plugins are required, \PBS is optional. 
+  * \PBS consists of two files: 
+    1. an example Pokemon.txt PBS to show how to implement branching evolutions and demo them in a default Essentials project. 
+    1. ribbons_feralsuite.txt, which features a single new ribbon as a default handler for Ninjask (as you can go back and forth freely under ideal circumstances and generate infinite Shedinjas, the ribbon method is used by default to designate Pokemon who have previously Shed their Shell).
+  * \Graphics contains the various UI elements necessary to handle both methods.
+    1. \Icons\ features visual icons used in text, primarily in the Evolution method as the default shorthands for evolution method detail rendering.
+    1. \UI\pluginFeralTamer\ features the various visual elements used by both the Conversion and Evolution menus.
+  * \Plugins\[FT06]Feral Tamer\ features the plugin files. Of note while installing:
+    1. 01_Setup contains the setup values for both research and evolution. Greater descriptions below.
+       * The bottom of this file also contains four additional pieces: the two Party Menu handlers for Evolution and Devolution options, the Pause Menu Conversion Menu handler and a simple 'rewrite' / nullification of pbEvolutionCheck to prevent traditional evolution from occurring after battle etc. Remove any of these elements to not use the associated function.
+    1. 02_EvolutionHandler contains a long method that takes each required evolution handler and adds both a simple unified check and a description of the evolution method that can be read by the menu. This is in one long command that has two passes - pass 0 (can this Pokemon evolve?) and pass 1 (the description of the evolution method involved).
+    1. 06_optional_convert_battlecode is the function that adds conversion/research checks to battle, which requires rewriting the code for those sections of battle. It has been streamlined as much as possible, but obviously any other code that modifies these sections of combat will be in conflict here. As a result, this file is optional - it contains clearly marked what lines are changed, and where to merge them in compatible code from other plugins. Conversely, if you do not want to use Conversion/Research at all, remove this file to prevent the combat research triggers from firing.
+* Once installed, add the following script call to the intro of your game - this initialises the necessary methods and sets them to their defaults. If adding to an existing save, make sure this autoruns on the map you're loading before accessing any menus etc, as uninitialized constants can break things. Yes, if you receive a popup error that says $PokemonGlobal.convertarray is nil, it's because you haven't done this!
+  * script: `ftInitTamer`
+  * If using Feral Terminal also, this will also be done in the standard `ftGameStart` call required for that plugin, you don't have to do both. This specific step is only required if using Feral Tamer as a standalone plugin.
+## CONVERSION / RESEARCH
+## EVOLUTION MENU
