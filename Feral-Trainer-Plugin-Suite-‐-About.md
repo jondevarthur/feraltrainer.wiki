@@ -23,7 +23,7 @@ _Expands terrain tags by introducing a number of new terrain tag functions inclu
 **FERAL TOOLS**
 <img width="24" height="32" alt="bagPocket8" src="https://github.com/user-attachments/assets/a2324aa7-bf72-4496-b8e7-35c75db671ef" />
 
-_Adds environmental interactors in the form of tools to expand dungeon and general exploration functions, as well as additional Terrain Tags to support new functions those tools interact with. Includes (but not limited to) HM Replacers, Gathering Tools, Disguise Kits, Room Resets, and Terrain Manipulators. Many are upgradable to expand functions mid-game._
+_Adds environmental interactors in the form of tools to expand dungeon and general exploration functions, as well as additional Terrain Tags to support new functions those tools interact with. Includes (but not limited to) HM Replacers, Gathering Tools, Disguise Kits, Room Resets, Event Activators and Terrain Manipulators. Many are upgradable to expand functions mid-game._
 * Initial Release: 1.0 (Ruby) - Release Date TBD, est. Oct 2026
 
 **FERAL TRADES**
