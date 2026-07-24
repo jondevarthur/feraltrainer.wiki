@@ -1,1 +1,48 @@
-Welcome to the feraltrainer wiki!
+<div style="text-align: center;"><img 
+    style="display: block; 
+           margin-left: auto;
+           margin-right: auto;
+           width="511" 
+height="364" alt="FERAL TRAINER" src="https://github.com/user-attachments/assets/51045292-cbc0-4175-a20b-2e8d54e6806b" /></div>
+Feral Trainer is a comprehensive but modular set of Plugins for Pokemon Essentials v21.1 that add a number of RPG-friendly gameplay functions.
+
+***
+
+**FERAL TERMINAL**
+<img width="24" height="32" alt="bagPocket4" src="https://github.com/user-attachments/assets/4ff6568d-31a0-4248-bcd9-3300075490f7" />
+
+_Required install - manages the other Feral Trainer plugins and adds the required adjustments to save data added by FT. Does not inherently add new functions but adds some methods and scripts used across multiple other Feral Trainer plugins._
+
+**FERAL TERRAIN**
+<img width="26" height="32" alt="bagPocket7" src="https://github.com/user-attachments/assets/381508e3-9c3d-45a3-9966-9845eb678f6d" />
+
+_Expands terrain tags by introducing a number of new terrain tag functions including (but not limited to) Forced Movement, Splashes, Sinking (Marshes), Terrain Damage, Terrain-Handled Whirlpools, Pits and Ladders._
+
+**FERAL TOOLS**
+<img width="24" height="32" alt="bagPocket8" src="https://github.com/user-attachments/assets/a2324aa7-bf72-4496-b8e7-35c75db671ef" />
+
+_Adds environmental interactors in the form of tools to expand dungeon and general exploration functions, as well as additional Terrain Tags to support new functions those tools interact with. Includes (but not limited to) HM Replacers, Gathering Tools, Disguise Kits, Room Resets, and Terrain Manipulators. Many are upgradable to expand functions mid-game._
+
+**FERAL TRADES**
+<img width="22" height="32" alt="bagPocket1" src="https://github.com/user-attachments/assets/4851fdc7-abc8-4945-8739-b01e62a0cc27" />
+
+_Adds a multi-discipline 'blind' crafting system in the style of Star Ocean: The Second Story. Implements three varieties of crafting - Single Item (e.g. Crafting Clay for Crafting), Single Chosen Item (any metal for Metalwork) and Multiple Chosen Item (combining two metals for Blacksmithing)._
+
+**FERAL TRANSIT**
+<img width="22" height="32" alt="bagPocket5" src="https://github.com/user-attachments/assets/8579e901-16f2-4340-aa7f-cf183bd87a29" />
+
+_A menu-maker disguised as a build-your-own-Fly alternative. Intended to build the menus used when taking Ferries and Taxis, but robust enough to create Starter Selections, Wardrobes and other simple visual menus._
+
+**FERAL TALENTS**
+<img width="24" height="32" alt="bagPocket6" src="https://github.com/user-attachments/assets/03ccb1d5-3dd9-4a45-825c-d2afde5384fb" />
+
+_A Trainer Card alternative built around adding additional stats and information to the game, with integrated Badge views, tool upgrade information, trade skill level summaries and info panels. Designed to handle the FT suite data primarily but easily modified to add whatever info you like._
+
+**FERAL TAMER**
+<img width="22" height="32" alt="bagPocket3" src="https://github.com/user-attachments/assets/03cba88a-4431-47dd-9bac-6aa739ff3bf2" />
+
+_Adds adaptations of the Convert/Research function and Evolution Menus from the Digimon Story games to PE. Does not require Feral Terminal._
+
+***
+
+_AI USE DISCLOSURE: No AI was used in the creation of this plugin suite; the code is an absolute mess that looks like a beginner wrote it because I am an absolute mess who learned Ruby by making this suite. I might actually be able to fix any bugs because I bothered to know how it works._
