@@ -18,4 +18,7 @@ Feral Tamer adds two key mechanics - Conversion / Research (an alternative to ca
   * script: `ftInitTamer`
   * If using Feral Terminal also, this will also be done in the standard `ftGameStart` call required for that plugin, you don't have to do both. This specific step is only required if using Feral Tamer as a standalone plugin.
 ## CONVERSION / RESEARCH
+This section will primarily cover the features and settings related to the Conversion/Research function.
+### SETTING UP
+### USING IT IN GAME
 ## EVOLUTION MENU
