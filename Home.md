@@ -48,7 +48,7 @@ _A Trainer Card alternative built around adding additional stats and information
 <img width="22" height="32" alt="bagPocket3" src="https://github.com/user-attachments/assets/03cba88a-4431-47dd-9bac-6aa739ff3bf2" />
 
 _Adds adaptations of the Convert/Research function and Evolution Menus from the Digimon Story games to PE. Does not require Feral Terminal._
-* Latest Release: 1.0 (Sun) - [Documentation, Help and Installation Info](https://github.com/jduc005/feraltrainer/wiki/Feral-Tamer)
+* Latest Release: 1.0 (Sun) - [Documentation, Help and Installation Info](https://github.com/jduc005/feraltrainer/wiki/Feral-Tamer) / [Setup File Detailed Instructions](https://github.com/jduc005/feraltrainer/wiki/Feral-Tamer_Setup-File)
 
 ***
 
