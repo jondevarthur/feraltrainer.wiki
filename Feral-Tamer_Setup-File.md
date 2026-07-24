@@ -1,0 +1,1 @@
+This page goes in depth on the various options available in the Feral Tamer Setup File.
