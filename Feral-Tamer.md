@@ -22,7 +22,7 @@ This section will primarily cover the features and settings related to the Conve
 ### SETTING UP
 Setup is done primarily via the 01_setup file within the plugin folder. Essential settings are described within that file. 
 ### USING IT IN GAME
-Use in-game is automatic. If you do not see the conversion menu or the in-battle notification, please revisit the installation instructions above.
+Use in-game is largely automatic. If you do not see the conversion menu or the in-battle notification, please revisit the installation instructions above and check the troubleshooting section below. Please note the conversion menu, by default, will only show if at least one Pokemon is available to be converted.
 ### TROUBLESHOOTING
 * If you do not see the notification in-battle, you likely have a conflict with another plugin that modifies the necessary sections of the battle code. Please see the contents of the file 06_optional_convert_battlecode for more.
 * If you do not see the conversion menu option, you either have nothing to convert (working as intended) or your Pause Menu has been heavily modified to use different menu handlers. Please see the documentation for your menu plugin(s) in that instance.
