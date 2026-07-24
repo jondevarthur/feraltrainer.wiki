@@ -4,7 +4,7 @@ Feral Tamer adds two key mechanics - Conversion / Research (an alternative to ca
 ## INSTALLATION
 * Add the Plugin to your Essentials install in the traditional method, merging the relevant folders. The Plugin consists of three Folders, \Graphics, \Plugins and \PBS. \Graphics and \Plugins are required, \PBS is optional. 
   * \PBS consists of two files: 
-    1. an example Pokemon.txt PBS to show how to implement branching evolutions and demo them in a default Essentials project. 
+    1. an example edited Pokemon.txt PBS to show how to implement branching evolutions and demo them in a default Essentials project. 
     1. ribbons_feralsuite.txt, which features a single new ribbon as a default handler for Ninjask (as you can go back and forth freely under ideal circumstances and generate infinite Shedinjas, the ribbon method is used by default to designate Pokemon who have previously Shed their Shell).
   * \Graphics contains the various UI elements necessary to handle both methods.
     1. \Icons\ features visual icons used in text, primarily in the Evolution method as the default shorthands for evolution method detail rendering.
