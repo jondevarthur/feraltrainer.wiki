@@ -18,6 +18,7 @@ Feral Tamer adds two key mechanics - Conversion / Research (an alternative to ca
   * script: `ftInitTamer`
   * If using Feral Terminal also, this will also be done in the standard `ftGameStart` call required for that plugin, you don't have to do both. This specific step is only required if using Feral Tamer as a standalone plugin.
 ## CONVERSION / RESEARCH
+<img width="1028" height="416" alt="pkmnResearch" src="https://github.com/user-attachments/assets/64012ef8-4d54-491b-abc1-b48ccafe4222" />
 This section will primarily cover the features and settings related to the Conversion/Research function.
 ### SETTING UP
 Setup is done primarily via the 01_setup file within the plugin folder. Essential settings are described within that file. 
@@ -39,3 +40,4 @@ Research is obtained at the start of Battle, matching the Digimon Story games. I
 `ftDebugTamerRateMax` - one last debug feature, but only if you encounter a bug I haven't managed to iron out. In the rare event a Pokemon's conversion level somehow ends up greater than 200%, this will check the array and pull them back down to earth. 
 
 ## EVOLUTION MENU
+<img width="1028" height="416" alt="pkmnEvo" src="https://github.com/user-attachments/assets/0fe0762b-eaa3-42a1-badf-499f00eeddbb" />
