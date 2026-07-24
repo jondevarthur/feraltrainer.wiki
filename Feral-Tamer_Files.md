@@ -1,1 +1,1 @@
-This page goes over the various files installed by Feral Tamer by default.
+This page goes over the various files installed and used by Feral Tamer by default.
