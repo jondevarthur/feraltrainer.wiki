@@ -28,4 +28,14 @@ Research is obtained at the start of Battle, matching the Digimon Story games. I
 * If you do not see the notification in-battle, you likely have a conflict with another plugin that modifies the necessary sections of the battle code. Please see the contents of the file 06_optional_convert_battlecode for more.
 * If you do not see the conversion menu option, you either have nothing to convert (working as intended) or your Pause Menu has been heavily modified to use different menu handlers. Please see the documentation for your menu plugin(s) in that instance.
 * If you receive a crash that specifies $PokemonGlobal.convertarray.length (or similar) is nil, you have not initialised the plugin. Please run either ftInitTamer (or, if using Feral Terminal, ftGameStart).
+### COMMANDS
+`ftInitTamer` - initialises the Conversion data. Do not run after the player has begun research, as this will wipe all data.<br>
+`ftFeralTamerConvertMenu_Call` - used as part of calling the Conversion Menu. See the Menu Handler in 01_Setup for the safe way to do this.<br>
+`ftTamerConvertManualAdd(:mon,rate,form,shiny?)` - adds a specific combination of Pokemon and Form to the player's data; e.g. (:KIRLIA,200,0,true) will add a fully researched shiny Kirlia to the player's data, (:SHELLOS,80,1,false) will add a non-shiny, 80% researched East Sea Shellos.<br>
+`ftTamerConvertManualClear(:mon,form)` - removes a specific combination of Pokemon and Form from the player's research.<br>
+`ftTamerDebugClearConvertArray` - completely wipes the player's research. Don't use this unless absolutely necessary, it's meant for debug purposes only!<br>
+`ftTamerDebugPrintConvertArray` - prints the player's data into a message box; use only for debug purposes.<br>
+`ftDebugCheckPokemonLevels` - also for debugging; used to quickly check the expected levels after conversion.<br>
+`ftDebugTamerRateMax` - one last debug feature, but only if you encounter a bug I haven't managed to iron out. In the rare event a Pokemon's conversion level somehow ends up greater than 200%, this will check the array and pull them back down to earth. 
+
 ## EVOLUTION MENU
