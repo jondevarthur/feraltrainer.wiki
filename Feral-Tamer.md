@@ -20,5 +20,11 @@ Feral Tamer adds two key mechanics - Conversion / Research (an alternative to ca
 ## CONVERSION / RESEARCH
 This section will primarily cover the features and settings related to the Conversion/Research function.
 ### SETTING UP
+Setup is done primarily via the 01_setup file within the plugin folder. Essential settings are described within that file. 
 ### USING IT IN GAME
+Use in-game is automatic. If you do not see the conversion menu or the in-battle notification, please revisit the installation instructions above.
+### TROUBLESHOOTING
+* If you do not see the notification in-battle, you likely have a conflict with another plugin that modifies the necessary sections of the battle code. Please see the contents of the file 06_optional_convert_battlecode for more.
+* If you do not see the conversion menu option, you either have nothing to convert (working as intended) or your Pause Menu has been heavily modified to use different menu handlers. Please see the documentation for your menu plugin(s) in that instance.
+* If you receive a crash that specifies $PokemonGlobal.convertarray.length (or similar) is nil, you have not initialised the plugin. Please run either ftInitTamer (or, if using Feral Terminal, ftGameStart).
 ## EVOLUTION MENU
