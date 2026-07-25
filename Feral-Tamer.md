@@ -32,6 +32,7 @@ Research is obtained at the start of Battle, matching the Digimon Story games. I
 * Set: each form encountered is recorded individually and appears as a discrete entity in the list.
 <br>
 **SHINIES** - if you encounter a Shiny, your conversion data stays shiny until you convert that Pokemon. I.e. if you encounter a Shiny Pikachu at 20% rate, when you reach 100% your data will still be shiny. After converting that 100% Pikachu, the record is wiped from your data and Pikachus converted will not be shiny again until you encounter another.
+<br>
 ### TROUBLESHOOTING
 * If you do not see the notification in-battle, you likely have a conflict with another plugin that modifies the necessary sections of the battle code. Please see the contents of the file 06_optional_convert_battlecode for more.
 * If you do not see the conversion menu option, you either have nothing to convert (working as intended) or your Pause Menu has been heavily modified to use different menu handlers. Please see the documentation for your menu plugin(s) in that instance.
