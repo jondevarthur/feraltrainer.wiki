@@ -23,7 +23,7 @@ Feral Tamer adds two key mechanics - Conversion / Research (an alternative to ca
 
 This section will primarily cover the features and settings related to the Conversion/Research function.
 ### SETTING UP
-Setup is done primarily via the 01_setup file within the plugin folder. Essential settings are described within that file. Important settings are for when to add research data, how to handle Pokeballs, Form handling, Held Item rates and how to handle the Pokemon's level on generation. 
+Setup is done primarily via the 01_setup file within the plugin folder. Essential settings are described within that file. Important settings are for when to add research data, how to handle Pokeballs, Form handling, Held Item rates and how to handle the Pokemon's level on generation. A full breakdown of the setup file is available here: [Setup File Documentation](https://github.com/jduc005/feraltrainer/wiki/Feral-Tamer_Setup-File)
 ### USING IT IN GAME
 Use in-game is largely automatic. If you do not see the conversion menu or the in-battle notification, please revisit the installation instructions above and check the troubleshooting section below. Please note the conversion menu, by default, will only show if at least one Pokemon is available to be converted.<br>
 Research is obtained at the start of Battle, matching the Digimon Story games. It is not lost when fleeing etc; options are not provided to modify this.<br>
