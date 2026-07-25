@@ -17,6 +17,7 @@ This is the base rate of learning - by default, with no other modifiers, when en
 **CONVERT RATE - MODIFIER VARIABLE** - `CONVERTRATE_MODIFIER_VARIABLE`<br>
 This is an array that contains two values: `[state,id]`<br>
 * If state is `true`, then the game variable #`id` will be checked each time standard research occurs in battle. The value of this game variable will then be added to the base rate - basically, if you want, you can modify the research rate at any time. You can therefore use this to e.g. make Legendaries instantly be max conversion rates. If state is `false`, this check will not occur. This setting cannot be changed in game; state is only used here to avoid the placeholder id causing havoc if you don't set it to a safe value.<br>
+
 This value is added to the Base Rate as a simple calculation, so negatives can also be used - `CONVERTRATE_BASE` + game variable data, so 20 + 10 = 30, and 20 + -10 = 10.<br>
 **CONVERT RATE MODIFIER FLAGS** - `CONVERTRATE_MODIFIER_FLAGS` and  **CONVERT RATE MODIFIER RATES** - `CONVERTRATE_MODIFIER_RATES`<br>
 These are two paired arrays - each index of `_FLAGS` corresponds to the same index in `_RATES`, i.e. [1,2,3,4] = [a,b,c,d].<br>
