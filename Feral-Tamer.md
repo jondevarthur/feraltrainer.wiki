@@ -28,7 +28,7 @@ Setup is done primarily via the 01_setup file within the plugin folder. Essentia
 Use in-game is largely automatic. If you do not see the conversion menu or the in-battle notification, please revisit the installation instructions above and check the troubleshooting section below. Please note the conversion menu, by default, will only show if at least one Pokemon is available to be converted.<br>
 Research is obtained at the start of Battle, matching the Digimon Story games. It is not lost when fleeing etc; options are not provided to modify this.<br>
 **FORMS** - forms are handled in two ways:
-* Random: recorded form is ignored and the form is assigned manually when the Pokemon is converted from data. The list of possible forms is set in the setup file.
+* Random: recorded form is ignored and the form is assigned manually when the Pokemon is converted from data. The list of possible forms is set in the setup file (i.e. no accidentally giving the player Eternal Flower Floette!).
 * Set: each form encountered is recorded individually and appears as a discrete entity in the list.<br>
 
 **SHINIES** - if you encounter a Shiny, your conversion data stays shiny until you convert that Pokemon. I.e. if you encounter a Shiny Pikachu at 20% rate, when you reach 100% your data will still be shiny. After converting that 100% Pikachu, the record is wiped from your data and Pikachus converted will not be shiny again until you encounter another.<br>
