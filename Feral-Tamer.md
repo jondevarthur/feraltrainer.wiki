@@ -9,7 +9,7 @@ Feral Tamer adds two key mechanics - Conversion / Research (an alternative to ca
   * \Graphics contains the various UI elements necessary to handle both methods.
     1. \Icons\ features visual icons used in text, primarily in the Evolution method as the default shorthands for evolution method detail rendering.
     1. \UI\pluginFeralTamer\ features the various visual elements used by both the Conversion and Evolution menus.
-  * \Plugins\[FT06]Feral Tamer\ features the plugin files. Of note while installing:
+  * \Plugins\ [FT06]Feral Tamer\ features the plugin files. Of note while installing:
     1. 01_Setup contains the setup values for both research and evolution. [Full Documentation for this file is available](https://github.com/jduc005/feraltrainer/wiki/Feral-Tamer_Setup-File).
        * The bottom of this file also contains four additional pieces: the two Party Menu handlers for Evolution and Devolution options, the Pause Menu Conversion Menu handler and a simple 'rewrite' / nullification of pbEvolutionCheck to prevent traditional evolution from occurring after battle etc. Remove any of these elements to not use the associated function.
     1. 02_EvolutionHandler contains a long method that takes each required evolution handler and adds both a simple unified check and a description of the evolution method that can be read by the menu. This is in one long command that has two passes - pass 0 (can this Pokemon evolve?) and pass 1 (the description of the evolution method involved). As a result, once you understand what you're looking at, it's very easy to add new Evolution methods as long as they use the data made available to this method.
