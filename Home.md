@@ -1,9 +1,5 @@
 <div style="text-align: center;"><img 
-    style="display: block; 
-           margin-left: auto;
-           margin-right: auto;
-           width="511" 
-height="364" alt="FERAL TRAINER" src="https://github.com/user-attachments/assets/51045292-cbc0-4175-a20b-2e8d54e6806b" /></div>
+    alt="FERAL TRAINER" src="https://github.com/user-attachments/assets/51045292-cbc0-4175-a20b-2e8d54e6806b" /></div>
 Feral Trainer is a comprehensive but modular set of Plugins for Pokemon Essentials v21.1 that add a number of RPG-friendly gameplay functions.
 
 ***
