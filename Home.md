@@ -40,7 +40,7 @@ _A menu-maker disguised as a build-your-own-Fly alternative. Intended to build t
 _A Trainer Card alternative built around adding additional stats and information to the game, with integrated Badge views, tool upgrade information, trade skill level summaries and info panels. Designed to handle the FT suite data primarily but easily modified to add whatever info you like._
 * Initial Release: 1.0 (X) - Release Date TBD, est. Sept/Oct 2026
 
-**FERAL TAMER**
+**FERAL TAMER (Standalone)**
 <img width="22" height="32" alt="bagPocket3" src="https://github.com/user-attachments/assets/03cba88a-4431-47dd-9bac-6aa739ff3bf2" />
 
 _Adds adaptations of the Convert/Research function and Evolution Menus from the Digimon Story games to PE. A standalone plugin; Feral Terminal is optional._
