@@ -12,15 +12,15 @@ Redundant files (to be removed in future updates, they remain in case those upda
 * ConvertForm, convertShiny
 
 ## \Graphics\UI\plugin\FeralTamer\
-* Casestats, basestats_shadow, ratebar - graphics used for the various data bars across both menus.
-* Choice 0, choice tech - choice window frames used in place of defaults. These are defined in the setup menu; copy any others that you use here. 
-* Conv_ready, conv_ready_max - displays on the conversion screen to indicate the Pokemon is ready to convert from data. _max is used when the rate is 200%.
-* Convert_bar, convert_bar_full, convert_bar_max - displays behind text and icon in battle at 0, 100% and 200% thresholds respectively. This is a full-screen image that slides in and out from the right. 
-* Convert_bg, devolution_bg - backgrounds used in their respective variants of the evolution animation screen. The evolution menu's standard evolution screen uses the default evolution background located in \Graphics\UI
-* Form, shiny, overlay_lv - used in rendering various bits of information on the conversion screen.
-* Screen_convert
-* Screen_digi_post, screen_digi_post_lower, screen_digi_pre, screen_digi_pre_lower - separate images files are used for the evolution and devolution variations of the evolution menu. These screens are layered in the following order: camera > screen_digi_[type] > screen_digi_[type]_lower > text and graphics > selection menu.
-* Screen_digi - it is technically possible to load into a 'blank' version of the evolution screen (neither evolution nor devolution selected). This is included as a fallback.
+* basestats, basestats_shadow, ratebar - graphics used for the various data bars across both menus.
+* choice 0, choice tech - choice window frames used in place of defaults. These are defined in the setup menu; copy any others that you use here. 
+* conv_ready, conv_ready_max - displays on the conversion screen to indicate the Pokemon is ready to convert from data. _max is used when the rate is 200%.
+* convert_bar, convert_bar_full, convert_bar_max - displays behind text and icon in battle at 0, 100% and 200% thresholds respectively. This is a full-screen image that slides in and out from the right. 
+* convert_bg, devolution_bg - backgrounds used in their respective variants of the evolution animation screen. The evolution menu's standard evolution screen uses the default evolution background located in \Graphics\UI
+* form, shiny, overlay_lv - used in rendering various bits of information on the conversion screen.
+* screen_convert
+* screen_digi_post, screen_digi_post_lower, screen_digi_pre, screen_digi_pre_lower - separate images files are used for the evolution and devolution variations of the evolution menu. These screens are layered in the following order: camera > screen_digi_[type] > screen_digi_[type]_lower > text and graphics > selection menu.
+* screen_digi - it is technically possible to load into a 'blank' version of the evolution screen (neither evolution nor devolution selected). This is included as a fallback.
 ## \Graphics\UI\plugin\FeralTamer\convertscreen_camera and \Graphics\UI\plugin\FeralTamer\evoscreen_camera
 * All files in these folders are variants of camera_x; a default image, 'camera', is used when requirements are not met. Three checks occur in this order: PokemonID_Form, PokemonID and Pokemon's primary Type. Files should be named to match - e.g. camera_KYUREM_1, camera_KYUREM and camera_ICE. If a valid camera image is found, that image will be shown. If none can be found, 'camera' will be shown as the default.
 * A folder per screen (convert screen and evolution screen) are provided to allow different graphics if wanted; it is safe to copy the same files between both or have them be completely different.
