@@ -38,7 +38,7 @@ Research is obtained at the start of Battle, matching the Digimon Story games. I
 * If you do not see the conversion menu option, you either have nothing to convert (working as intended) or your Pause Menu has been heavily modified to use different menu handlers. Please see the documentation for your menu plugin(s) in that instance.
 * If you receive a crash that specifies $PokemonGlobal.convertarray.length (or similar) is nil, you have not initialised the plugin. Please run either ftInitTamer (or, if using Feral Terminal, ftGameStart).
 ### COMMANDS
-`ftInitTamer` - initialises the Conversion data. Do not run after the player has begun research, as this will wipe all data.<br>
+`ftInitTamer` - initialises the Conversion data. Run once at the start of the game (or run the command from Feral Terminal if using that plugin also). Do not run after the player has begun research, as this will wipe all data.<br>
 `ftFeralTamerConvertMenu_Call` - used as part of calling the Conversion Menu. See the Menu Handler in 01_Setup for the safe way to do this.<br>
 `ftTamerConvertManualAdd(:mon,rate,form,shiny?)` - adds a specific combination of Pokemon and Form to the player's data; e.g. (:KIRLIA,200,0,true) will add a fully researched shiny Kirlia to the player's data, (:SHELLOS,80,1,false) will add a non-shiny, 80% researched East Sea Shellos.<br>
 `ftTamerConvertManualClear(:mon,form)` - removes a specific combination of Pokemon and Form from the player's research.<br>
