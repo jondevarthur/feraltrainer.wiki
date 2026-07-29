@@ -23,7 +23,7 @@ This is an array that contains two values: `[state,id]`<br>
 
 This value is added to the Base Rate as a simple calculation, so negatives can also be used - `CONVERTRATE_BASE` + game variable data, so 20 + 10 = 30, and 20 + -10 = 10.<br>
 
-**CONVERT RATE MODIFIER FLAGS** - `CONVERTRATE_MODIFIER_FLAGS` and  **CONVERT RATE MODIFIER RATES** - `CONVERTRATE_MODIFIER_RATES`<br>
+**CONVERT RATE MODIFIER FLAGS** - `CONVERTRATE_MODIFIER_FLAGS` + `CONVERTRATE_MODIFIER_RATES`<br>
 These are two paired arrays - each index of `_FLAGS` corresponds to the same index in `_RATES`, i.e. [1,2,3,4] = [a,b,c,d].<br>
 `_FLAGS` is a series of strings that can be added as Flags to any Pokemon in the Pokemon.txt PBS. E.g. `Flags = Rookie,Legendary,InheritFormFromMother`. When you give a Pokemon a specific flag from the `_FLAGS` list, any time that Pokemon is encountered in Battle, the base rate will be modified by the matching amount (i.e. +10, -20 etc).<br>
 
