@@ -36,10 +36,36 @@ These settings relate to the in-battle notification that research has occurred.<
 **SOUND EFFECT** - `CONVERSION_BATTLE_SE_0` + `CONVERSION_BATTLE_SE_100` + `CONVERSION_BATTLE_SE_200`<br>
 These are sound effect files that play when the notification appears. Each number is the threshold at which it plays - 200 at the highest level, then 100 at 100-199, and then 0 when below 100. Set these to the same value if you do not care about this feature - but a value *must* be set.<br>
 
-**DDISPLAY LENGTH** - `RATESHOWTIME`<br>
+**DISPLAY LENGTH** - `RATESHOWTIME`<br>
 This is how long the notification will remain on screen, when displayed. The higher the value, the longer it is.<br>
 
 **POSITIONING** - `SHOWRATE_X` + `SHOWRATE_Y`<br>
 These are the X and Y co-ordinates of the Rate Text. Pokemon Icon will be automatically calculated based on this. IMPORTANT NOTE: The animation will always appear as a push-in from the right-hand side, so the X value should only be adjusted if fine-tuning.
+
+## MENU CUSTOMISATION SETTINGS<br>
+These settings affect how the menu appears.<br>
+
+**MESSAGES** - `CONVERSIONSCREEN_ERROR` + `CONVERSION_MESSAGE_PRE` + `CONVERSION_MESSAGE_POST`<br>
+Affects the text displayed. `_ERROR` shows if (somehow) the menu is called while having no valid conversion data. `_PRE` and `_POST` show after conversion, in a similar message to "Your Eevee evolved into Vaporeon!". If your options are "A wild" and "appeared!" respectively, the message will read e.g. "A wild Vaporeon appeared!"; pre and post here refer to being pre- and post- the name. Please note that spaces are not assumed, so your messages should include a space at the beginning/end respectively if necessary.
+
+**SOUNDS** - `CONVERSION_FIRST_ME` + `CONVERSION_ME`<br>
+These are the ME files that play on successful conversion. You can designate a separate sound for when it is a Pokemon yet to be registered to the Pokedex (your `_FIRST` owned), otherwise just make them the same file if you don't want to use this feature.
+
+**WINDOWSKINS** - `CONVERSIONSCREEN_WINDOW_CHOICES` + `_WINDOW_RATE` + `_WINDOW_HELP`<br>
+Each of the three pieces of text (list of Pokemon, rate/level message and Pokeball help) can have a custom window skin. These are in the \Graphics\UI\pluginFeralTamer folder NOT the standard windowskins folder! Set to a blank image (e.g. the included "choice 0" file) to show the text directly on the menu background.
+
+**BASE STAT WIDTH** - `CONVERSIONSCREEN_BASESTAT_MAX`<br>
+This is the maximum base stat possible for a Pokemon; the simple Base Stats image will scale based on this number. By default, it is 250. Set this too low and e.g. Shuckle's defence will render way too far across!
+
+**POKEBALLS** - `CONVERSIONSCREEN_BALL_STYLE` + `_BALL_DATA` + `_BALL_STYLE_HELP`<br>
+As you are not catching these Pokemon, you can handle Pokeballs a number of ways. 4 styles are included, but savvy coders can always add more themselves! Styles are as follows:<br>
+  * 0 - Will be whatever Pokeball is in the `_DATA` array, so if it's `["POKEBALL"]`, it will convert them into a Pokeball every time. This does not use Pokeballs from the player's bag. If `_HELP` is defined, this will be shown instead. `_HELP` value should be either `CONVERSIONSCREEN_BALL_STYLE_HELP = nil` or `"Your text here"`
+  * 1 - Same as 0, but player must have at least 1 in their bag as they will be consumed to generate the Pokemon.
+  * 2 - Use a Pokeball depending on conversion rate. Nothing is used from the player's bag. Data should be e.g. `[[100,"POKEBALL"],[125,"PREMIERBALL"],[150,"GREATBALL"],[175,"ULTRABALL"],[200,"MASTERBALL"]]`. `_HELP` will be shown when the Pokemon cannot be converted yet.
+  * 3 - Select a Pokeball from the player's bag. Any Pokeball in the Pokeball tab may be used but conversion cannot occur until one is selected. `_DATA` is not used. `_HELP` is what will display when no Ball is selected. Players must press the AUX1 or ACTION buttons to open the Pokeball select menu; I personally recommend just identifying this in your `_HELP` message.
+<br><br>Note that no ball-consuming version of 2 is used; this is to prevent accidentally locking players out of being able to convert Pokemon at all. 
+
+**HELP** - `CONVERT_SHOWHELPMESSAGE` <br>
+A simple array in the format [boolean,#]. If boolean = true, pressing the SPECIAL key will activate the associated Common Event Id #. Use this to call a message with your help text (etc) - I am using this method to make it as easy as possible by using the standard essentials editor text markup rather than setting this in a lengthy text box that needs editing via code.
 
 # EVOLUTION SETTINGS
