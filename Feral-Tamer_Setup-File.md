@@ -68,4 +68,23 @@ As you are not catching these Pokemon, you can handle Pokeballs a number of ways
 **HELP** - `CONVERT_SHOWHELPMESSAGE` <br>
 A simple array in the format [boolean,#]. If boolean = true, pressing the SPECIAL key will activate the associated Common Event Id #. Use this to call a message with your help text (etc) - I am using this method to make it as easy as possible by using the standard essentials editor text markup rather than setting this in a lengthy text box that needs editing via code.
 
+**LEVEL HANDLING** - `RATE_STYLE` + `RATE_MODIFIER_DATA` + `LEVEL_LOWESTPOSSIBLE` <br>
+When converting a Pokemon, it needs a level after conversion. You can choose Styles of handling this:
+* 0 - At 100%, a level based on the balanced level of your party will be chosen. At 200%, the highest level of your party will be used.
+* 1 - Defines a series of modifiers in `RATE_MODIFIER_DATA`, in the bracket [100%,120%,140%,160%,180%,200%]. The conversion level will be balanced party level, plus the modifier (e.g. 20 + -7 = 13, 20 + 1 = 21). 200% modifier is not used, and the highest party level will instead be used. When using negative modifiers, level cannot be lower than `LEVEL_LOWESTPOSSIBLE`.
+* 2 - Same as 1, but 200% uses the final modifier in the array instead of highest party level. This is my personal recommended mode.
+
+**LEVEL MESSAGE** - `LEVELDISPLAY_UNABLE` + `_ABLE_PRE` + `_ABLE_POST` <br>
+The expected conversion level is rendered as text beneath the Rate bar. `_UNABLE` displays beneath 100% conversion rate, otherwise it will display as `_PRE` + Level + `_POST`.
+
+**FORM HANDLING** - `IGNOREFORMS` + `RANDOMFORMS` + `RANDOMFORMS_RANGE` <br>
+Any Pokemon listed in the `IGNOREFORMS` array (e.g. `[:CASTFORM,:PIKACHU]` ) will be treated as Form 0 under all circumstances. This is intended for e.g. Castform, Arceus and Deoxys, or more specifically those 'mons whose forms are not an inherent part of their identity and should be handled as one discrete 'mon.<br><br>
+Any Pokemon listed in the `RANDOMFORMS` array (e.g. `[:UNOWN,:SHELLOS]` ) will have a random form chosen when they are converted. To make this work, a second array is present (`RANDOMFORMS_RANGE`) which lines up 1:1 with the `RANDOMFORMS` array - i.e. the first named form will be the first number in the range. To explain, `[:UNOWN,:SHELLOS,:GASTRODON,:BURMY]` and `[27,1,1,2]` means up to form 27 for Unown and up to form 2 for Burmy. Remember that the default 'mon in Pokemon.txt is form 0; the numbers here are as listed in Pokemon_Forms.txt. Range denotes the maximum form ID - so listing 4 for Floette but form 5 is Eternal Flower means you will never convert Eternal Flower Floette.
+
+**HELD ITEMS ON CONVERSION** - `HELDITEMS` + `HELDITEMCHANCE` + `HELDITEMRARITY` <br>
+Manually adjusts the held item chance so that you can farm them better since you can't just outright catch 20 Caterpies in a row.
+* If `HELDITEMS` is true, Conversion will have a chance of holding an item.
+* `HELDITEMCHANCE` is the chance out of 100% per rate of conversion - [100%, 125%, 150%, 175%, 200%], e.g. the second index of HELDITEMCHANCE will be used when the conversion rate is between 125 and 149%. Chance is out of 100 (e.g. 50 = 50%).
+* `HELDITEMRARITY` - Rate of encountering rare and uncommon held items (respectively), out of 100. Rarity check is a d100 roll based on these markers, so if the array is [10,35] then 1-10 will return a rare item, 11-35 will return an uncommon item and 36-100 will return the common item. Rarity will descend - so if you get the rare chance, but they have no rare item defined, the uncommon will be checked (and so on). This does not work in reverse (i.e. rolling common does not give uncommon if common is not defined).
+
 # EVOLUTION SETTINGS
