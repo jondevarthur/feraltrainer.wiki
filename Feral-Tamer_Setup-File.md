@@ -88,3 +88,60 @@ Manually adjusts the held item chance so that you can farm them better since you
 * `HELDITEMRARITY` - Rate of encountering rare and uncommon held items (respectively), out of 100. Rarity check is a d100 roll based on these markers, so if the array is [10,35] then 1-10 will return a rare item, 11-35 will return an uncommon item and 36-100 will return the common item. Rarity will descend - so if you get the rare chance, but they have no rare item defined, the uncommon will be checked (and so on). This does not work in reverse (i.e. rolling common does not give uncommon if common is not defined).
 
 # EVOLUTION SETTINGS
+## MENU LOOK AND FEEL
+**SOUNDS** - `FIRSTTIME_ME` + `EVOLUTION_ME` + `DEVOLUTION_ME`<br>
+These MEs will play on a successful evolution. FIRSTTIME will always play if it is your first time encountering a 'mon entirely (forms do not count). Otherwise, EVOLUTION and DEVOLUTION will play as appropriate.
+
+**MESSAGES** - `EVOLUTION_WINDOWSKIN_EVO` + `EVOLUTION_WINDOWSKIN_DEVO` + `EVOLUTION_DESCRIPTIONBOX` + `EVOLUTION_SHOWHELPMESSAGE` + `EVOLUTIONSCREEN_MAXSTAT`<br>
+Default Windowskins are in the \Graphics\UI\pluginFeralTamer folder NOT the standard windowskins folder! Set to a blank image (e.g. the included "choice 0" file) to show the text directly on the menu background.
+* Description Box changes the window skin of the description of evolution methods at the bottom of the screen. Set to a blank image (default provided is Choice 0) to show directly on the background. 
+* `_EVO` and `_DEVO` affects the list of evolutions present, as appropriate.
+* `_SHOWHELPMESSAGE` is a simple array in the format [boolean,#]. If boolean = true, pressing the SPECIAL key will activate the associated Common Event Id #. Use this to call a message with your help text (etc) - I am using this method to make it as easy as possible by using the standard essentials editor text markup rather than setting this in a lengthy text box that needs editing via code.
+* `_MAXSTAT` scales the base stat box; this should be your highest single base stat. If a base stat is higher than this number, it will render outside of the designated space.
+
+**DEVOLUTION** - `DEVOLVE_STYLE`<br>
+This is an array of possible devolution methods. The devolution list for a Pokemon will be every non-form Pokemon that can evolve into your Pokemon. These methods are a defined list of possible ways to devolve - a new method, `:PreviouslyOwned` has been added as the standard Digimon Story method but this will accept any Evolution Method within reason.
+
+**TRADE ADJUSTMENT** - `TRADE_STYLE` + `TRADE_ITEMS`<br>
+Because this menu does not process via trading, an option is provided to change how Trade is handled. You can - in theory - keep Trade Evolutions as they are an only show in the menu that these are options that "require trading" by adjusting the description. This option is not supported by default and is left in the hands of developers. <br> 
+Using this method, trade gets a primary method to replace the need to trade. This is then used in concert with item, present species, present move types etc as usual. This is defined in an array of [style id, data]. Descriptions should auto-update as you change the style in debug, but those descriptions are also defined in the 01a_evolutionhandler file.
+<br>
+Styles are:
+* 0 - Happiness. Data is the happiness amount, it is not tied to the default Essentials uses.
+* 1 - Item. Data is the item (format `:POTION`).
+* 2 - Ribbon. This Pokemon can evolve if they have a specific Ribbon. Data is the item (format `:POTION`). You could adjust the Trade code to give traded Pokemon a ribbon!
+* 3 - Badge count; data is a raw count of badges (e.g. 4 = 4 badges).
+* 4 - Items (type-based). Data is not used in the array, instead the second `TRADE_ITEMS` array is used. This is a simple list of types followed by an item; e.g. [ `:FIRE`,`:FIRESTONE`,`:WATER`,`:WATERSTONE`]. Whatever item is listed after the type will be the item used. Format must be TYPE,ITEM,TYPE,ITEM,etc anything else will break. Avoid doubling up items here with any items used in TradeHoldItem - the method does not stack these, so even though TradeHoldItem,WATERSTONE for a water-type when the style 4 water item is WATERSTONE *should* mean two, it checks both items separately so you would only need 1 to evolve, even if the game will attempt to remove 2 afterward.
+
+**LIST SORTING** - `EVO_SORT`<br>
+Simple sorting toggle for the list of evolutions. When true, will sort the list of Evolutions alphabetically by species' name (not form name). Otherwise, appears as they are compiled in 03_code_digivolution, which is:
+* Evos as per Pokemon.txt PBS > Direct Forms > Form Changes > Fusions.
+  * Unsorted: Gastrodon,Wartortle,Tirtouga(As ordered in the PBS file),Gastrodon East Sea(Added by Direct Form),Shellos East Sea(Added by Form Change),White Kyurem(Added by Fusion)
+  * Sorted: Gastrodon,Gastrodon East Sea,White Kyurem,Tirtouga,Shellos East Sea,Wartortle
+
+**FORM HANDLING** - `FORMCHANGE_STYLE` + `[pokemon]_FORMS` + `[pokemon]_SPECIALFORMS` + `DIRECTFORMS` + `DIRECTFORMS_NAMESTYLE` + `MAINTAINFORMS`<br>
+* `FORMCHANGE_STYLE` is an evolution method, this is what will be used to enable Form Changes. Format is `[:Method,data]`, a new evolution method called `:FormChange` has been added should you just want free form changing without cost or conditions.
+* `[pokemon]_FORMS` - define a Pokemon's forms. The array is a list of form IDs that you can change into. Current form will not appear in the list, and special forms can be exluded (e.g. Eternal Flower Floette).
+* `[pokemon]_SPECIALFORMS` - similar to `_FORMS`, this is a longer list of nested arrays where instead of `[0,1,2]`, it is instead `[[form_id,method,data],[form_id,method,data],[etc],[etc]]`. 
+* `DIRECTFORMS` is a complicated array where you can directly define evolution into specific forms. Pokemon Essentials cannot handle this directly - this is often handled through scripts and other kinds of handlers. Instead, here we used a nested array to handle individual evolution methods. The format is:
+  * `[:BASE_POKEMON,form number,gender number,shiny status,:Method,DATA,:EVOLUTION_POKEMON,form number]`. 
+  * For the base Pokemon, form, gender and shiny can be set to -1; this means any value is allowed. Otherwise, setting these to specific values (e.g. 1 for gender meaning female) will only show this as a valid evolution for Pokemon with that value. -1 gender but LevelFemale, for example, will mean it shows for all Combee but only Female Combee can evolve. 1 gender but Level means it will only show for Female Combee, Male Combee won't even get the option.
+* `DIRECTFORM_NAMESTYLE` is how Direct Forms will be named. For changing a Pokemon's form, the form name will be used. For Evolution, however, you need to be able to distinguish Raichu and Alolan Raichu easily, for example. As a result, four styles are available:
+  * 0 - Use species name: `Raichu`
+  * 1 - Use form name: `Alolan`
+  * 2 - Show as Species (Form): `Raichu (Alolan)`
+  * 3 - Show as Form Species: `Alolan Raichu`
+* `MAINTAINFORMS` - this is a simple array that just specifies Pokemon that should keep their form when evolving. Any Pokemon not in this array will reset to form 0; so put `:SHELLOS` here to make sure it turns into the same form of Gastrodon. Note this will echo into evolutions, so East Sea Shellos could theoretically evolve into Alolan Raichu.
+
+**FUSION FORM HANDLING** - `FUSIONFORMS` + `FORMNAME_ALWAYS`<br>
+* `FUSIONFORMS` - This is a large array of arrays to define possible fusions. The actual setup is relatively simple: `[ [:FUSED_POKEMON,Fused_Form,:SOURCE_POKEMON_1, :SOURCE_POKEMON_2], [:F,0,:S1,:S2], [etc] ]`, e.g. `[:KYUREM,1,:RESHIRAM,:KYUREM], [:REGIGIGAS,0,:REGIROCK,:REGICE]`. You can set up multiple methods for the same Fusion; information is stored to make sure you get the correct 'devolution' to split the fusion back out.
+* `FORMNAME_ALWAYS` - just determines a list of Pokemon whose Fusion evolutions will show the form name, not their name. Otherwise, the Pokemon's name will show - fine for fusing into Regigigas, but you obviously need White Kyurem for Kyurem! 
+
+# MENU HANDLERS
+How these menus appear in various menus themselves. To not use any of these, set the condition line to `"condition" => next false,`.
+## EVOLUTION MENU HANDLERS
+**Evolve** and **Devolve** - these methods add Evolution and Devolution options to the sub-menu in the Party Screen, alongside Summary and Hold Item management etc. 
+## CONVERSION SCREEN
+**Pause Menu** - adds the conversion menu to the Pause menu. By default, only shows if the conversion data has at least one value to view. You can remove this condition; a simple text message will display if there is nothing to show instead.
+## CONVERSION SCREEN
+**Rewrite to pbEvolutionCheck** - the most simple of code nullification; this just hollows out the standard Pokemon Essentials evolution check so that only the Menu can handle these methods.
