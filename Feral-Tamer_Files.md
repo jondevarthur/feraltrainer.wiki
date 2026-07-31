@@ -1,4 +1,4 @@
-This page goes over the various files installed and used by Feral Tamer by default. This section is organised by the structure of the \Graphics\ folders
+This page goes over the various files installed and used by Feral Tamer by default. This section is organised by the structure of the \Graphics\ folders. Looking for the download? [Click here!](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTamer)
 ## \Graphics\Icons\
 ### Required files:
 * evoNo - shows if evolution requirements are not met
