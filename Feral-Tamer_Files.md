@@ -24,7 +24,11 @@ Redundant files (to be removed in future updates, they remain in case those upda
 ## \Graphics\UI\plugin\FeralTamer\convertscreen_camera and \Graphics\UI\plugin\FeralTamer\evoscreen_camera
 * All files in these folders are variants of camera_x; a default image, 'camera', is used when requirements are not met. Three checks occur in this order: PokemonID_Form, PokemonID and Pokemon's primary Type. Files should be named to match - e.g. camera_KYUREM_1, camera_KYUREM and camera_ICE. If a valid camera image is found, that image will be shown. If none can be found, 'camera' will be shown as the default.
 * A folder per screen (convert screen and evolution screen) are provided to allow different graphics if wanted; it is safe to copy the same files between both or have them be completely different.
-* All contents other than camera.png are just examples and can be deleted safely. **You do not need an image per type, pokemon or pokemon_form**.
+* Conversion only special layers:
+  * camera_max is an overlay that displays at 200% conversion rate.
+  * camera_ready is an overlay that displays between 100 and 199% conversion rate.
+  * camera_shiny shows as a quick visual confirmation that the Pokemon is indeed shiny.
+* All contents other than camera.png and _max/_ready/_shiny are just examples and can be deleted safely. **You do not need an image per type, pokemon or pokemon_form**.
 ## \PBS\
 Two PBS files are supplied:
 * Pokemon.txt - this is a sample PBS to show specifically how the Evolution screen can look with broader, 'tree'-style evolutions. It covers Gens 1-5 but has not been balance checked in the slightest, it is purely for demo purposes and is not required.
