@@ -4,43 +4,43 @@ Feral Trainer is a comprehensive but modular set of Plugins for Pokemon Essentia
 
 ***
 
-<p align="center">**FERAL TERMINAL**
+<p align="center"><b>FERAL TERMINAL</b>
 <img width="24" height="32" alt="bagPocket4" src="https://github.com/user-attachments/assets/4ff6568d-31a0-4248-bcd9-3300075490f7" /></p>
 
 _Required install - manages the other Feral Trainer plugins and adds the required adjustments to save data added by FT. Does not inherently add new functions but adds some methods and scripts used across multiple other Feral Trainer plugins._
 * Initial Release: 1.0 (Green) - Release Date TBD, est. Sept 2026
 
-<p align="center">**FERAL TERRAIN**
+<p align="center"><b>FERAL TERRAIN</b>
 <img width="26" height="32" alt="bagPocket7" src="https://github.com/user-attachments/assets/381508e3-9c3d-45a3-9966-9845eb678f6d" /></p>
 
 _Expands terrain tags by introducing a number of new terrain tag functions including (but not limited to) Forced Movement, Splashes, Sinking (Marshes), Terrain Damage, Terrain-Handled Whirlpools, Pits and Ladders._
 * Initial Release: 1.0 (Gold) - Release Date TBD, est. Sept 2026
 
-<p align="center">**FERAL TOOLS**
+<p align="center"><b>FERAL TOOLS</b>
 <img width="24" height="32" alt="bagPocket8" src="https://github.com/user-attachments/assets/a2324aa7-bf72-4496-b8e7-35c75db671ef" /></p>
 
 _Adds environmental interactors in the form of tools to expand dungeon and general exploration functions, as well as additional Terrain Tags to support new functions those tools interact with. Includes (but not limited to) HM Replacers, Gathering Tools, Disguise Kits, Room Resets, Event Activators and Terrain Manipulators. Many are upgradable to expand functions mid-game._
 * Initial Release: 1.0 (Ruby) - Release Date TBD, est. Oct 2026
 
-<p align="center">**FERAL TRADES**
+<p align="center"><b>FERAL TRADES</b>
 <img width="22" height="32" alt="bagPocket1" src="https://github.com/user-attachments/assets/4851fdc7-abc8-4945-8739-b01e62a0cc27" /></p>
 
 _Adds a multi-discipline 'blind' crafting system in the style of Star Ocean: The Second Story (i.e. recipe-less, where crafting is based on inputs not desired output). Implements three varieties of crafting - Single Item (e.g. always Clay for Sculpting), Single Chosen Item (any metal from the bag for Metalwork) and Multiple Chosen Item (combining any two metals from the bag for Blacksmithing)._
 * Initial Release: 1.0 (Diamond) - Release Date TBD, est. Nov 2026
 
-<p align="center">**FERAL TRANSIT**
+<p align="center"><b>FERAL TRANSIT</b>
 <img width="22" height="32" alt="bagPocket5" src="https://github.com/user-attachments/assets/8579e901-16f2-4340-aa7f-cf183bd87a29" /></p>
 
 _A menu-maker disguised as a build-your-own-Fly alternative. Intended to build the menus used when taking Ferries and Taxis, but robust enough to create Starter Selections, Wardrobes and other simple visual menus._
 * Initial Release: 1.0 (Black) - Release Date TBD, est. Sept 2026
 
-<p align="center">**FERAL TALENTS**
+<p align="center"><b>FERAL TALENTS</b>
 <img width="24" height="32" alt="bagPocket6" src="https://github.com/user-attachments/assets/03ccb1d5-3dd9-4a45-825c-d2afde5384fb" /></p>
 
 _A Trainer Card alternative built around adding additional stats and information to the game, with integrated Badge views, tool upgrade information, trade skill level summaries and info panels. Designed to handle the FT suite data primarily but easily modified to add whatever info you like._
 * Initial Release: 1.0 (X) - Release Date TBD, est. Sept/Oct 2026
 
-<p align="center">**FERAL TAMER (Standalone)**
+<p align="center"><b>FERAL TAMER (Standalone)</b>
 <img width="22" height="32" alt="bagPocket3" src="https://github.com/user-attachments/assets/03cba88a-4431-47dd-9bac-6aa739ff3bf2" /></p>
 
 _Adds adaptations of the Convert/Research function and Evolution Menus from the Digimon Story games to PE. A standalone plugin; Feral Terminal is optional._
