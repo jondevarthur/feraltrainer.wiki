@@ -1,6 +1,8 @@
 # FERAL TAMER - HELP DOCUMENTATION
 <p align="center">
 <a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer/_edit#installation">Installation</a> - <a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer/_edit#conversion--research-menu">Conversion / Research Menu</a> - <a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer/_edit#evolution-menu">Evolution Menu</a>
+<br>
+<a href = "https://youtu.be/Dk7As8Mq-FU">Demonstration Video (Youtube)</a>
 </p>
 
 Feral Tamer adds two key mechanics - Conversion / Research (an alternative to catching) and Menu-Based Evolution (for handling larger and more branching evolution methods). These are loose adaptations of how these function in the Digimon Story games. This page goes through installation, settings and usage methods.
