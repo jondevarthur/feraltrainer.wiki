@@ -11,6 +11,7 @@ _All items listed are pending the practicalities of implementation and are noted
 * Selectable buttons for actions (e.g. selecting Pokeballs, changing between evolution and devolution, showing help)
 * Devolution modes - always; fusion-only; off
 * Devolution penalty to XP - flat rate % or modified by level (e.g. xp*((level/modifier)/100))
+* Icons in Menu List (so you can, for example, use a Pokeball Icon to show the data is ready to convert, instead of the default asterisk (*Raichu) )
 * Stat Tracking for Feral Talents
 ## INSTALLATION
 * Add the Plugin to your Essentials install in the traditional method, merging the relevant folders. The Plugin consists of three Folders, \Graphics, \Plugins and \PBS. \Graphics and \Plugins are required, \PBS is optional. 
