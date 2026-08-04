@@ -41,5 +41,11 @@ _Adds adaptations of the Convert/Research function and Evolution Menus from the 
 * Latest Release: 1.0.2 (Sun.bugfixes): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTamer) / [Demonstration Video](https://youtu.be/Dk7As8Mq-FU) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer) / [Setup File Detailed Instructions](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Files)
 
 ***
+<b> _OTHER PLUGINS_</b>
+
+<b>UNIVERSAL HM/TMS (Standalone)</b> - makes it possible to designate moves as universally learnable rather than requiring them be present in every Pokemon's TutorMoves list.
+* Latest Release: 1.0: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Standalone)
+
+***
 
 _AI USE DISCLOSURE: No AI was used in the creation of this plugin suite; the code is an absolute mess that looks like a beginner wrote it because I am an absolute mess who learned Ruby by making this suite. I might actually be able to fix any bugs because I bothered to know how it works._
