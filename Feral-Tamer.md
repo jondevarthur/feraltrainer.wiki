@@ -6,6 +6,12 @@
 </p>
 
 Feral Tamer adds two key mechanics - Conversion / Research (an alternative to catching) and Menu-Based Evolution (for handling larger and more branching evolution methods). These are loose adaptations of how these function in the Digimon Story games. This page goes through installation, settings and usage methods.
+## FUTURE UPDATES:
+_All items listed are pending the practicalities of implementation and are noted purely for reference._
+* Selectable buttons for actions (e.g. selecting Pokeballs, changing pages)
+* Devolution modes - always; fusion-only; off
+* Devolution penalty to XP - flat rate % or modified by level (e.g. xp*((level/modifier)/100))
+* Stat Tracking for Feral Talents
 ## INSTALLATION
 * Add the Plugin to your Essentials install in the traditional method, merging the relevant folders. The Plugin consists of three Folders, \Graphics, \Plugins and \PBS. \Graphics and \Plugins are required, \PBS is optional. 
   * \PBS consists of two files: 
