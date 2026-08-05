@@ -43,6 +43,9 @@ _Adds adaptations of the Convert/Research function and Evolution Menus from the 
 ***
 <b> _OTHER PLUGINS_</b>
 
+<b>FERAL CAMERA (not a plugin)</b> - a unified file directory setup for plugins that use the Feral Camera system. These are currently Feral Tamer and Triple Triad Menu Plus. 
+* Latest Release: Demonstration. [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Camera-%E2%80%90-Setup) - [Demo Files](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralCamera)
+
 <b>UNIVERSAL HM/TMS (Standalone)</b> - makes it possible to designate moves as universally learnable rather than requiring them be present in every Pokemon's TutorMoves list.
 * Latest Release: 1.0: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Standalone)<br>
 <br>
