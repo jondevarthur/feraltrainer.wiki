@@ -16,3 +16,5 @@ Feral Camera uses files named in four formats, by the following priority. It wil
 * `camera` - this is the default, fallback image used. This must be present, and will be used if no other image is available. 
 
 Specific plugins also use their own files - Feral Tamer uses `camera_shiny`, `camera_ready` and `camera_max` for specific functions. These must be located in the correct folder as per the setting in the setup file.
+
+Demonstration files can be found [here](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralCamera).
