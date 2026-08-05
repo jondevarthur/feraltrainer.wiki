@@ -18,7 +18,7 @@ _All items listed are pending the practicalities of implementation and are noted
   * \Graphics contains the various UI elements necessary to handle both methods.
     1. \Icons\ features visual icons used in text, primarily in the Evolution method as the default shorthands for evolution method detail rendering.
     1. \UI\pluginFeralTamer\ features the various visual elements used by both the Conversion and Evolution menus.
-  * \Graphics\UI\pluginFeralCamera\ will install the folders necessary for unique per-menu background graphics. Please see the FeralCamera documentation for more.
+    1. \Graphics\UI\pluginFeralCamera\ will install the folders necessary for unique per-menu background graphics. Please see the FeralCamera documentation for more.
   * \Plugins\ [FT06]Feral Tamer\ features the plugin files. Of note while installing:
     1. 01_Setup contains the setup values for both research and evolution. [Full Documentation for this file is available](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File).
        * The bottom of this file also contains four additional pieces: the two Party Menu handlers for Evolution and Devolution options, the Pause Menu Conversion Menu handler and a simple 'rewrite' / nullification of pbEvolutionCheck to prevent traditional evolution from occurring after battle etc. Remove any of these elements to not use the associated function.
