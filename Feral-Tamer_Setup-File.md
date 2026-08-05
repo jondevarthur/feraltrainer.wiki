@@ -45,8 +45,13 @@ These are the X and Y co-ordinates of the Rate Text. Pokemon Icon will be automa
 ## MENU CUSTOMISATION SETTINGS<br>
 These settings affect how the menu appears.<br>
 
+**CAMERA** - `CONVERSIONSCREEN_CAMERASUBFOLDER` <br> If true, will check `Graphics\UI\pluginFeralCamera\feraltamer_conversion` for Camera images. If false, will use the default `Graphics\UI\pluginFeralCamera\` folder.
+
 **MESSAGES** - `CONVERSIONSCREEN_ERROR` + `CONVERSION_MESSAGE_PRE` + `CONVERSION_MESSAGE_POST`<br>
 Affects the text displayed. `_ERROR` shows if (somehow) the menu is called while having no valid conversion data. `_PRE` and `_POST` show after conversion, in a similar message to "Your Eevee evolved into Vaporeon!". If your options are "A wild" and "appeared!" respectively, the message will read e.g. "A wild Vaporeon appeared!"; pre and post here refer to being pre- and post- the name. Please note that spaces are not assumed, so your messages should include a space at the beginning/end respectively if necessary.
+
+**BUTTONS** - `CONVERT_BUTTONS` <br>
+An array in the format `[Help Button, Pokeball Button]`. Changes the buttons used to activate commands within the menu. Options are "ACTION" (default button Z or Shift), "SPECIAL" (default button D), "JUMPUP" (A), "JUMPDOWN" (S), "AUX1" (Q) and "AUX2" (W). USE (space/C) and BACK (escape/X) are reserved for basic interactions and cannot be used. Both buttons must be assigned, even if not used.
 
 **SOUNDS** - `CONVERSION_FIRST_ME` + `CONVERSION_ME`<br>
 These are the ME files that play on successful conversion. You can designate a separate sound for when it is a Pokemon yet to be registered to the Pokedex (your `_FIRST` owned), otherwise just make them the same file if you don't want to use this feature.
@@ -99,8 +104,33 @@ Default Windowskins are in the \Graphics\UI\pluginFeralTamer folder NOT the stan
 * `_SHOWHELPMESSAGE` is a simple array in the format [boolean,#]. If boolean = true, pressing the SPECIAL key will activate the associated Common Event Id #. Use this to call a message with your help text (etc) - I am using this method to make it as easy as possible by using the standard essentials editor text markup rather than setting this in a lengthy text box that needs editing via code.
 * `_MAXSTAT` scales the base stat box; this should be your highest single base stat. If a base stat is higher than this number, it will render outside of the designated space.
 
-**DEVOLUTION** - `DEVOLVE_STYLE`<br>
-This is an array of possible devolution methods. The devolution list for a Pokemon will be every non-form Pokemon that can evolve into your Pokemon. These methods are a defined list of possible ways to devolve - a new method, `:PreviouslyOwned` has been added as the standard Digimon Story method but this will accept any Evolution Method within reason.
+**BUTTONS** - `EVO_BUTTONS` <br>
+An array in the format `[Help Button, Swap To Devolution, Swap To Evolution]`. Changes the buttons used to activate commands within the menu. Options are "ACTION" (default button Z or Shift), "SPECIAL" (default button D), "JUMPUP" (A), "JUMPDOWN" (S), "AUX1" (Q) and "AUX2" (W). USE (space/C) and BACK (escape/X) are reserved for basic interactions and cannot be used. All buttons must be assigned, even if not used.
+
+**CAMERA** - `EVOLUTION_CAMERASUBFOLDER` <br> If true, will check `Graphics\UI\pluginFeralCamera\feraltamer_conversion` for Camera images. If false, will use the default `Graphics\UI\pluginFeralCamera\` folder.
+
+**DEVOLUTION** - `DEVOLVE_STYLE` + `DEVOLUTION_ALLOWED` + `DEVOLUTION_PENALTY`<br>
+`DEVOLVE_STYLE` is an array of possible devolution methods. The devolution list for a Pokemon will be every non-form Pokemon that can evolve into your Pokemon. These methods are a defined list of possible ways to devolve - a new method, `:PreviouslyOwned` has been added as the standard Digimon Story method but this will accept any Evolution Method within reason.<br>
+
+`DEVOLUTION_ALLOWED` is a simple array in the format `[Style,SwitchID]`. Switch ID refers to a Game Switch ID of the same number and is used by some styles. Styles are: 
+* 0 - devolution is totally blocked and cannot be enabled.
+* 1 - devolution is enabled and cannot be turned off.
+* 2 - devolution is turned on only by the game switch given.
+* 3 - devolution is only applicable to fusions and is otherwise blocked.
+* 4 - devolution is only applicable to fusions until the game switch is turned on.
+
+Note that this only affects default methods of menu access (i.e. the default party menu handler and the evolution screen toggle) and does not disable the system entirely if the player is somehow able to directly access the devolution screen. Please specify a switch even if set to 1 or 0, just to avoid unseen bugs.<br>
+
+`DEVOLUTION_PENALTY` is an array in the format `[Style,Modifier,Lowest Possible Level,Fusions Too?]. This is used to impose XP-based penalties on Devolution, for balance purposes (should you wish). Styles are:
+* 0 - no penalty is applied when devolving.
+* 1 - level% of XP will be lost when devolving (e.g. if at level 33 with 100 XP, XP will reduce by 33 to 67). More XP is lost the higher the Pokemon's level.
+* 2 - level/modififer% of XP will be lost (e.g. at level 33, with modifier 3, 33/3 = 11% of XP). More XP is lost the higher the Pokemon's level.
+* 3 - 100-level% of XP will be lost when devolving (e.g. at level 33, 67% of XP). Less XP is lost the higher the Pokemon's level.
+* 4 - 100-(level/modifier)% of XP will be lost when devolving (e.g. at level 34 with modifier 3, 66/3 = 22% of XP). Less XP is lost the higher the Pokemon's level.
+* 5 - flat rate percentage equal to modifier (i.e. modifier 95 = 95% of XP lost).
+
+Note that while level can go below Lowest Possible Level, you will not be able to select a devolution if your Pokemon is of a level lower than that number (i.e. a level 5 can drop to level 4, but that level 4 will not be able to devolve again until it returns to level 5).
+<br>Fusions are exempt from Devolution Penalties if 'Fusions Included' is false. Note that only if Fusions Included is true, Lowest Possible Level will prevent splitting fusions as appropriate.
 
 **TRADE ADJUSTMENT** - `TRADE_STYLE` + `TRADE_ITEMS`<br>
 Because this menu does not process via trading, an option is provided to change how Trade is handled. You can - in theory - keep Trade Evolutions as they are an only show in the menu that these are options that "require trading" by adjusting the description. This option is not supported by default and is left in the hands of developers. <br> 
@@ -133,9 +163,12 @@ Simple sorting toggle for the list of evolutions. When true, will sort the list 
   * 3 - Show as Form Species: `Alolan Raichu`
 * `MAINTAINFORMS` - this is a simple array that just specifies Pokemon that should keep their form when evolving. Any Pokemon not in this array will reset to form 0; so put `:SHELLOS` here to make sure it turns into the same form of Gastrodon. Note this will echo into evolutions, so East Sea Shellos could theoretically evolve into Alolan Raichu.
 
-**FUSION FORM HANDLING** - `FUSIONFORMS` + `FORMNAME_ALWAYS`<br>
+**FUSION FORM HANDLING** - `FUSIONFORMS` + `FORMNAME_ALWAYS` <br>
 * `FUSIONFORMS` - This is a large array of arrays to define possible fusions. The actual setup is relatively simple: `[ [:FUSED_POKEMON,Fused_Form,:SOURCE_POKEMON_1, :SOURCE_POKEMON_2], [:F,0,:S1,:S2], [etc] ]`, e.g. `[:KYUREM,1,:RESHIRAM,:KYUREM], [:REGIGIGAS,0,:REGIROCK,:REGICE]`. You can set up multiple methods for the same Fusion; information is stored to make sure you get the correct 'devolution' to split the fusion back out.
 * `FORMNAME_ALWAYS` - just determines a list of Pokemon whose Fusion evolutions will show the form name, not their name. Otherwise, the Pokemon's name will show - fine for fusing into Regigigas, but you obviously need White Kyurem for Kyurem! 
+
+**CAMERA TYPE HANDLING** - `CAMERA_FORCESECONDTYPE` <br>
+An array of `:SPECIES`, like `FORMNAME_ALWAYS`. Any species in this list will use their Second Type for the Camera Image - great for showing visual differences for Pokemon like Calyrex whose types are all Psychic-primary but Grass, Ice or Ghost secondary. This does not override unique Species/Form graphics.
 
 # MENU HANDLERS
 How these menus appear in various menus themselves. To not use any of these, set the condition line to `"condition" => next false,`.
