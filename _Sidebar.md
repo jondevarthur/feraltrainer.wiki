@@ -1,7 +1,7 @@
 **[About This Plugin Suite](https://github.com/jondevarthur/feraltrainer/wiki)**
 ## Documentation and Help
-**Feral Tamer: <br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer) - [Setup File Detail](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File) - [Files](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Files)**
-**Feral Camera: <br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Camera-%E2%80%90-Setup) - [Demo Files](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralCamera)
+**Feral Tamer: <br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer) - [Setup File Detail](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File) - [Files](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Files)**<br>
+**Feral Camera: <br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Camera-%E2%80%90-Setup) - [Demo Files](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralCamera)**
 ## Other Plugins
 **[Universal TM/HMs (Standalone Release)](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release))**<br>
 **[Triple Triad Menu Plus (Standalone Release)](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release))**
