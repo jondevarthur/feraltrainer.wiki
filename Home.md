@@ -6,7 +6,7 @@ Feral Trainer is a comprehensive but modular set of Plugins for Pokemon Essentia
 
 <img width="24" height="32" alt="bagPocket4" src="https://github.com/user-attachments/assets/4ff6568d-31a0-4248-bcd9-3300075490f7" /><b>  FERAL TERMINAL</b>
 
-_Required install - manages the other Feral Trainer plugins and adds the required adjustments to save data added by FT. Does not inherently add new functions but adds some methods and scripts used across multiple other Feral Trainer plugins._
+_Required install - manages the other Feral Trainer plugins and adds many of their individual attributes, as well as some methods and scripts used across multiple other Feral Trainer plugins._
 * Initial Release: 1.0 (Green) - Release Date TBD, est. Sept 2026
 
 <img width="26" height="32" alt="bagPocket7" src="https://github.com/user-attachments/assets/381508e3-9c3d-45a3-9966-9845eb678f6d" /><b>  FERAL TERRAIN</b>
