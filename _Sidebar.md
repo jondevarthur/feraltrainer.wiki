@@ -4,4 +4,5 @@
 **Feral Camera: <br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Camera-%E2%80%90-Setup) - [Demo Files](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralCamera)**
 ## Other Plugins
 **Universal TM/HMs (Standalone Release)<br>  [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/UniversalHMTM)**<br>
-**Triple Triad Menu Plus (Standalone Release)<br> [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/TripleTriadMenuPlus)**
+**Triple Triad Menu Plus (Standalone Release)<br> [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/TripleTriadMenuPlus)**<br>
+**Dex Art (Standalone Release)<br>[Download and Documentation](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)**
