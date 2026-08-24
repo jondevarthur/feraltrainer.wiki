@@ -1,4 +1,4 @@
-A simple quick and inefficient change to the Hall of Fame in Essentials v21.1 to add more Halls. Adds 9 additional halls stored in $PokemonGlobal ($PokemonGlobal.hallOfFame1, .hallOfFame2 etc) for a total of 10. Updates the default menu option to call the Hall of Fame for your region (or the first numbered one it can find from default / 0 then the new 1 to 9).
+A simple quick and inefficient change to the Hall of Fame in Essentials v21.1 to add more Halls, as requested by a Reddit User. Adds 9 additional halls stored in $PokemonGlobal ($PokemonGlobal.hallOfFame1, .hallOfFame2 etc) for a total of 10. Updates the default menu option to call the Hall of Fame for your region (or the first numbered one it can find from default / 0 then the new 1 to 9).
 
 ## Script Calls
 `pbHallOfFameEntry(hall)` + `pbHallOfFamePC(hall)` - replace (hall) with the Hall you want to check (e.g. `pbHallOfFamePC(1)` will check $PokemonGlobal.hallOfFame1). If you do not include a (hall) value (e.g. just calling `pbHallOfFamePC` as previous), the default Hall / Hall 0 will be selected by default (so your existing hall of fame calls will still work!).
