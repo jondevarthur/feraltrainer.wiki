@@ -10,3 +10,6 @@ If you place files in the /UI/HallOfFame folder with the suffix of your called H
 `HALL_OF_FAME_BGM_id` (e.g. HALL_OF_FAME_BGM_1) - optional lines that will change the BGM used. If this line is not defined (i.e. deleted / not present), the default BGM will be used.
 `HALL_OF_FAME_MSG` + `HALL_OF_FAME_MSG_1` - Easily change the standard bottom-of-the-screen message. If you define e.g. `HALL_OF_FAME_MSG_3`, then that message will be used only when entering .hallOfFame3
 `HALL_OF_FAME_WELCOME` + `HALL_OF_FAME_WELCOME_1` - Easily change the message box that appears alongside your time and pokedex stats. If you define e.g. `HALL_OF_FAME_WELCOME_3`, then that message will be used only when entering .hallOfFame3
+
+## Calling How Many Times
+You can call `jdaHallTimes(id)` to get the number of times a hall has been visited. Calling e.g. `$game_variables[1] = jdaHallTimes(1)` will store the number of times .hallOfFame1 has been beaten. Remember 0 is the default Hall.
