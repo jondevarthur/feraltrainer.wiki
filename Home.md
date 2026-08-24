@@ -55,6 +55,9 @@ _Adds adaptations of the Convert/Research function and Evolution Menus from the 
 <b>DEX ART (Standalone)</b> - adds a new Pokemon Sprite style called 'Art', handled the same way as e.g. Front and Back sprites. Default methods add these to the Pokedex.
 * Latest Release: 1.0: [Download and Information](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)
 
+<b>HALL OF FAME PLUS (Standalone)</b> - adds additional Halls of Fame, so you can beat multiple Pokemon Leagues!
+* Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Hall-Of-Fame-Plus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/HallOfFamePlus) 
+
 ***
 
 _AI USE DISCLOSURE: No AI was used in the creation of this plugin suite; the code is an absolute mess that looks like a beginner wrote it because I am an absolute mess who learned Ruby by making this suite. I might actually be able to fix any bugs because I bothered to know how it works._
