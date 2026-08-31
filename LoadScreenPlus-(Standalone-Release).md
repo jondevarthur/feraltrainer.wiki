@@ -1,0 +1,1 @@
+_Important Note: This is fundamentally incompatible with anything that adjusts the load screen, including multi-save plugins. Please be aware of this conflict._
