@@ -5,6 +5,7 @@ Subfolders are added for each plugin - these folders are **only** checked if the
 * `\feraltamer_conversion\`
 * `\feraltamer_evolution\`
 * `\tripletriadmenuplus\`
+* `\UI_LoadPlus\`
 
 If the subfolder setting is not turned on, the top-level `\pluginFeralCamera\` folder will be used instead.
 
@@ -15,6 +16,6 @@ Feral Camera uses files named in four formats, by the following priority. It wil
 * `camera_TYPE`- e.g. `camera_ELECTRIC`. 
 * `camera` - this is the default, fallback image used. This must be present, and will be used if no other image is available. 
 
-Specific plugins also use their own files - Feral Tamer uses `camera_shiny`, `camera_ready` and `camera_max` for specific functions. These must be located in the correct folder as per the setting in the setup file.
+Specific plugins also use their own files - Feral Tamer, for example, uses `camera_shiny`, `camera_ready` and `camera_max` for specific functions. These must be located in the correct folder as per the setting in the setup file. Details on what these files are will be noted in that Plugin's documentation.
 
 Demonstration files can be found [here](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralCamera).
