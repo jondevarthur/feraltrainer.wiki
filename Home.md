@@ -58,6 +58,9 @@ _Adds adaptations of the Convert/Research function and Evolution Menus from the 
 <b>HALL OF FAME PLUS (Standalone)</b> - adds additional Halls of Fame, so you can beat multiple Pokemon Leagues!
 * Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Hall-Of-Fame-Plus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/HallOfFamePlus) 
 
+<b>LOAD SCREEN PLUS (Standalone)</b> - easily modify your load screen by adding BGM, themes and the Feral Camera background system!
+* Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/LoadScreenPlus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/LoadScreenPlus) 
+
 ***
 
 _AI USE DISCLOSURE: No AI was used in the creation of this plugin suite; the code is an absolute mess that looks like a beginner wrote it because I am an absolute mess who learned Ruby by making this suite. I might actually be able to fix any bugs because I bothered to know how it works._
