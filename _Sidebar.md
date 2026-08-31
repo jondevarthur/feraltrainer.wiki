@@ -5,5 +5,6 @@
 ## Other Plugins
 **Universal TM/HMs (Standalone Release)<br>  [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/UniversalHMTM)**<br>
 **Triple Triad Menu Plus (Standalone Release)<br> [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/TripleTriadMenuPlus)**<br>
-**Dex Art (Standalone Release)<br>[Download and Documentation](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)**
-**Hall Of Fame Plus (Standalone Release)<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Hall-Of-Fame-Plus-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/HallOfFamePlus)**
+**Dex Art (Standalone Release)<br>[Download and Documentation](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)**<br>
+**Hall Of Fame Plus (Standalone Release)<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Hall-Of-Fame-Plus-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/HallOfFamePlus)**<br>
+**Load Screen Plus (Standalone Release)<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/LoadScreenPlus-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/LoadScreenPlus)**
