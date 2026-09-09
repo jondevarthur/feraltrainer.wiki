@@ -28,11 +28,15 @@ A simple plugin that lets you define keys (or a similar item that only needs a b
   * 3 = sort by display name, then image (for grouping kinds of keys by visual)
 * `PREDEFINED_KEYS` - an array of arrays to predefine keys. If you put a record here in the format `["identifier","Display Name","image"]`, you can quickly call it by just specifying `keyringAdd("identifier")` rather than all three fields. Multiple must be separated by i.e. `[ [],[],[] ]`. Note that all values must be "wrapped in quote marks". 
 
+## Default Menu Handlers
+Default examples are added for the three main methods of accessing this menu - Pause Menu, Pokegear Menu and Item (`UseFromBag`). If you don't wish to use either the Pause or Pokegear Menu options, change the appropriate part of the `"condition"` line to `{ next false },`. <br>
+The UseFromBag handler will activate by default when using an item called [KEYRING] in items.txt - a default PBS file called items_keyring.txt is provided to show the optimal settings for this item. It should be a `FieldUse = Direct` item and, ideally, an unsellable `KeyItem`.
+
 ## Files 
 ### \Graphics\UI\pluginKeyring
 * \keyimages\ contains all images of keys. 
 * \backgrounds\ contains all background images. For a specific background for a specific key, name your background the same as the image of the key.
 ### \PBS\items_keyring.txt
-* Provided mostly as an example of how to set up a bag item to work with the UseItem handler.
+* Provided mostly as an example of how to set up a bag item to work with the `UseFromBag` handler.
 ### \Plugins\[JDA]Keyring 
 * Contains the plugin files.
