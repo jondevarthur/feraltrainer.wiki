@@ -61,6 +61,9 @@ _Adds adaptations of the Convert/Research function and Evolution Menus from the 
 <b>LOAD SCREEN PLUS (Standalone)</b> - easily modify your load screen by adding BGM, themes and the Feral Camera background system!
 * Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/LoadScreenPlus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/LoadScreenPlus) 
 
+<b>KEYRING (Standalone)</b> - store your keys (or similar) in a simple string rather than having them clog up your Key Items!
+* Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Keyring-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Keyring) 
+
 ***
 
 _AI USE DISCLOSURE: No AI was used in the creation of this plugin suite; the code is an absolute mess that looks like a beginner wrote it because I am an absolute mess who learned Ruby by making this suite. I might actually be able to fix any bugs because I bothered to know how it works._
