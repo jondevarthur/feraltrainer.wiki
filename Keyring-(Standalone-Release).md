@@ -11,6 +11,7 @@ A simple plugin that lets you define keys (or a similar item that only needs a b
 ## Added Values
 * `$PokemonGlobal.krKeyring` - your keys are stored in here as a readable array, if you know what you're doing.
 * `$PokemonGlobal.krKeytrail` - stores an array of just the key identifiers you have ever given the player, should you want to check if e.g. a key has been obtained and then removed.
+> This is mostly for puzzle use case purposes, but also lets you both 'use up' keys and only manage doors with self-switches if necessary.
 
 ## Settings
 * `DEFAULT_BG` - Located in Graphics/UI/pluginKeyring/backgrounds/. A custom background will be checked for in `/backgrounds/` using the image name of the key, this will be used if that cannot be found.
