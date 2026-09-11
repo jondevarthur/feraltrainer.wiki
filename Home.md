@@ -31,7 +31,7 @@ _A menu-maker disguised as a build-your-own-Fly alternative. Intended to build t
 
 <img width="24" height="32" alt="bagPocket6" src="https://github.com/user-attachments/assets/03ccb1d5-3dd9-4a45-825c-d2afde5384fb" /><b>  FERAL TALENTS</b>
 
-_A Trainer Card alternative built around adding additional stats and information to the game, with integrated Badge views, tool upgrade information, trade skill level summaries and info panels. Designed to handle the FT suite data primarily but easily modified to add whatever info you like._
+_A Trainer Card alternative built around adding additional stats and information to the game, with integrated Badge views, a reputation system with tracking and level tracking for Feral Trades. Designed to handle the default Essentials stats and FT suite data primarily but easily modified to add whatever info you like._
 * Initial Release: 1.0 (X) - Release Date TBD, est. Sept/Oct 2026 (Wave 2)
 
 <img width="22" height="32" alt="bagPocket3" src="https://github.com/user-attachments/assets/03cba88a-4431-47dd-9bac-6aa739ff3bf2" /> <b>  FERAL TAMER 
@@ -41,28 +41,32 @@ _Adds adaptations of the Convert/Research function and Evolution Menus from the 
 * Latest Release: 1.1 (Sun.1): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTamer) / [Demonstration Video](https://youtu.be/Dk7As8Mq-FU) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer--%E2%80%90-Documentation) / [Setup File Detailed Instructions](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Files)
 
 ***
-<b> _OTHER PLUGINS_</b>
+## _OTHER PLUGINS_
 
+### Feral Suite Add-Ons
 <b>FERAL CAMERA (not a plugin)</b> - a unified file directory setup for plugins that use the Feral Camera system. These are currently Feral Tamer and Triple Triad Menu Plus. 
 * Latest Release: Demonstration. [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Camera-%E2%80%90-Setup) / [Demo Files](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralCamera)
+
+### Default Essentials Expanders
+<b>DEX ART (Standalone)</b> - adds a new Pokemon Sprite style called 'Art', handled the same way as e.g. Front and Back sprites. Default methods add these to the Pokedex.
+* Latest Release: 1.0: [Download and Information](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)
+
+### Quality of Life
+<b>KEYRING (Standalone)</b> - store your keys (or similar) in a simple string rather than having them clog up your Key Items!
+* Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Keyring-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Keyring) 
 
 <b>UNIVERSAL HM/TMS (Standalone)</b> - makes it possible to designate moves as universally learnable rather than requiring them be present in every Pokemon's TutorMoves list.
 * Latest Release: 1.0: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Standalone)<br>
 
-<b>TRIPLE TRIAD MENU PLUS (Standalone)</b> - gives the Triple Triad menu an overhaul using the Feral Camera system.
-* Latest Release: 1.0: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/TripleTriadMenuPlus)
-
-<b>DEX ART (Standalone)</b> - adds a new Pokemon Sprite style called 'Art', handled the same way as e.g. Front and Back sprites. Default methods add these to the Pokedex.
-* Latest Release: 1.0: [Download and Information](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)
-
+### Neglected Menu Updates
 <b>HALL OF FAME PLUS (Standalone)</b> - adds additional Halls of Fame, so you can beat multiple Pokemon Leagues!
 * Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Hall-Of-Fame-Plus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/HallOfFamePlus) 
 
 <b>LOAD SCREEN PLUS (Standalone)</b> - easily modify your load screen by adding BGM, themes and the Feral Camera background system!
 * Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/LoadScreenPlus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/LoadScreenPlus) 
 
-<b>KEYRING (Standalone)</b> - store your keys (or similar) in a simple string rather than having them clog up your Key Items!
-* Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Keyring-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Keyring) 
+<b>TRIPLE TRIAD MENU PLUS (Standalone)</b> - gives the Triple Triad menu an overhaul using the Feral Camera system.
+* Latest Release: 1.0: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/TripleTriadMenuPlus)
 
 ***
 **Ideas I'm playing with but are not in the release pipeline and may never happen so are free to a good home (no further than just some on-paper sketching of how they might work - feel free to DM me on reddit or Eevee Expo if you'd like my notes):**<br>
