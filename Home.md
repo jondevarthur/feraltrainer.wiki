@@ -30,7 +30,7 @@ _Adds a multi-discipline 'blind' crafting system in the style of Star Ocean: The
 
 <img width="22" height="32" alt="bagPocket5" src="https://github.com/user-attachments/assets/8579e901-16f2-4340-aa7f-cf183bd87a29" /><b>  FERAL TRANSIT</b>
 
-_A menu-maker disguised as a build-your-own-Fly alternative. Intended to build the menus used when taking Ferries and Taxis, but robust enough to create Starter Selections, Wardrobes and other simple visual menus._ 
+_A menu-maker disguised as a build-your-own-Fly alternative. Designed primarily to build menus for systems like Ferries, Taxis and Subways, but robust enough to create Starter Selections, Wardrobes and other simple visual menus._ 
 > _Current working status: Basic 1.0 features implemented; bugfixes and feel testing._
 * Initial Release: 1.0 (Black) - Release Date TBD, est. Sept/Oct 2026 (Wave 2)
 
