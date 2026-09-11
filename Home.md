@@ -7,7 +7,7 @@ Feral Trainer is a comprehensive but modular set of Plugins for Pokemon Essentia
 <img width="24" height="32" alt="bagPocket4" src="https://github.com/user-attachments/assets/4ff6568d-31a0-4248-bcd9-3300075490f7" /><b>  FERAL TERMINAL</b>
 
 _Required install - manages the other Feral Trainer plugins and adds many of their individual attributes, as well as some methods and scripts used across multiple other Feral Trainer plugins._  
-> _Current implementation status: v1.0 complete, pending release._
+> _Current implementation status: v1.0 complete, pending release as part of Wave 2._
 * Initial Release: 1.0 (Green) - Release Date TBD, est. Sept/Oct 2026 (Wave 2)
 
 <img width="26" height="32" alt="bagPocket7" src="https://github.com/user-attachments/assets/381508e3-9c3d-45a3-9966-9845eb678f6d" /><b>  FERAL TERRAIN</b>
@@ -43,7 +43,8 @@ _A Trainer Card alternative built around adding additional stats and information
 <img width="22" height="32" alt="bagPocket3" src="https://github.com/user-attachments/assets/03cba88a-4431-47dd-9bac-6aa739ff3bf2" /> <b>  FERAL TAMER 
 (Standalone)</b>
 
-_Adds adaptations of the Convert/Research function and Evolution Menus from the Digimon Story games to PE. A standalone plugin; Feral Terminal is optional._
+_Adds adaptations of the Convert/Research function and Evolution Menus from the Digimon Story games to PE. A standalone plugin; Feral Terminal is optional._ 
+> _Current working status: released as part of Wave 1. Feature updates pending work on other plugins._
 * Latest Release: 1.1 (Sun.1): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTamer) / [Demonstration Video](https://youtu.be/Dk7As8Mq-FU) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer--%E2%80%90-Documentation) / [Setup File Detailed Instructions](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Files)
 
 ***
