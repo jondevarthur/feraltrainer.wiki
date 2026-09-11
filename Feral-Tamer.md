@@ -1,6 +1,6 @@
 # FERAL TAMER - HELP DOCUMENTATION
 <p align="center">
-<a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer/_edit#installation">Installation</a> - <a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer/_edit#conversion--research-menu">Conversion / Research Menu</a> - <a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer#troubleshooting">Conversion / Research Troubleshooting</a> - <a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer/_edit#evolution-menu">Evolution Menu</a> - <a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer#troubleshooting-1">Evolution Troubleshooting</a>
+<a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer/_edit#installation">Installation</a> - <a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer/_edit#conversion--research-menu">Conversion / Research Menu</a> - <a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer/_edit#evolution-menu">Evolution Menu</a> <br><a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer#troubleshooting">Conversion / Research Troubleshooting</a> - <a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer#troubleshooting-1">Evolution Troubleshooting</a>
 <br>
 <a href = "https://youtu.be/Dk7As8Mq-FU">Demonstration Video (Youtube)</a>
 </p>
