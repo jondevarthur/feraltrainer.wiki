@@ -3,9 +3,12 @@
 **Feral Tamer: <br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer--%E2%80%90-Documentation) - [Setup File Detail](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File) - [Files](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Files)**<br>
 **Feral Camera: <br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Camera-%E2%80%90-Setup) - [Demo Files](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralCamera)**
 ## Other Plugins
+### Quality of Life
 **Universal TM/HMs (Standalone Release)<br>  [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/UniversalHMTM)**<br>
-**Triple Triad Menu Plus (Standalone Release)<br> [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/TripleTriadMenuPlus)**<br>
+**Keyring (Standalone Release)<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Keyring-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Keyring)**<br>
+### Feature Expansions
 **Dex Art (Standalone Release)<br>[Download and Documentation](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)**<br>
+### Neglected Menus
 **Hall Of Fame Plus (Standalone Release)<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Hall-Of-Fame-Plus-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/HallOfFamePlus)**<br>
 **Load Screen Plus (Standalone Release)<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/LoadScreenPlus-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/LoadScreenPlus)**<br>
-**Keyring (Standalone Release)<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Keyring-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Keyring)**
+**Triple Triad Menu Plus (Standalone Release)<br> [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/TripleTriadMenuPlus)**
