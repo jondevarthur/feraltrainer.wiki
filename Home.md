@@ -65,7 +65,7 @@ _Adds adaptations of the Convert/Research function and Evolution Menus from the 
 * Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Keyring-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Keyring) 
 
 ***
-**Ideas I'm playing with but are not in the release pipeline and may never happen so are free to a good home (no further than just some on-paper sketching of how they might work):**<br>
+**Ideas I'm playing with but are not in the release pipeline and may never happen so are free to a good home (no further than just some on-paper sketching of how they might work - feel free to DM me on reddit or Eevee Expo if you'd like my notes):**<br>
 * War Table - in-game time-based passive missions.
 * Memory Chain Dungeon - unlock rooms on a grid map by consuming tokens that change the room. A semi-roguelike mode based on Kingdom Hearts: Chain of Memories.
 
