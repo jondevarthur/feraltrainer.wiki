@@ -32,7 +32,7 @@ _Click through for a brief Demo Video_
       * `"Identifier"` is what's used in combination with the NPC name to check if it's been seen - so for example, `jdaEmotionChecker("T_GARY","frustration")` will return as true / valid if you have seen that emotion animation combo play at least once.
 * `SCAN_DISTANCE` - Tiles around the player to check. Checks a perfect square this many tiles in each direction.
 * `SOUND_EFFECT` - SE to play when used
-* `COMMON_EVENT` - format is [true/false,id]. If true, the common event  ID will run at the end of the Emotion Seeker script. You can use this to have your player say "Oh, it looks like Gary's really upset" etc when the conditions are met. Set to false if you don't want to use this.
+* `COMMON_EVENT` - format is [true/false,id]. If true, the common event  ID will run at the end of the Emotion Seeker script. You can use this to have your player say "Oh, it looks like Gary's really upset" etc when the conditions are met, or maybe to turn on a new switch now that the emotion has been seen. Set to false if you don't want to use this.
 <img src="https://github.com/user-attachments/assets/f455c833-351d-45df-950d-72984011a765" />
 
 ## Activation
