@@ -1,0 +1,54 @@
+The Emotion Seeker, based on a request from a reddit user, is a simple workflow:
+- The player 'pings' nearby NPCs
+- Those NPCs play animations showing their 'emotions'.
+- A record that emotion has been seen is added to the player's internal stats.
+
+This can be used for more than just emotions (an overly elaborate way to check who wants to play Triple Triad, perhaps? A slimline Versus Seeker?) - this is just the intended use.
+
+[![Emotion Seeker Demo](https://github.com/user-attachments/assets/370154e3-61da-4698-874a-ce27db388e10)](https://www.youtube.com/watch?v=jwbkg_JlN9A)
+
+_Click through for a brief Demo Video_
+
+## Installation
+* Copy the contents to `\Plugins\`
+* All necessary settings are in the only script file included, 00_script.rb
+
+## Functions
+* `jdaEmotionSeeker`  - This is pings the nearby NPCs. Ideally, you the player should not need to call this directly but through either an item or a hotkey (see below).
+* `jdaEmotionChecker("npcname","key")` - This returns true or false if you have seen the emotion.
+* `jdaGetEmotionUses` - This is a simple count of how many times you've used the power.
+* `jdaGetEmotionNPCs` - This is a count of how many times you've ping'd any NPC - e.g. if you use it and three NPCs respond, it increases by 3. If you keep using it, it keeps increasing, this is not unique NPCs.
+
+## Setup
+* `DEFAULT_EMOTION` - this is the default RPG Maker XP animation ID that plays for any NPC with `NPC:` in their name but no entry in the actual script.
+* `NPC_NPCNAME` - to set up NPCs, add new lines to the code in the format `NPC_NAME` (all uppercase). In-game, this translates to including in the event name of your NPC the following: `NPC:NAME:NPC` (see below for an example event). 
+  * Each NPC definition is a nested array ( `[ [],[],[],etc ]` ) of definitions. Each entry in the array is the 'stage' of their emotions. When you 
+  * The first entry is the NPC's default. This will *always* play when the NPC is pinged and no other conditions are met.
+  * Each entry is in the format `[Animation ID, Game Switch, "identifier"]`
+    * `Animation ID` is a default RPG Maker XP animation - e.g. the Grass Rustle effect is ID 1. These must be valid or the animation won't play and Essentials may get upset with you.
+    * `Game Switch` are standard game switches (e.g. switch 1 is Starting Over). If these are turned on, the animation will play and it will be marked as seen. If no game switches are active, the very first entry will be used. The first entry will always be the NPC's 'default' state, so it doesn't need a game switch.
+      * Entries are checked in order and the last valid one is used - if you have game switches 200 and 201 specified, and turn on both, 201 will be the one that activates.
+    * `"Identifier"` is just a unique line for that NPC to identify it, so you can check if it's been seen. These only need to be unique with an NPC - so `T_GARY` and `SAILOR` can both have `"angry"`, but `T_GARY` should only have `"angry"` once. This is what you check to see if an emotion has been seen.
+      * `"Identifier"` is what's used in combination with the NPC name to check if it's been seen - so for example, `jdaEmotionChecker("T_GARY","frustration")` will return as true / valid if you have seen that emotion animation combo play at least once.
+* `SCAN_DISTANCE` - Tiles around the player to check. Checks a perfect square this many tiles in each direction.
+* `SOUND_EFFECT` - SE to play when used
+* `COMMON_EVENT` - format is [true/false,id]. If true, the common event  ID will run at the end of the Emotion Seeker script. You can use this to have your player say "Oh, it looks like Gary's really upset" etc when the conditions are met. Set to false if you don't want to use this.
+<img src="https://github.com/user-attachments/assets/f455c833-351d-45df-950d-72984011a765" />
+
+## Activation
+
+### Hotkey
+This is not natively supported, because button presses on the overworld are handled in one long script in the default Essentials `Scene_Map`. If you want to add it so it triggers on the `AUX1` button (Q) (as an example), insert (don't replace) the following lines at around line 199, just above the line `elsif Input.Trigger?(Input::SPECIAL)`.
+> `elsif Input.trigger?(Input::AUX1)`<br>
+> `  jdaEmotionSeeker`
+
+### Item Handler
+This is natively supported, but the item is not defined - you must do this yourself in items.txt in \PBS\. This would be an item version that you can key into your registered button like a bike. These are defined in 00_Script.rb also, with the default item symbol `:EMOTIONSEEKER`. The following is the recommended items.txt definition, though you can also just clone e.g. the Itemfinder:
+> `[EMOTIONSEEKER]`<br>
+> `Name = Emotion Seeker`<br>
+> `NamePlural = Emotion Seeker`<br>
+> `Pocket = 8`<br>
+> `Price = 0`<br>
+> `FieldUse = Direct`<br>
+> `Flags = KeyItem`<br>
+> `Description = Sense auras.`<br>
