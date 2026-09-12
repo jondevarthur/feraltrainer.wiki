@@ -5,9 +5,10 @@
 ## Other Plugins
 ### Quality of Life
 **Universal TM/HMs (Standalone Release)<br>  [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/UniversalHMTM)**<br>
-**Keyring (Standalone Release)<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Keyring-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Keyring)**<br>
-### Feature Expansions
+### New Features
 **Dex Art (Standalone Release)<br>[Download and Documentation](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)**<br>
+**Keyring (Standalone Release)<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Keyring-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Keyring)**<br>
+**Emotion Seeker (Standalone Release)<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Emotion-Seeker-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/EmotionSeeker)**<br>
 ### Neglected Menus
 **Hall Of Fame Plus (Standalone Release)<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Hall-Of-Fame-Plus-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/HallOfFamePlus)**<br>
 **Load Screen Plus (Standalone Release)<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/LoadScreenPlus-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/LoadScreenPlus)**<br>
