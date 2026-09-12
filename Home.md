@@ -54,13 +54,17 @@ _Adds adaptations of the Convert/Research function and Evolution Menus from the 
 <b>FERAL CAMERA (not a plugin)</b> - a unified file directory setup for plugins that use the Feral Camera system. These are currently Feral Tamer and Triple Triad Menu Plus. 
 * Latest Release: Demonstration. [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Camera-%E2%80%90-Setup) / [Demo Files](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralCamera)
 
-### <u>Default Essentials Expanders</u>
+### <u>New Features</u>
 <b>DEX ART (Standalone)</b> - adds a new Pokemon Sprite style called 'Art', handled the same way as e.g. Front and Back sprites. Default methods add these to the Pokedex.
 * Latest Release: 1.0: [Download and Information](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)
 
-### <u>Quality of Life</u>
 <b>KEYRING (Standalone)</b> - store your keys (or similar) in a simple string rather than having them clog up your Key Items!
 * Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Keyring-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Keyring) 
+
+<b>EMOTION SEEKER (Standalone)</b> - see the true feelings of your NPCs (or something else if you'd prefer!)
+* Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Emotion-Seeker-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/EmotionSeeker) 
+
+### <u>Quality of Life</u>
 
 <b>UNIVERSAL HM/TMS (Standalone)</b> - makes it possible to designate moves as universally learnable rather than requiring them be present in every Pokemon's TutorMoves list.
 * Latest Release: 1.0: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Standalone)<br>
