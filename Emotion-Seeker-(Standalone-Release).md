@@ -3,7 +3,13 @@ The Emotion Seeker, based on a request from a reddit user, is a simple workflow:
 - Those NPCs play animations showing their 'emotions'.
 - A record that emotion has been seen is added to the player's internal stats.
 
-This can be used for more than just emotions (an overly elaborate way to check who wants to play Triple Triad, perhaps? A slimline Versus Seeker?) - this is just the intended use.
+This can be used for more than just emotions, this is just the intended use. [Full documentation is available here.](https://github.com/jondevarthur/feraltrainer/wiki/Emotion-Seeker-(Standalone-Release))
+
+Alternative Use Suggestions:
+* Showing potential Triple Triad opponents
+* An alternative, slimline Versus Seeker
+* Showing Interaction Markers in the style of FFVII/IX
+* Puzzle solutions / hints
 
 [![Emotion Seeker Demo](https://github.com/user-attachments/assets/370154e3-61da-4698-874a-ce27db388e10)](https://www.youtube.com/watch?v=jwbkg_JlN9A)
 
