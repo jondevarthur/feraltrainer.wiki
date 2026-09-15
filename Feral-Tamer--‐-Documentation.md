@@ -58,6 +58,7 @@ Research is obtained at the start of Battle, matching the Digimon Story games. I
 
 ## EVOLUTION MENU
 <img alt="pkmnEvo" src="https://github.com/user-attachments/assets/0fe0762b-eaa3-42a1-badf-499f00eeddbb" />
+<img alt="evohistoryoptions" src="https://github.com/user-attachments/assets/d5f25860-54d2-4712-b858-10b5e31fa321" />
 <br>This section will primarily cover the features and settings related to the Evolution Menu.<br>
 
 ### SETTING UP <br>
