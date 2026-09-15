@@ -42,8 +42,8 @@ _Click through for a brief Demo Video_
       * 4 - game variable greater than - value is a game variable, data is the value the variable must be greater than.
     * map type is one of three integers, adjusting whether the player's current map will be checked (allowing things like one NPC definition across multiple instances, default essentials follower support etc).
       * 0 - no map will be checked, map data is not used
-      * 1 - inclusive, your current map id must be in the array of `[map ids]`
-      * 2 - exclusive, your current map id must not be in the array of `[map ids]`
+      * 1 - inclusive, your current map id must be in the array of `[map data]`
+      * 2 - exclusive, your current map id must not be in the array of `[map data]`
 * `SCAN_DISTANCE` - Tiles around the player to check. Checks a perfect square this many tiles in each direction.
 * `SOUND_EFFECT` - SE to play when used
 * `COMMON_EVENT` - format is [true/false,id]. If true, the common event  ID will run at the end of the Emotion Seeker script. You can use this to have your player say "Oh, it looks like Gary's really upset" etc when the conditions are met, or maybe to turn on a new switch now that the emotion has been seen (maybe a psychic NPC gets mad at the invasion of privacy!). Set to false if you don't want to use this.
