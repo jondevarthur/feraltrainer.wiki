@@ -38,6 +38,7 @@ Two PBS files are supplied:
 * 00_readme - basic readme file for quick reference
 * 01_setup - **contains all essential setup code for both convert and evolution menus**. While no changes are required for other files, this one will require some amount of tweaking to meet your needs. A [detailed description of this file is provided](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File).
 * 01a_evolutionhandler - contains the alternative approach to evolution handlers used by the evolution menu. While you do not need to touch this, editing will be necessary if you either a) add new methods of evolution or b) want to change the 'explanation' text that shows on the screen to say what the evolution method is.
+* 01b_talents_compatability - contains settings for Feral Talents. Please see that plugin for instructions (when released).
 * 02_code_convert - handles various calls needed for conversion/research.
 * 03_code_digivolution - handles various calls needed for the digivolution menu.
 * 04_code_screens - handles the actual code for both menus.
