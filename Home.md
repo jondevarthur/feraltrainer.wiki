@@ -24,7 +24,7 @@ _Adds environmental interactors in the form of tools to expand dungeon and gener
 
 <img width="22" height="32" alt="bagPocket1" src="https://github.com/user-attachments/assets/4851fdc7-abc8-4945-8739-b01e62a0cc27" /><b>  FERAL TRADES</b>
 
-_Adds a multi-discipline 'blind' crafting system in the style of Star Ocean: The Second Story (i.e. recipe-less, where crafting is based on inputs not desired output). Implements three varieties of crafting - Single Item (e.g. always Clay for Sculpting), Single Chosen Item (any metal from the bag for Metalwork) and Multiple Chosen Item (combining any two metals from the bag for Blacksmithing)._  
+_Adds a multi-discipline 'blind' crafting system in the style of Star Ocean: The Second Story (i.e. based on the input item not desired output). Implements three varieties of crafting - Single Item (e.g. always Clay for Sculpting), Single Chosen Item (any metal from the bag for Metalwork) and Multiple Chosen Item (combining any two metals from the bag for Blacksmithing)._  
 > _Current working status: final feature implementation (batch crafting, customisable levels) and bugfixes._
 * Initial Release: 1.0 (Diamond) - Release Date TBD, est. Sept/Oct 2026 (Wave 2)
 
