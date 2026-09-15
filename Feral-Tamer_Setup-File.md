@@ -109,6 +109,9 @@ An array in the format `[Help Button, Swap To Devolution, Swap To Evolution]`. C
 
 **CAMERA** - `EVOLUTION_CAMERASUBFOLDER` <br> If true, will check `Graphics\UI\pluginFeralCamera\feraltamer_conversion` for Camera images. If false, will use the default `Graphics\UI\pluginFeralCamera\` folder.
 
+**HISTORY** - `EVOLUTION_HISTORYLENGTH`<br>
+`_New Feature (1.2). _` - Pokemon now track their own evolution history. This value sets the limit of history kept - e.g. 5 means 5 records. If set to 0, 
+
 **DEVOLUTION** - `DEVOLVE_STYLE` + `DEVOLUTION_ALLOWED` + `DEVOLUTION_PENALTY`<br>
 `DEVOLVE_STYLE` is an array of possible devolution methods. The devolution list for a Pokemon will be every non-form Pokemon that can evolve into your Pokemon. These methods are a defined list of possible ways to devolve - a new method, `:PreviouslyOwned` has been added as the standard Digimon Story method but this will accept any Evolution Method within reason.<br>
 
