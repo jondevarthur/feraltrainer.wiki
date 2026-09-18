@@ -51,7 +51,7 @@ _Adds adaptations of the Convert/Research function and Evolution Menus from the 
 
 _A basic, standalone equipment setup for your Pokemon! Adds a new equipment definition to every Pokemon, and a new menu for managing equipment (and traditional held items)! 1.0 is targeting only affecting base stats - at this stage, equipment impacting moves etc will be left to developers. Includes Auto-ReEquip for consumed Held Items._  
 > _Current working status: In testing; mostly ready for release pending final checks and documentation._
-* Initial Release: 1.0 (Sword) - Release Date TBD, est. Wave 2 or 3.
+* Initial Release: 1.0 (Sword) - Release Date est. late Sept 2026 (Wave 1.5)
 
 ***
 ## _OTHER PLUGINS_
