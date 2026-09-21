@@ -89,6 +89,8 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 **Ideas I'm playing with but are not in the release pipeline and may never happen so are free to a good home (no further than just some on-paper sketching of how they might work - feel free to DM me on reddit or Eevee Expo if you'd like my notes):**<br>
 * War Table - in-game time-based passive missions.
 * Memory Chain Dungeon - unlock rooms on a grid map by consuming tokens that change the room. A semi-roguelike mode based on Kingdom Hearts: Chain of Memories.
+* Licence Grid - trade BP to expand across a grid, unlocking new moves as an alternative to TMs/HMs etc.
+  * Possibly integrate with Feral Tank to allow unlocking bonuses on Pokemon-specific boards?
 
 ***
 
