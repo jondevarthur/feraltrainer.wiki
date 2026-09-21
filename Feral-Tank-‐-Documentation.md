@@ -61,3 +61,30 @@ Setting up your equipment system is easy. The majority of work will be in defini
 * `ALLOW_PARTYMENU_HELDITEMS` - if false, disables the Party Menu held items management option. If true, operates as normal. Adjustments have been made to the Party Menu item functions to accommodate; these updated handlers are in the `03_menu` file. Using the Party Menu Give/Take item functions will automatically disable Auto-Equip (to avoid bugs); it is recommended you give your players a single point of contact.
 
 ## Equipment Setup
+The file `01_setup_equipment` contains the lengthy checks necessary to make your equipment have an effect. This is handled via script to avoid rendering Items.txt potentially incompatible with other plugins, and in doing so enables more than simple additions. It breaks down as follows:
+### Boost Definitions
+Simple stat boosts are defined in ftEquipmentBoosts. It goes in sections: HP, Attack, Defense, Special Attack, Special Defense and Speed, in that order.
+* Each stat also has the 5 types of boost possible: "base" (base stats), "iv" (IVs), "ev" (EVs), "level" (bonuses based on level) and "flat" (a flat rate number added at the end on top of all other bonuses). It is under these headings that you should place your code. You only need to fill out the sections used; a blank section will just return +0.
+* Note that the calculations are as follows, and the values used are that Pokemon's value + all boosts from items to that value.
+  * HP: (base HP stat x 2) + IVs + (EVs/4) * (level/100) + level + 10 + flat rate
+  * All others: (base HP stat x 2) + IVs + (EVs/4) * ((level/100) + 5 * nature bonus / 100) + flat rate
+* Values may be negative - redundancies are added to return a minimum stat of 1.
+* Values may also be calculations - `($player.party.length - 1 ) * 2` will add + 2 for every Pokemon in the party other than the wearer, for example.
+* The suggested format is an array of items, in the format `[:WOODENCROWN,:MYTHRILCROWN,:KINGSCROWN].include?(i)`
+  * `i` is the current equipment item being assessed
+  *`.include?` means that it is checking if the item is listed in the [array] - if it is there, it adds the number. If it isn't, it doesn't!
+    * Everything must be valid ruby language:
+> `if [check]` - the starting check, you can only add this once at the very beginning.<br>
+> `elsif [check]` - 'else if', for if there's more than one thing to check; you can add as many of these as you want.<br>
+> `else` - only if you want something to happen whenever none of the other checks, and should just be the word else with no other conditions; you can only add this once as the final check.<br>
+> `end` - must be present to say 'stop checking please'!
+* The value used for the calculation is `boost` - so your increase should be `boost += 10` or `boost -= 25`, for example.
+
+### Nature Definitions
+You can override natures also - _only_ for the purposes of calculating stats! This does not change the Pokemon's actual definition in any other way, and moves or items that require specific natures will not be affected.
+* This is just a simple list of items and then, per item, what nature to use instead.
+
+### Description Overrides
+Item descriptions are often far too long for the small amount of space at the bottom of the screen available for text. As a result, you can override that text here. Be aware that you have 44 characters' worth of space before it cuts off.
+* This is a simple list of `if this, description = that`. You can also use `elsif [:WOODENBOOTS,:MYTHRILBOOTS,:KINGSBOOTS].include?(item)` etc for multiple items with the same description.
+* Please note this description is simple text and does not support markup, special characters like `\n` or `\v[1]`, icons or images.
