@@ -1,3 +1,9 @@
+<p align="center">
+<a href = "https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTank">Download</a> - <a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Documentation#installation">Installation</a> - <a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Documentation#setup">Setup File</a> <br><a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Documentation#equipment-setup">Equipment Setup</a> - <a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Readme">Readme</a>
+<br>
+<a href = "https://youtu.be/4ddCwAIiJmY"><img width="480" height="280" alt="feraltanklogo" src="https://github.com/user-attachments/assets/2b495f02-ac11-47a7-aade-5af6b7ff8391" /></a>
+</p>
+
 Welcome to Feral Tank, a simple equipment system for Pokemon Essentials v21.1! 
 Feral Tank introduces simple new properties to the behind-the-scenes definitions of Pokemon to allow storage of 'equipment' (i.e. a simple list of items the Pokemon is holding, similar to Held Items). To make life simple, it also lets you handle Held Items from the same screen!
 * You define equip slots in the settings and then give any item the same definition as an item flag - then as long as your Player has that item, they can equip it to that slot on any Pokemon!
