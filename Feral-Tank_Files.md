@@ -1,4 +1,4 @@
-This page goes over the various files installed and used by Feral Tank by default. This section is organised by the structure of the \Folders\. Looking for the download? [Click here!](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTamer)
+This page goes over the various files installed and used by Feral Tank by default. This section is organised by the structure of the \Folders\. Looking for the download? [Click here!](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTank)
 
 ## \Graphics\Items\
 ### Optional Files:
