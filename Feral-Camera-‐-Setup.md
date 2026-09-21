@@ -4,6 +4,7 @@ Feral Camera is a simple series of folders used by multiple plugins, located at 
 Subfolders are added for each plugin - these folders are **only** checked if the relevant setting is turned on in that plugin's setup file. Current subfolders are:
 * `\feraltamer_conversion\`
 * `\feraltamer_evolution\`
+* `\FeralTank\`
 * `\tripletriadmenuplus\`
 * `\UI_LoadPlus\`
 
