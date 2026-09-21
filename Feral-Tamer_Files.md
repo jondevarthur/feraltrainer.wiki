@@ -11,7 +11,7 @@ The following only show as part of Evolution method detail descriptions and can 
 Redundant files (to be removed in future updates, they remain in case those updates require them again):
 * ConvertForm, convertShiny
 
-## \Graphics\UI\plugin\FeralTamer\
+## \Graphics\UI\pluginFeralTamer\
 * basestats, basestats_shadow, ratebar - graphics used for the various data bars across both menus.
 * choice 0, choice tech - choice window frames used in place of defaults. These are defined in the setup menu; copy any others that you use here. 
 * conv_ready, conv_ready_max - displays on the conversion screen to indicate the Pokemon is ready to convert from data. _max is used when the rate is 200%.
