@@ -47,7 +47,7 @@ _Adds adaptations of the Convert/Research function and Evolution Menus from the 
 > _Current working status: released as part of Wave 1. Feature updates pending work on other plugins._
 * Latest Release: 1.1 (Sun.1): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTamer) / [Demonstration Video](https://youtu.be/Dk7As8Mq-FU) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer--%E2%80%90-Documentation) / [Setup File Detailed Instructions](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Files)
 
-<img width="18" height="32" alt="bagPocket9" src="https://github.com/user-attachments/assets/3fffa202-fac5-4c63-a8b2-2196134a36b2" /><b>  FERAL TABARD (Standalone)</b>
+<img width="18" height="32" alt="bagPocket9" src="https://github.com/user-attachments/assets/3fffa202-fac5-4c63-a8b2-2196134a36b2" /><b>  FERAL TANK (Standalone)</b>
 
 _A basic, standalone equipment setup for your Pokemon! Adds a new equipment definition to every Pokemon, and a new menu for managing equipment (and traditional held items)! 1.0 is targeting only affecting base stats - at this stage, equipment impacting moves etc will be left to developers. Includes Auto-ReEquip for consumed Held Items._  
 > _Current working status: In testing; mostly ready for release pending final checks and documentation._
