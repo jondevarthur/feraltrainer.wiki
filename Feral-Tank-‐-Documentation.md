@@ -1,9 +1,14 @@
 Feral Tank introduces simple new properties to the behind-the-scenes definitions of Pokemon to allow storage of 'equipment'. To make life simple, it also lets you handle Held Items!
+
+<a href = "https://youtu.be/4ddCwAIiJmY"><img width="480" height="280" alt="feraltanklogo" src="https://github.com/user-attachments/assets/2b495f02-ac11-47a7-aade-5af6b7ff8391" /></a>
+
 ## POTENTIAL FUTURE UPDATES
 All items listed are pending the practicalities of implementation and are noted purely for reference.
 * Trainer equipment support (this would change too much and increase the incompatibility of plugins dramatically, from my current perspective).
 * Items.txt PBS effect and short description support (this would change too much and increase the incompatibility of plugins dramatically, from my current perspective).
 * Default Essentials Item_Effect and Move integration (this affects a *lot* and would have big, echoing effects to other plugins - it's unlikely).
+
+<img alt="feral tank examples" src="https://github.com/user-attachments/assets/9a883c1d-d308-405d-b80b-6201b938437d" />
 
 ## INSTALLATION
 * Add the Plugin to your Essentials install in the traditional method, merging the relevant folders. The Plugin consists of three Folders, \Graphics, \Plugins and \PBS. \Graphics and \Plugins are required, \PBS is optional.
