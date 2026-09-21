@@ -1,6 +1,7 @@
 **[About This Plugin Suite](https://github.com/jondevarthur/feraltrainer/wiki)**
 ## Documentation and Help
 **Feral Tamer: <br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer--%E2%80%90-Documentation) - [Setup File Detail](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File) - [Files](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Files)**<br>
+**Feral Tank: <br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Documentation) - [Readme](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Readme) - [Files](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTank)**<br>
 **Feral Camera: <br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Camera-%E2%80%90-Setup) - [Demo Files](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralCamera)**
 ## Other Plugins
 ### Quality of Life
