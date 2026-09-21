@@ -59,3 +59,5 @@ Setting up your equipment system is easy. The majority of work will be in defini
 
 ### Other Settings:
 * `ALLOW_PARTYMENU_HELDITEMS` - if false, disables the Party Menu held items management option. If true, operates as normal. Adjustments have been made to the Party Menu item functions to accommodate; these updated handlers are in the `03_menu` file. Using the Party Menu Give/Take item functions will automatically disable Auto-Equip (to avoid bugs); it is recommended you give your players a single point of contact.
+
+## Equipment Setup
