@@ -1,7 +1,11 @@
 A simple plugin that lets you define keys (or a similar item that only needs a binary owned / not owned check) in the game's internal data rather than defining them all in Items.txt just to clog up your Key Items.
 
 ## Script Calls
-* `keyringAdd("identifier","Display Name","image","description")` - adds a key to your keyring. Will also updated existing keys (e.g. `keyringAdd("unknownkey","??? Key","key_unknown","What is this?")` will add a mystery key; later, when it's owner is revealed, you can use `keyringAdd("unknownkey","Clefable's Key","key_Clefable","This Key was used by Clefable to open the Black Door.")` to identify the key's real owner).
+* `keyringAdd("identifier","Display Name","image","description")` - adds a key to your keyring. 
+  * Will also update existing keys if you pass an identifier the player already has.
+    * As an example, `keyringAdd("unknownkey","??? Key","key_unknown","What is this?")` will add a mystery key. 
+    * When it's owner is revealed, you can use `keyringAdd("unknownkey","Clefable's Key","key_Clefable","This Key was used by Clefable to open the Black Door.")` to reflect the story update.
+    * You can pass `-1` for name and image, and omit the description, to leave fields the same - for example, `keyringAdd("unknownkey","Clefable's Strange Key",-1)` would leave the key the same except for the name.
   * `keyringAdd("identifier")` is also valid - this will pull the name and image from either a match in `PREDEFINED_KEYS` below or the default values.
 * `keyringRemove("identifier")` - removes that key from your keyring. This cannot be undone; it must be added again as if brand new.
 * `keyringOwned?("identifier")` - returns true or false depending on whether the key is owned by the player. If you add "true" after the identifier ( `keyringOwned?("identifier",true)` ), it will delete the key after doing the check - mainly used for simple key checks where the key is consumed after using, only if you'd like to simplify things.
