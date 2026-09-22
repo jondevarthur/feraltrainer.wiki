@@ -59,15 +59,25 @@ Setting up your equipment system is easy. The majority of work will be in defini
 
 ### Banned Slot Settings:
 * `BAN_SLOTS` - an array of arrays in where the sub-arrays are in the format `[:SPECIES,form_id]`. With these combinations, you can block certain Pokemon from using specific slots entirely (e.g. since Rotom does not have legs, it shouldn't have leg armor). It is an array of arrays in the same order as the `EQUIP_SLOTS` array. If `form_id` is -1, any form will be counted. For example, `[ [ [:TYNAMO,-1],[:ROTOM,1]],[:KYUREM,1],[:MAGIKARP,-1],[:GYARADOS,-1] ] ]` would mean Tynamo (any form) and Rotom (form 1) will not be able to use the first slot, and Kyurem (form 1), Magikarp (any form) and Gyarados (any form) cannot use the second slot.
+
+### Hold Item Settings:
 * `HOLDITEM_ADDITIONALBANS` - an array of item flags that are banned from being used as held items. It is recommended you put the item flags from your equip slots here. This will be overridden by the presence of a valid helditem_flag and should be used to eliminate anything not in the default ban list (HM/TM, Key Items) and/or that belongs only in other slots.
+* `ALLOW_PARTYMENU_HELDITEMS` - if false, disables the Party Menu held items management option. If true, operates as normal. Adjustments have been made to the Party Menu item functions to accommodate; these updated handlers are in the `03_menu` file. Using the Party Menu Give/Take item functions will automatically disable Auto-Equip (to avoid bugs); it is recommended you give your players a single point of contact.
 
 ### Auto-Equip Settings:
 * `ENABLE_AUTOEQUIP` - if true, every Pokemon will always be able to use Auto-Equip as long as they have a valid held item.
 * `TOGGLESWITCH_AUTOEQUIP` - Auto-Equip can only be used when this switch is turned on. Set to 0 to not use, otherwise set to a Game Switch ID. 
 * `RIBBON_AUTOEQUIP` - As a final option, you can toggle Auto-Equip availability per Pokemon via ribbons. Set to `RIBBON_AUTOEQUIP = nil` if you don't want to use.
 
-### Other Settings:
-* `ALLOW_PARTYMENU_HELDITEMS` - if false, disables the Party Menu held items management option. If true, operates as normal. Adjustments have been made to the Party Menu item functions to accommodate; these updated handlers are in the `03_menu` file. Using the Party Menu Give/Take item functions will automatically disable Auto-Equip (to avoid bugs); it is recommended you give your players a single point of contact.
+### Move Settings:
+* `UNIVERSALMOVES` - if true, any move learnable from a piece of equipment can be learned by any Pokemon. If false, it must still be traditionally compatible (listed as a tutor move or egg move etc).
+* `FORGETMOVES` - if true, any moves taught by equipment items will be forgotten when the item is unequipped.
+* `FORGETMESSAGE_SHOW` - if true, show the message below.
+* `FORGETMESSAGE` - An array of three parts of a message - displays in the format (part1)(pokemon name)(part2)(move name)(part3) without spaces.
+  * For example, "Oh! Pikachu forgot how to use Thunderbolt..." would be ["Oh! "," forgot how to use ","..."]. You can leave a portion blank by just using "".
+* `LEARNONCE` - if true, a Pokemon can only learn a move from a piece of equipment once. This is a per-individual-Pokemon block; that item will still teach the same move to other Pokemon once.
+  * Note, move learning plays by the same rules as applying a TM/HM - you will only get a confirmation check if you have to overwrite a move. If you equip an item to a Pokemon with empty slots, it will learn the move and will not be able to again in the future if this is true.
+  * If an item teaches multiple moves, a Pokemon can learn one (or multiple) and not all of them. If this happens, the next time the item is equipped, only moves previously learned will be skipped; any that have not been learned before from that item will have an opportunity to be learned.
 
 ## Equipment Setup
 The file `01_setup_equipment` contains the lengthy checks necessary to make your equipment have an effect. This is handled via script to avoid rendering Items.txt potentially incompatible with other plugins, and in doing so enables more than simple additions. It breaks down as follows:
@@ -92,6 +102,9 @@ Simple stat boosts are defined in ftEquipmentBoosts. It goes in sections: HP, At
 ### Nature Definitions
 You can override natures also - _only_ for the purposes of calculating stats! This does not change the Pokemon's actual definition in any other way, and moves or items that require specific natures will not be affected.
 * This is just a simple list of items and then, per item, what nature to use instead.
+
+### Move Definitions
+In a similar setup to nature, sets an array of moves based on the item. Moves must be an [array], even if there is only one move inside. Multiple moves are allowed.
 
 ### Description Overrides
 Item descriptions are often far too long for the small amount of space at the bottom of the screen available for text. As a result, you can override that text here. Be aware that you have 44 characters' worth of space before it cuts off.
