@@ -65,10 +65,10 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 * Latest Release: 1.0: [Download and Information](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)
 
 <b>KEYRING (Standalone)</b> - store your keys (or similar) in a simple string rather than having them clog up your Key Items!
-* Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Keyring-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Keyring) 
+* Latest Release: 1.1: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Keyring-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Keyring) 
 
 <b>EMOTION SEEKER (Standalone)</b> - see the true feelings of your NPCs (or something else if you'd prefer!)
-* Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Emotion-Seeker-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/EmotionSeeker) 
+* Latest Release: 1.1: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Emotion-Seeker-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/EmotionSeeker) 
 
 ### <u>Quality of Life</u>
 
@@ -83,7 +83,7 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 * Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/LoadScreenPlus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/LoadScreenPlus) 
 
 <b>TRIPLE TRIAD MENU PLUS (Standalone)</b> - gives the Triple Triad menu an overhaul using the Feral Camera system.
-* Latest Release: 1.0: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/TripleTriadMenuPlus)
+* Latest Release: 1.1: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/TripleTriadMenuPlus)
 
 ***
 **Ideas I'm playing with but are not in the release pipeline and may never happen so are free to a good home (no further than just some on-paper sketching of how they might work - feel free to DM me on reddit or Eevee Expo if you'd like my notes):**<br>
