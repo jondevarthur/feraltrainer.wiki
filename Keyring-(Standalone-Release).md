@@ -1,7 +1,7 @@
 A simple plugin that lets you define keys (or a similar item that only needs a binary owned / not owned check) in the game's internal data rather than defining them all in Items.txt just to clog up your Key Items.
 
 ## Script Calls
-* `keyringAdd("identifier","Display Name","image")` - adds a key to your keyring. Will also updated existing keys (e.g. `keyringAdd("unknownkey","??? Key","key_unknown")` will add a mystery key; later, when it's owner is revealed, you can use `keyringAdd("unknownkey","Clefable's Key","key_Clefable")` to identify the key's real owner).
+* `keyringAdd("identifier","Display Name","image","description")` - adds a key to your keyring. Will also updated existing keys (e.g. `keyringAdd("unknownkey","??? Key","key_unknown","What is this?")` will add a mystery key; later, when it's owner is revealed, you can use `keyringAdd("unknownkey","Clefable's Key","key_Clefable","This Key was used by Clefable to open the Black Door.")` to identify the key's real owner).
   * `keyringAdd("identifier")` is also valid - this will pull the name and image from either a match in `PREDEFINED_KEYS` below or the default values.
 * `keyringRemove("identifier")` - removes that key from your keyring. This cannot be undone; it must be added again as if brand new.
 * `keyringOwned?("identifier")` - returns true or false depending on whether the key is owned by the player. If you add "true" after the identifier ( `keyringOwned?("identifier",true)` ), it will delete the key after doing the check - mainly used for simple key checks where the key is consumed after using, only if you'd like to simplify things.
@@ -16,8 +16,10 @@ A simple plugin that lets you define keys (or a similar item that only needs a b
 ## Settings
 * `DEFAULT_BG` - Located in Graphics/UI/pluginKeyring/backgrounds/. A custom background will be checked for in `/backgrounds/` using the image name of the key, this will be used if that cannot be found.
 * `WINDOWSKIN` - Overrides the Windowskin when generating the list of keys. Set to "default" to use your player's current in-game windowskin. Located in the default windowskin folder, these will be the "choice" format images by default (i.e. menu skins, not message skins).
+* `MESSAGESKIN` - Overrides the Windowskin when generating the description of keys. Set to "default" to use your player's current in-game message skin. Located in the default windowskin folder, these will be the "speech" format images by default.
 * `DEFAULT_KEYNAME` - Fallback used in case of error. Should theoretically never actually end up being used in game.
 * `DEFAULT_KEYGRAPHIC` - Used if a given key graphic does not exist. All images of keys are kept in Graphics/UI/pluginKeyring/keyimages/. If you don't want to use key images, just set this to a blank, 1x1 transparent image.
+* `DEFAULT_DESCRIPTION` - Used if no description is available.
 * `IMAGESTYLE` - In the format [Style, X modifier, Y modifier]. Styles are:
   * 0 - "absolute" style. Places the key image at coordinate 0,0 (top-left), modified by the X and Y values given.
   * 1 - "relative" style. Centers the key image horizontally at halfway between the left-edge of the screen and the left-edge of the key list windowbox, and halfway down the screen vertically, both modified by the X and Y value given.
@@ -27,7 +29,7 @@ A simple plugin that lets you define keys (or a similar item that only needs a b
   * 1 = sort by Display Name
   * 2 = sort by identifier
   * 3 = sort by display name, then image (for grouping kinds of keys by visual)
-* `PREDEFINED_KEYS` - an array of arrays to predefine keys. If you put a record here in the format `["identifier","Display Name","image"]`, you can quickly call it by just specifying `keyringAdd("identifier")` rather than all three fields. Multiple must be separated by i.e. `[ [],[],[] ]`. Note that all values must be "wrapped in quote marks". 
+* `PREDEFINED_KEYS` - an array of arrays to predefine keys. If you put a record here in the format `["identifier","Display Name","image","description"]`, you can quickly call it by just specifying `keyringAdd("identifier")` rather than all three fields. Multiple must be separated by i.e. `[ [],[],[] ]`. Note that all values must be "wrapped in quote marks". 
 
 ## Default Menu Handlers
 Default examples are added for the three main methods of accessing this menu - Pause Menu, Pokegear Menu and Item (`UseFromBag`). If you don't wish to use either the Pause or Pokegear Menu options, change the appropriate part of the `"condition"` line to `{ next false },`. <br>
