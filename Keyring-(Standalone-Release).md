@@ -47,3 +47,6 @@ The UseFromBag handler will activate by default when using an item called [KEYRI
 * Provided mostly as an example of how to set up a bag item to work with the `UseFromBag` handler.
 ### \Plugins\[JDA]Keyring 
 * Contains the plugin files.
+
+## Tips and Tricks
+* You can forgo using images entirely by simply setting a blank image as the default key image and then placing no keys in the images folder.
