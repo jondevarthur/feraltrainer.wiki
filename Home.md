@@ -45,7 +45,7 @@ _A Trainer Card alternative built around adding additional stats and information
 
 _Adds adaptations of the Convert/Research function and Evolution Menus from the Digimon Story games to PE. A standalone plugin; Feral Terminal is optional._ 
 > _Current working status: released as part of Wave 1. Feature updates pending work on other plugins._
-* Latest Release: 1.1 (Sun.1): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTamer) / [Demonstration Video](https://youtu.be/Dk7As8Mq-FU) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer--%E2%80%90-Documentation) / [Setup File Detailed Instructions](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Files)
+* Latest Release: 1.2 (Sun.2): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTamer) / [Demonstration Video](https://youtu.be/Dk7As8Mq-FU) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer--%E2%80%90-Documentation) / [Setup File Detailed Instructions](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Files)
 
 <img width="18" height="32" alt="bagPocket9" src="https://github.com/user-attachments/assets/3fffa202-fac5-4c63-a8b2-2196134a36b2" /><b>  FERAL TANK (Standalone)</b>
 
