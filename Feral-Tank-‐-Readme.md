@@ -92,6 +92,7 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 	* `HeldItem` is the name of the Held Item slot, but this is not a valid flag. It is instead used as the slotname for the flag suffixes below (e.g. `HeldItem_male`). 
 	  * HeldItems are instead governed by the standard held item rules present in default essentials (no HM/TM, no Key Items).
 * The following suffixes can be added to any slot to make a new, valid flag, that will be checked as per various rules. These overwrite slot ban settings. Note these are format slotname_suffix, e.g. `eqhead_happy`.
+	*	`_any`
 	*	`_male` , `_female` , `_genderless`
 	*	`_notmale` , `_notfemale` , `_notgenderless`
 	*	`_shiny` , `_notshiny`
