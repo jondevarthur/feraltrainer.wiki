@@ -29,6 +29,11 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 				* Note that stat calculations are not automatic, they're a script that is run - so math on things like the party will actually only take effect *when* the player's stats are calculated.
 		* Natures are not actually changed, it just adjusts what nature is used for the Pokemon's stat calculations - meaning an Eevee of Rash nature equipping an item that makes it Hasty will still show as Rash, and Rash will be used as normal when that item is unequipped. Item and Move effects requiring specific natures will use the Pokemon's actual nature, not the equipment nature.
 			* Nature overwrites are on a 'last one wins' basis - if multiple nature-affecting equipment items are checked, the last one checked will be the nature used. I encourage limiting nature changes to a specific slot.
+		* Moves are per-item.
+			* Items can teach more than one move.
+			* Depending on your settings, moves can be taught universally or based on standard tutor move restrictions.
+			* Depending on your settings, moves can be restricted to each Pokemon only successfully learning them once from a specific item.
+			* Depending on your settings, moves can be forgotten when the item is unequipped.
 * Equipment does not natively read as 'additional' held items - so, for example, if you make the `POISONBARB` a weapon, it won't trigger the effect unless in the standard held item slot.
 	* Similarly, moves impacted by the presence of a held item will not be affected unless that item is in the traditional held item slot.
 	* Implementation of equipment into item and move effects is left to individual fan game developers.
