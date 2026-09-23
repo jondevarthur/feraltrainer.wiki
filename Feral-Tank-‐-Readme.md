@@ -99,7 +99,8 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 	*	`_SPECIES_FORM` (for example, `eqrighthand_ROTOM_1`)
 	*	`_fused` , `_notfused`
 	*	`_POKEBALL` (e.g. `eqrighthand_MASTERBALL` )
-	*	`_obtain_id` (`0 (met), 1 (as ), 2 (traded), 4 (fateful encounter)`; e.g. `eqrighthand_obtain_4` would be a fateful encounter) )
+	*	`_obtain_id` 
+	  *	(`0 (met), 1 (as ), 2 (traded), 4 (fateful encounter)`; e.g. `eqrighthand_obtain_4` would be a fateful encounter) )
 	*	`_happy` , `_veryhappy` , `_maxhappy` (160,220,255 or higher, respectively)
 	*	`_neutral` , `_unhappy` (less than 160, 100 respectively)
 	*	`_cool` , `_beauty` , `_cute` , `_smart` , `_tough` , `_sheen` (must be 160 or higher each, same as base modern happiness)
