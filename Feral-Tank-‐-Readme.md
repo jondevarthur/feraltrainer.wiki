@@ -1,7 +1,7 @@
 <p align="center">
 <a href = "https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTank">Download</a> - <a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Documentation#installation">Installation</a> - <a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Documentation#setup">Setup File</a> <br><a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Documentation#equipment-setup">Equipment Setup</a> - <a href = "https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Readme">Readme</a>
 <br>
-<a href = "https://youtu.be/4ddCwAIiJmY"><img width="480" height="280" alt="feraltanklogo" src="https://github.com/user-attachments/assets/2b495f02-ac11-47a7-aade-5af6b7ff8391" /></a>
+<a href = "https://youtu.be/4ddCwAIiJmY"><img alt="feraltanklogo" src="https://github.com/user-attachments/assets/2b495f02-ac11-47a7-aade-5af6b7ff8391" /></a>
 </p>
 
 Welcome to Feral Tank, a simple equipment system for Pokemon Essentials v21.1! 
@@ -88,11 +88,11 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 * A non-overwriting addition has been made to the following `EventHandler`: `:on_end_battle`
 
 ## ITEM FLAGS
-* You can add the name of any slot to an item as a flag to make it valid for that slot.
+* You can add the name of any slot to an item as a flag to make it valid for that slot. This overrides per-Pokémon slot bans. 
 	* `HeldItem` is the name of the Held Item slot, but this is not a valid flag. It is instead used as the slotname for the flag suffixes below (e.g. `HeldItem_male`). 
 	  * HeldItems are instead governed by the standard held item rules present in default essentials (no HM/TM, no Key Items).
 * The following suffixes can be added to any slot to make a new, valid flag, that will be checked as per various rules. These overwrite slot ban settings. Note these are format slotname_suffix, e.g. `eqhead_happy`.
-	*	`_any`
+	*	`_any` (intended just to override slot bans)
 	*	`_male` , `_female` , `_genderless`
 	*	`_notmale` , `_notfemale` , `_notgenderless`
 	*	`_shiny` , `_notshiny`
