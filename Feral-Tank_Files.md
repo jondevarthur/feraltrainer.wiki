@@ -9,6 +9,7 @@ Please note, all graphics here are compatible with Feral Camera.
 * `icon_auto` and `icon_auto_off` - Used for the Auto-Equip function.
 * `icon_body`, `icon_feet`, `icon_head`, `icon_held`, `icon_shield`, `icon_sword` - Category icons for the Menu. Only `icon_held` is hardcoded, otherwise these are named in the `01_Setup` file when setting your slot definitions. 
 * `menupane` - the menu graphic itself. 
+  * `menupane_2 line description version - for reference only` - an unused `menupane` variant for testing message window-style descriptions.
 * `selectbox`, `selectbox_locked`, `selectbox_select`, `selectbox_select_lock` - these are the boxes used for your equip slots.
 * `selection` - cursor for Pokemon selection at the top of the page.
 ## \Graphics\UI\pluginFeralCamera\(FeralTank\)
