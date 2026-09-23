@@ -24,7 +24,7 @@ All items listed are pending the practicalities of implementation and are noted 
     * \Graphics\UI\pluginFeralCamera\ will install the folders necessary for unique menus. Please see [the FeralCamera documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Camera-%E2%80%90-Setup) for more.
   * \Plugins\ [FT07]Feral Tank\ features the plugin files. Of note while installing:
     * 00_readme is the readme file - it includes a local list of valid functions and flags. Content is similar to the [Online Readme](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Readme).
-    * 01_setup is teh setup file. It will work fine from a full, 'default' installation as all references to items etc are present in the installation file.
+    * 01_setup is the setup file. It will work fine from a full, 'default' installation as all references to items etc are present in the installation file.
     * 02_main contains the majority of the potentially 'incompatible' code that overwrites how stats are calculated.
     * 03_menu is the code for the equipment menu; at the top of this file are also a handful of menu and event handlers that may be in conflict with other plugins.
 * No code is necessary to run at the start of your game - all menus etc feature in-built redundancies should elements not be missing. It should work out of the box, but your own settings and items will be needed to make it your own.
