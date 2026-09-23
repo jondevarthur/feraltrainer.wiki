@@ -34,6 +34,7 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 			* Depending on your settings, moves can be taught universally or based on standard tutor move restrictions.
 			* Depending on your settings, moves can be restricted to each Pokemon only successfully learning them once from a specific item.
 			* Depending on your settings, moves can be forgotten when the item is unequipped.
+			  * New methods are added to avoid removing organically learned moves (i.e. if your Firebrand sword teaches Flame Wheel and Flareon already knows Flame Wheel, then Flame Wheel will not be removed in these circumstances. If Flareon learns Flame Wheel from Firebrand, however - regardless of whether it can learn it natively - it will be removed on unequip).
 * Equipment does not natively read as 'additional' held items - so, for example, if you make the `POISONBARB` a weapon, it won't trigger the effect unless in the standard held item slot.
 	* Similarly, moves impacted by the presence of a held item will not be affected unless that item is in the traditional held item slot.
 	* Implementation of equipment into item and move effects is left to individual fan game developers.
