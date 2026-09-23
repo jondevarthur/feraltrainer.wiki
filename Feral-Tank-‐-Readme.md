@@ -104,5 +104,5 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 	*	`_happy` , `_veryhappy` , `_maxhappy` (160,220,255 or higher, respectively)
 	*	`_neutral` , `_unhappy` (less than 160, 100 respectively)
 	*	`_cool` , `_beauty` , `_cute` , `_smart` , `_tough` , `_sheen` (must be 160 or higher each, same as base modern happiness)
-	*	`_type_TYPE` (e.g. eqrighthand_type_WATER ); can be first or second type
+	*	`_type_TYPE` (e.g. `eqrighthand_type_WATER` ); can be first or second type
 	*	`_type1_TYPE` , `type2_TYPE` (must be that respective type in that type slot; so a `FIRE,FIGHTING` will not be `type2_FIRE`)
