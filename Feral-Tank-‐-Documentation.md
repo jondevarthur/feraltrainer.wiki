@@ -42,6 +42,7 @@ Setting up your equipment system is easy. The majority of work will be in defini
 ### Design Settings:
 * `COLLAPSE_UNUSABLE` - if true, locked / unusable slots will not be visible to the player. Items may still be placed in these by game code, even when not visible.
 * `CAMERA_USESUBFOLDER` - if true, 'camera' images will be located in \Graphics\UI\pluginsFeralCamera\FeralTank\. if false, they will be located in the top-level \pluginsFeralCamera\ folder.
+* `SHOW_POKEMON` - if true, shows the Pokemon's sprite beneath their name.
 * `EQUIPMENTSLOTS_X`, `EQUIPMENTSLOTS_ICON_X`, `EQUIPMENTSLOTS_MENUICON_WIDTH`, `EQUIPMENTSLOTS_Y`, `EQUIPMENTSLOTS_HEIGHT`, `EQUIPMENTSLOTS_TEXT_X`, `EQUIPMENTSLOTS_TEXT_Y`, `TEXT_COLOR`, `TEXT_SHADOW` - adjusts the visual design of the equipment slots.
   * `EQUIPMENTSLOTS_ICON_X` sets where the equipped item's icon displays on the X axis; the Y value is set relative to the box itself.
   * `EQUIPMENTSLOTS_MENUICON_WIDTH` - the Category icon that renders will be rendered at `EQUIPMENTSLOTS_X` minus this value.
@@ -50,7 +51,9 @@ Setting up your equipment system is easy. The majority of work will be in defini
 * `NAME_X`, `NAME_Y`, `NAME_TEXT_COLOR`, `NAME_TEXT_SHADOW` - adjusts the appearance of the Pokemon's name section.
 * `STATS_X`, `STATS_Y`, `STATS_SPACING`, `STATS_COLUMN_SPACING`, `STATS_TEXT_COLOR`, `STATS_TEXT_SHADOW`, `STATS_ORDER` - adjusts the visual appearance of the stat box.
   * `STATS_SPACING` is the vertical spacing between lines. `STATS_COLUMN_SPACING` is the horizontal spacing between columns. 
-  * `ORDER` is the order in which stats will be drawn, 2 per column in this order (i.e. 1,2,new line,3,4). Valid values are `"hp", "speed", "attack", "defense", "spattack", "spdefense"`.
+  * `ORDER` is the order in which stats will be drawn, 2 per column in this order (i.e. 1,2,new line,3,4). Valid values are `"hp", "speed", "attack", "defense", "spattack", "spdefense"`.	
+* `DESCRIPTIONLINES` - if set to 1, renders a single line of text at the bottom of the screen. 2 or higher, displays a fullsize message window of that many lines instead.
+* `DESCRIPTION_SHOWWINDOW` - if true and `DESCRIPTIONLINES` is set to 2 or higher, the window skin of the message box will be shown. If false, it will be hidden.
 `DESCRIPTION_EMPTYTEXT` - Text to display when no valid item description is available (i.e. the item slot is empty).
 
 ### Function Settings:
