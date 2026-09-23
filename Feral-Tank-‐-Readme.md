@@ -76,7 +76,7 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 * `Item.includes_flag?(["array","of","flags"])` has been added, so you can check if any from a list of flags passed as an array is present on an item, same as the default `item.has_flag?`
 	
 ## COMPATABILITY
-* Adds to `class Pokemon` the following attributes: `:equipment`, `:helditemauto`.
+* Adds to `class Pokemon` the following attributes: `:equipment`, `:helditemauto`, `:equipmentmoves`, `equipmentmovestrail`.
 * Overwrites the following `class Pokemon` scripts: `calcHP, calcStat, calc_stats`
 	* `calcHP`, `calcStat` are broad rewrites. `calc_stats` only adjusts two lines and adds fallback minimums to a few others.
 * The following `MenuHandlers` have been adjusted: 
