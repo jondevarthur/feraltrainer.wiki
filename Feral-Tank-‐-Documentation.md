@@ -54,7 +54,7 @@ Setting up your equipment system is easy. The majority of work will be in defini
   * `ORDER` is the order in which stats will be drawn, 2 per column in this order (i.e. 1,2,new line,3,4). Valid values are `"hp", "speed", "attack", "defense", "spattack", "spdefense"`.	
 * `DESCRIPTIONLINES` - if set to 1, renders a single line of text at the bottom of the screen. 2 or higher, displays a fullsize message window of that many lines instead.
 * `DESCRIPTION_SHOWWINDOW` - if true and `DESCRIPTIONLINES` is set to 2 or higher, the window skin of the message box will be shown. If false, it will be hidden.
-`DESCRIPTION_EMPTYTEXT` - Text to display when no valid item description is available (i.e. the item slot is empty).
+* `DESCRIPTION_EMPTYTEXT` - Text to display when no valid item description is available (i.e. the item slot is empty).
 
 ### Function Settings:
 * `BUTTONS` - Allows you to change the mapping of the non confirm/cancel buttons in the format `[Unequip, AutoEquip Toggle, Help, Unequip All]`. Valid buttons are `"SPECIAL", "ACTION", "AUX1", "AUX2", "JUMPUP", "JUMPDOWN"`. Use, Back and the Arrows are reserved for their usual functions.
