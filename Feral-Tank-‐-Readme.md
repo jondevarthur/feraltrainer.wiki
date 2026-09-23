@@ -9,7 +9,7 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 ### The Basics
 * You define equip slots in the settings and then give any item the same definition as an item flag - then as long as your Player has that item, they can equip it to that slot on any Pokemon!
 	* Individual slots can be locked until a game switch is enabled.
-		* You can still equip to locked slots, the player can't touch them at all - if you want, you can force certain slots to be set by an event until you're ready to let the player have full freedom!
+		* You can still equip to locked slots with scripts, it's just that the player can't touch them at all - if you want, you can force certain slots to be set by an event until you're ready to let the player have full freedom!
 		* You can totally hide locked slots if you like!
 	* Individual Pokemon can be banned from using specific slots based on a combo of species and form.
 		* Item flags can override these - so you can stop your Rotom from holding Weapons but still give him a special Rotom Weapon all of his own!
