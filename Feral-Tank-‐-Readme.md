@@ -19,7 +19,7 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 * Equipment does not visually display on Pokemon, it is just behind-the-scenes.
 ### Effects
 * Equipment effects are defined in a script, not in Items.txt. This helps keep things as compatible as possible with other plugins.
-	* Similar, any item (including held items) can be given a second definition via the same script to display as shortened 'help text' on the Equipment menu only.
+	* Similar, any item (including held items) can be given a second definition via the same script to display as shortened 'help text' on the Equipment menu only. Depending on how much information you need to show, you can choose between a single-line description or a multi-line, message window-style traditional description.
 	* Held Items can be given the same bonuses as equipment - meaning yes, your players can sacrifice this slot for more armor, and existing items can give bonuses!
 	* Bonuses can be negative - but they can't go below 1, for obvious reasons.
 * Effects supported as of Version 1.1 are stats, natures (for stat calculations only) and moves. 
