@@ -10,9 +10,11 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 * You define equip slots in the settings and then give any item the same definition as an item flag - then as long as your Player has that item, they can equip it to that slot on any Pokemon!
 	* Individual slots can be locked until a game switch is enabled.
 		* You can still equip to locked slots with scripts, it's just that the player can't touch them at all - if you want, you can force certain slots to be set by an event until you're ready to let the player have full freedom!
-		* You can totally hide locked slots if you like!
+		* You can totally hide locked slots if you like! Otherwise, alternate graphics will be shown.
 	* Individual Pokemon can be banned from using specific slots based on a combo of species and form.
+		* Optionally, alternate graphics can be shown to denote these are 'special'.
 		* Item flags can override these - so you can stop your Rotom from holding Weapons but still give him a special Rotom Weapon all of his own!
+	* Placeholder descriptions can be used for empty, locked and banned slots.
 * Wild Event Pokemon can have their Equipment set also - so yes, you can capture a fully equipped Armored Mewtwo!
 	* Trainers are not current supported as this requires additional alteration to how trainer data is defined; similar effects can be natively achieved with the default EV/IV calculations.
 	* To give a Wild Event Pokemon equipment, you need to set `pkmn.equipment =` when doing the long format Pokemon definition in the format Pokemon.new(:MEWTWO,70) etc. Equipment will be an array equal to the number of slots you have defined (excluding held items), so if you have five slots and the third is the head slot, that would mean `pkmn.equipment = [0,0,:KINGSHELMET,0,0]` would put a King's Helmet in the head slot. You can put items in invalid slots, so be careful if that Pokemon is able to be caught! 
