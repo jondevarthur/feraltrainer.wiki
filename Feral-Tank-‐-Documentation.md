@@ -54,7 +54,7 @@ Setting up your equipment system is easy. The majority of work will be in defini
   * `ORDER` is the order in which stats will be drawn, 2 per column in this order (i.e. 1,2,new line,3,4). Valid values are `"hp", "speed", "attack", "defense", "spattack", "spdefense"`.	
 * `DESCRIPTIONLINES` - if set to 1, renders a single line of text at the bottom of the screen. 2 or higher, displays a fullsize message window of that many lines instead.
 * `DESCRIPTION_SHOWWINDOW` - if true and `DESCRIPTIONLINES` is set to 2 or higher, the window skin of the message box will be shown. If false, it will be hidden.
-* `DESCRIPTION_EMPTYTEXT` - Text to display when no valid item description is available (i.e. the item slot is empty).
+* `DESCRIPTION_EMPTYTEXT`, `DESCRIPTION_BANTEXT`,`DESCRIPTION_LOCKTEXT` - Text to display when no valid item description is available (i.e. the item slot is empty) when hovering over Empty, per-Pokemon/Form banned and Locked slots respectively.
 
 ### Function Settings:
 * `BUTTONS` - Allows you to change the mapping of the non confirm/cancel buttons in the format `[Unequip, AutoEquip Toggle, Help, Unequip All]`. Valid buttons are `"SPECIAL", "ACTION", "AUX1", "AUX2", "JUMPUP", "JUMPDOWN"`. Use, Back and the Arrows are reserved for their usual functions.
@@ -62,6 +62,8 @@ Setting up your equipment system is easy. The majority of work will be in defini
 
 ### Banned Slot Settings:
 * `BAN_SLOTS` - an array of arrays in where the sub-arrays are in the format `[:SPECIES,form_id]`. With these combinations, you can block certain Pokemon from using specific slots entirely (e.g. since Rotom does not have legs, it shouldn't have leg armor). It is an array of arrays in the same order as the `EQUIP_SLOTS` array. If `form_id` is -1, any form will be counted. For example, `[ [ [:TYNAMO,-1],[:ROTOM,1]],[:KYUREM,1],[:MAGIKARP,-1],[:GYARADOS,-1] ] ]` would mean Tynamo (any form) and Rotom (form 1) will not be able to use the first slot, and Kyurem (form 1), Magikarp (any form) and Gyarados (any form) cannot use the second slot.
+* `BAN_SLOTS_SHOWLOCKED` - If true, will use the different slot graphics for banned slots. Set to false if you want to give a Pokemon a unique item to compensate, for example - otherwise your player won't ever know it's possible! Unlike locked slots when `_COLLAPSE` is false, these slots can still be interacted with - this is just aesthetic.
+  * Uses the _banned variant of the selectbox graphics.
 
 ### Hold Item Settings:
 * `HOLDITEM_ADDITIONALBANS` - an array of item flags that are banned from being used as held items. It is recommended you put the item flags from your equip slots here. This will be overridden by the presence of a valid helditem_flag and should be used to eliminate anything not in the default ban list (HM/TM, Key Items) and/or that belongs only in other slots.
