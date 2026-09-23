@@ -51,7 +51,7 @@ _Adds adaptations of the Convert/Research function and Evolution Menus from the 
 
 _A basic, standalone equipment setup for your Pokemon! Adds a new equipment definition to every Pokemon, and a new menu for managing equipment (and traditional held items)! 1.1 adjusts stats, natures (for stat calculations only) and move learning - at this stage, equipment impacting move effects, associated item effects etc will be left to developers. Includes Auto-ReEquip for consumed Held Items._  
 > _Current working status: released as part of Wave 1. Feature updates pending work on other plugins._
-* Latest Release: 1.1.7 (Sword.Sept-24-2026): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTank) / [Demonstration Video](https://youtu.be/4ddCwAIiJmY) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Documentation) / [Readme](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Readme) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank_Files)
+* Latest Release: 1.1.7 (Sword.2026-Sept-24): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTank) / [Demonstration Video](https://youtu.be/4ddCwAIiJmY) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Documentation) / [Readme](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Readme) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank_Files)
 
 ***
 ## _OTHER PLUGINS_
