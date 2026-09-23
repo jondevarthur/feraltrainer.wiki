@@ -44,7 +44,7 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 ### Other Features
 * 'Auto-Equip' is introduced as an option. You can toggle Held Items to be automatically re-equipped after battle as long as one is present in the bag. This occurs *after* battle, so you can't just keep curing your confusion mid-battle.
 * Non-Standard Buttons can be remapped in the setup file - these are Unequip Slot, Unequip All, Auto-Equip Toggle and Show Help.
-	*Show Help calls a Common Event to simplify showing potentially complicated text. In theory, this button can be repurposed.
+  * Show Help calls a Common Event to simplify showing potentially complicated text. In theory, this button can be repurposed.
 * Feral Camera is integrated to adjust various graphics based on the criteria of default, Pokemon's First Type, Pokemon's Species and Pokemon's Species+Form, in priority order lowest to highest.
 	* Affects the menu pane, background, auto-equip icon, category icons and equipment item boxes.
 	* This is entirely optional, the defaults may be used in all cases with no downside.
@@ -89,11 +89,10 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 * A non-overwriting addition has been made to the following `EventHandler`: `:on_end_battle`
 
 ## ITEM FLAGS
-* You can add the name of any slot to an item as a flag to make it valid for that slot. This overrides per-Pokémon slot bans. 
-	* `HeldItem` is the name of the Held Item slot, but this is not a valid flag. It is instead used as the slotname for the flag suffixes below (e.g. `HeldItem_male`). 
-	  * HeldItems are instead governed by the standard held item rules present in default essentials (no HM/TM, no Key Items).
-* The following suffixes can be added to any slot to make a new, valid flag, that will be checked as per various rules. These overwrite slot ban settings. Note these are format slotname_suffix, e.g. `eqhead_happy`.
-	*	`_any` (intended just to override slot bans)
+* You can add the name of any slot to an item as a flag to make it valid for that slot. This is overridden by per-Pokémon slot bans. 
+	* `HeldItem` is the name of the Held Item slot, but this is not a valid flag. It is instead used as the slotname for the flag suffixes below (e.g. `HeldItem_male`). HeldItems are instead governed by the standard held item rules present in default essentials (no HM/TM, no Key Items).
+* The following suffixes can be added to any slot identifier to make a new, valid flag, that will be checked as per various rules. These overwrite slot ban settings. Note these are format slotname_suffix, e.g. `eqhead_happy`.
+	*	`_any` (intended just to override slot bans with no additional criteria)
 	*	`_male` , `_female` , `_genderless`
 	*	`_notmale` , `_notfemale` , `_notgenderless`
 	*	`_shiny` , `_notshiny`
