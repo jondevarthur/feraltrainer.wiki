@@ -49,7 +49,7 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 	* This is entirely optional, the defaults may be used in all cases with no downside.
 		
 ## FUNCTIONS
-* ftUnequipAll(pkmn,steal?,held?)
+* `ftUnequipAll(pkmn,steal?,held?)`
 	* Unequips all equipment from a specified Pokemon. If `steal?` is true, the player does not get the items in their bag. If it is false, the equipped items are added to the bag. If `held?` is true, held items will be affected also.
 * ftForceUnequipParty(steal?,held?)
 	* same as `ftForceUnequip` but processes the entire party.
