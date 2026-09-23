@@ -6,6 +6,7 @@
 
 Welcome to Feral Tank, a simple equipment system for Pokemon Essentials v21.1! 
 Feral Tank introduces simple new properties to the behind-the-scenes definitions of Pokemon to allow storage of 'equipment' (i.e. a simple list of items the Pokemon is holding, similar to Held Items). To make life simple, it also lets you handle Held Items from the same screen!
+### The Basics
 * You define equip slots in the settings and then give any item the same definition as an item flag - then as long as your Player has that item, they can equip it to that slot on any Pokemon!
 	* Individual slots can be locked until a game switch is enabled.
 		* You can still equip to locked slots, the player can't touch them at all - if you want, you can force certain slots to be set by an event until you're ready to let the player have full freedom!
@@ -16,6 +17,7 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 	* Trainers are not current supported as this requires additional alteration to how trainer data is defined; similar effects can be natively achieved with the default EV/IV calculations.
 	* To give a Wild Event Pokemon equipment, you need to set `pkmn.equipment =` when doing the long format Pokemon definition in the format Pokemon.new(:MEWTWO,70) etc. Equipment will be an array equal to the number of slots you have defined (excluding held items), so if you have five slots and the third is the head slot, that would mean `pkmn.equipment = [0,0,:KINGSHELMET,0,0]` would put a King's Helmet in the head slot. You can put items in invalid slots, so be careful if that Pokemon is able to be caught! 
 * Equipment does not visually display on Pokemon, it is just behind-the-scenes.
+### Effects
 * Equipment effects are defined in a script, not in Items.txt. This helps keep things as compatible as possible with other plugins.
 	* Similar, any item (including held items) can be given a second definition via the same script to display as shortened 'help text' on the Equipment menu only.
 	* Held Items can be given the same bonuses as equipment - meaning yes, your players can sacrifice this slot for more armor, and existing items can give bonuses!
@@ -38,6 +40,7 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 * Equipment does not natively read as 'additional' held items - so, for example, if you make the `POISONBARB` a weapon, it won't trigger the effect unless in the standard held item slot.
 	* Similarly, moves impacted by the presence of a held item will not be affected unless that item is in the traditional held item slot.
 	* Implementation of equipment into item and move effects is left to individual fan game developers.
+### Other Features
 * 'Auto-Equip' is introduced as an option. You can toggle Held Items to be automatically re-equipped after battle as long as one is present in the bag. This occurs *after* battle, so you can't just keep curing your confusion mid-battle.
 * Non-Standard Buttons can be remapped in the setup file - these are Unequip Slot, Unequip All, Auto-Equip Toggle and Show Help.
 	*Show Help calls a Common Event to simplify showing potentially complicated text. In theory, this button can be repurposed.
