@@ -113,4 +113,4 @@ In a similar setup to nature, sets an array of moves based on the item. Moves mu
 Item descriptions are often far too long for the small amount of space at the bottom of the screen available for text. As a result, you can override that text here. Be aware that you have 44 characters' worth of space before it cuts off.
 * This is a simple list of `if this, description = that`. You can also use `elsif [:WOODENBOOTS,:MYTHRILBOOTS,:KINGSBOOTS].include?(item)` etc for multiple items with the same description.
 * Please note this description is simple text and does not support markup, special characters like `\n` or `\v[1]`, icons or images.
-  * If you are using the message window version of the description instead of the single line version, markup should be supported but is currently untested. For obvious reasons, interruptive markup (wait for x etc) should not be used.
+  * If you are using the message window version of the description instead of the single line version, markup should be supported but is currently untested. For obvious reasons, interruptive markup (wait for x, close window, sound effects etc) should not be used.
