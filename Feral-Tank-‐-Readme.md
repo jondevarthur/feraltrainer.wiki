@@ -16,6 +16,7 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 * Wild Event Pokemon can have their Equipment set also - so yes, you can capture a fully equipped Armored Mewtwo!
 	* Trainers are not current supported as this requires additional alteration to how trainer data is defined; similar effects can be natively achieved with the default EV/IV calculations.
 	* To give a Wild Event Pokemon equipment, you need to set `pkmn.equipment =` when doing the long format Pokemon definition in the format Pokemon.new(:MEWTWO,70) etc. Equipment will be an array equal to the number of slots you have defined (excluding held items), so if you have five slots and the third is the head slot, that would mean `pkmn.equipment = [0,0,:KINGSHELMET,0,0]` would put a King's Helmet in the head slot. You can put items in invalid slots, so be careful if that Pokemon is able to be caught! 
+	  * 0 is used behind the scenes to denote an empty slot. Make sure to put a 0 for empty slots if you ever fiddle around behind the scenes! 
 * Equipment does not visually display on Pokemon, it is just behind-the-scenes.
 ### Effects
 * Equipment effects are defined in a script, not in Items.txt. This helps keep things as compatible as possible with other plugins.
