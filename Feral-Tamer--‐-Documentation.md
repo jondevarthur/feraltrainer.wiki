@@ -28,7 +28,7 @@ _All items listed are pending the practicalities of implementation and are noted
   * script: `ftInitTamer`
   * If using Feral Terminal also, this will also be done in the standard `ftGameStart` call required for that plugin, you don't have to do both. This specific step is only required if using Feral Tamer as a standalone plugin.
 ## CONVERSION / RESEARCH MENU
-<img alt="pkmnResearch" src="https://github.com/user-attachments/assets/64012ef8-4d54-491b-abc1-b48ccafe4222" />
+<img alt="pkmnResearch" src="https://github.com/user-attachments/assets/64bff569-4b48-4cf3-8c0a-b2def72066b1" />
 
 This section will primarily cover the features and settings related to the Conversion/Research function.
 ### SETTING UP
