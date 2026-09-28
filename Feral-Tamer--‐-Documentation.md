@@ -57,8 +57,7 @@ Research is obtained at the start of Battle, matching the Digimon Story games. I
 `ftDebugTamerRateMax` - one last debug feature, but only if you encounter a bug I haven't managed to iron out. In the rare event a Pokemon's conversion level somehow ends up greater than 200%, this will check the array and pull them back down to earth. 
 
 ## EVOLUTION MENU
-<img alt="pkmnEvo" src="https://github.com/user-attachments/assets/0fe0762b-eaa3-42a1-badf-499f00eeddbb" />
-<img alt="evohistoryoptions" src="https://github.com/user-attachments/assets/d5f25860-54d2-4712-b858-10b5e31fa321" />
+<img alt="feral tamer 1 3" src="https://github.com/user-attachments/assets/67afa9a6-2906-41e6-9463-312201e53f89" />
 <br>This section will primarily cover the features and settings related to the Evolution Menu.<br>
 
 ### SETTING UP <br>
