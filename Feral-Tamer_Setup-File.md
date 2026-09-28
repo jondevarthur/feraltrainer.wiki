@@ -47,8 +47,9 @@ These settings affect how the menu appears.<br>
 
 **CAMERA** - `CONVERSIONSCREEN_CAMERASUBFOLDER` <br> If true, will check `Graphics\UI\pluginFeralCamera\feraltamer_conversion` for Camera images. If false, will use the default `Graphics\UI\pluginFeralCamera\` folder.
 
-**MESSAGES** - `CONVERSIONSCREEN_ERROR` + `CONVERSION_MESSAGE_PRE` + `CONVERSION_MESSAGE_POST`<br>
+**MESSAGES** - `CONVERSIONSCREEN_ERROR` + `CONVERSION_MESSAGE_PRE` + `CONVERSION_MESSAGE_POST` + `CONVERT_OKTEXT`<br>
 Affects the text displayed. `_ERROR` shows if (somehow) the menu is called while having no valid conversion data. `_PRE` and `_POST` show after conversion, in a similar message to "Your Eevee evolved into Vaporeon!". If your options are "A wild" and "appeared!" respectively, the message will read e.g. "A wild Vaporeon appeared!"; pre and post here refer to being pre- and post- the name. Please note that spaces are not assumed, so your messages should include a space at the beginning/end respectively if necessary.
+* For `CONVERT_OKTEXT`, this is format [state, "text"]. If state is true, displays the given text instead of the icon `convOK`. If false, the icon is used and the text is ignored.
 
 **BUTTONS** - `CONVERT_BUTTONS` <br>
 An array in the format `[Help Button, Pokeball Button]`. Changes the buttons used to activate commands within the menu. Options are "ACTION" (default button Z or Shift), "SPECIAL" (default button D), "JUMPUP" (A), "JUMPDOWN" (S), "AUX1" (Q) and "AUX2" (W). USE (space/C) and BACK (escape/X) are reserved for basic interactions and cannot be used. Both buttons must be assigned, even if not used.
@@ -97,12 +98,13 @@ Manually adjusts the held item chance so that you can farm them better since you
 **SOUNDS** - `FIRSTTIME_ME` + `EVOLUTION_ME` + `DEVOLUTION_ME`<br>
 These MEs will play on a successful evolution. FIRSTTIME will always play if it is your first time encountering a 'mon entirely (forms do not count). Otherwise, EVOLUTION and DEVOLUTION will play as appropriate.
 
-**MESSAGES** - `EVOLUTION_WINDOWSKIN_EVO` + `EVOLUTION_WINDOWSKIN_DEVO` + `EVOLUTION_DESCRIPTIONBOX` + `EVOLUTION_SHOWHELPMESSAGE` + `EVOLUTIONSCREEN_MAXSTAT`<br>
+**MESSAGES** - `EVOLUTION_WINDOWSKIN_EVO` + `EVOLUTION_WINDOWSKIN_DEVO` + `EVOLUTION_DESCRIPTIONBOX` + `EVOLUTION_SHOWHELPMESSAGE` + `EVOLUTIONSCREEN_MAXSTAT` + `EVOLUTION_OKTEXT`<br>
 Default Windowskins are in the \Graphics\UI\pluginFeralTamer folder NOT the standard windowskins folder! Set to a blank image (e.g. the included "choice 0" file) to show the text directly on the menu background.
 * Description Box changes the window skin of the description of evolution methods at the bottom of the screen. Set to a blank image (default provided is Choice 0) to show directly on the background. 
 * `_EVO` and `_DEVO` affects the list of evolutions present, as appropriate.
 * `_SHOWHELPMESSAGE` is a simple array in the format [boolean,#]. If boolean = true, pressing the SPECIAL key will activate the associated Common Event Id #. Use this to call a message with your help text (etc) - I am using this method to make it as easy as possible by using the standard essentials editor text markup rather than setting this in a lengthy text box that needs editing via code.
 * `_MAXSTAT` scales the base stat box; this should be your highest single base stat. If a base stat is higher than this number, it will render outside of the designated space.
+* For `EVOLUTION_OKTEXT`, this is format [state, "general text", "form text", "form text (cannot evolve)"]. If state is true, displays the given text instead of the icon `evoOK_menu` etc. If false, the icon is used and the text is ignored.
 
 **BUTTONS** - `EVO_BUTTONS` <br>
 An array in the format `[Help Button, Swap To Devolution, Swap To Evolution]`. Changes the buttons used to activate commands within the menu. Options are "ACTION" (default button Z or Shift), "SPECIAL" (default button D), "JUMPUP" (A), "JUMPDOWN" (S), "AUX1" (Q) and "AUX2" (W). USE (space/C) and BACK (escape/X) are reserved for basic interactions and cannot be used. All buttons must be assigned, even if not used.
