@@ -3,6 +3,7 @@ This page goes over the various files installed and used by Feral Tamer by defau
 ### Required files:
 * evoNo - shows if evolution requirements are not met
 * evoOK - shows if evolution requirements are met
+* convOK, evoOK_menu, evoOK_form, evoNO_form - show if the appropriate setting in Setup is disabled. In-line text indicator of status.
 ### Optional files<br>
 The following only show as part of Evolution method detail descriptions and can be removed if those descriptions are rewritten:
 * evoBadge, evoDivide, evoFusion, evoItem, evoLV, evoMAX, evoMon, evoMove, evoPoke, evoRibbon, evoShiny, evoTime, evoWeather, Female, Male
