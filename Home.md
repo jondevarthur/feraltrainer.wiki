@@ -62,7 +62,7 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 
 ### <u>New Features</u>
 <b>DEX ART (Standalone)</b> - adds a new Pokemon Sprite style called 'Art', handled the same way as e.g. Front and Back sprites. Default methods add these to the Pokedex.
-* Latest Release: 1.0: [Download and Information](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)
+* Latest Release: 1.2: [Download and Information](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)
 
 <b>KEYRING (Standalone)</b> - store your keys (or similar) in a simple string rather than having them clog up your Key Items!
 * Latest Release: 1.1: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Keyring-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Keyring) 
@@ -76,7 +76,7 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 * Latest Release: 1.0: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Standalone)<br>
 
 <b>TRANSFER PLUS (Standalone)</b> - slight tweak to the default Essentials transfer handling that incorporates built-in 'location splashes', in the vein of FR/LG.
-* Latest Release: 1.0: [Files and Install Info](https://github.com/jondevarthur/feraltrainer/releases/tag/TransferPlus)<br>
+* Latest Release: 1.0.1: [Files and Install Info](https://github.com/jondevarthur/feraltrainer/releases/tag/TransferPlus)<br>
 
 
 ### <u>Neglected Menu Updates</u>
@@ -84,7 +84,7 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 * Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Hall-Of-Fame-Plus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/HallOfFamePlus) 
 
 <b>LOAD SCREEN PLUS (Standalone)</b> - easily modify your load screen by adding BGM, themes and the Feral Camera background system!
-* Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/LoadScreenPlus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/LoadScreenPlus) 
+* Latest Release: 1.1: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/LoadScreenPlus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/LoadScreenPlus) 
 
 <b>TRIPLE TRIAD MENU PLUS (Standalone)</b> - gives the Triple Triad menu an overhaul using the Feral Camera system.
 * Latest Release: 1.1: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/TripleTriadMenuPlus)
