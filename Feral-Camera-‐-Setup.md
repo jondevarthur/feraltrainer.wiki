@@ -7,6 +7,7 @@ Subfolders are added for each plugin - these folders are **only** checked if the
 * `\FeralTank\`
 * `\tripletriadmenuplus\`
 * `\UI_LoadPlus\`
+* `\TransferPlus\`
 
 If the subfolder setting is not turned on, the top-level `\pluginFeralCamera\` folder will be used instead.
 
