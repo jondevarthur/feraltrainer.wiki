@@ -46,7 +46,10 @@ _Note: Panels are the name for the boxes drawn beneath text above the background
 ### BACKGROUND SETTINGS
 _LoadScreenPlus uses the Feral Camera file structure - [full documentation of this structure is available here](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Camera-%E2%80%90-Setup).
 
-`CAMERA_USESUBFOLDER` - if true, will check `\pluginFeralCamera\UI_LoadPlus\`. If false, will only check `\pluginFeralCamera\`.
+`CAMERA_USESUBFOLDER` - An integer of number 0, 1 or 2.
+* If 2, will check `\UI\pluginFeralCamera\UI_LoadPlus\` first and then `\UI\pluginFeralCamera\` if no valid image can be found (as per the below, the theme background will show if neither find a valid background).
+* If 1, will check `\UI\pluginFeralCamera\UI_LoadPlus\`.
+* If 0, will check `\UI\pluginFeralCamera\`
 
 `BACKGROUNDS_ALLOWED` - an array of background types to check. Valid options are "species", "species_form", "type", "maps" and "progression". If a type is not included in this array, it will be skipped over - e.g. removing "types" will check only species and progression. Will check the folder determined by `CAMERA_USESUBFOLDER` for files named the following:
 * camera_SPECIES_FORM - e.g. camera_PIKACHU_1
