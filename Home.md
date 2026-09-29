@@ -75,6 +75,10 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 <b>UNIVERSAL HM/TMS (Standalone)</b> - makes it possible to designate moves as universally learnable rather than requiring them be present in every Pokemon's TutorMoves list.
 * Latest Release: 1.0: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Standalone)<br>
 
+<b>TRANSFER PLUS (Standalone)</b> - slight tweak to the default Essentials transfer handling that incorporates built-in 'location splashes', in the vein of FR/LG.
+* Latest Release: 1.0: [Files and Install Info](https://github.com/jondevarthur/feraltrainer/releases/tag/TransferPlus)<br>
+
+
 ### <u>Neglected Menu Updates</u>
 <b>HALL OF FAME PLUS (Standalone)</b> - adds additional Halls of Fame, so you can beat multiple Pokemon Leagues!
 * Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Hall-Of-Fame-Plus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/HallOfFamePlus) 
