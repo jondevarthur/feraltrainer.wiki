@@ -6,6 +6,7 @@
 ## Other Plugins
 ### Quality of Life
 **Universal TM/HMs (Standalone Release)<br>  [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/UniversalHMTM)**<br>
+**Transfer Plus (Standalone Release)<br> [Download and Install](https://github.com/jondevarthur/feraltrainer/releases/tag/TransferPlus)**<br>
 ### New Features
 **Dex Art (Standalone Release)<br>[Download and Documentation](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)**<br>
 **Keyring (Standalone Release)<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Keyring-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Keyring)**<br>
