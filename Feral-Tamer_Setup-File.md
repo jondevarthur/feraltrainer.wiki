@@ -45,7 +45,13 @@ These are the X and Y co-ordinates of the Rate Text. Pokemon Icon will be automa
 ## MENU CUSTOMISATION SETTINGS<br>
 These settings affect how the menu appears.<br>
 
-**CAMERA** - `CONVERSIONSCREEN_CAMERASUBFOLDER` <br> If true, will check `Graphics\UI\pluginFeralCamera\feraltamer_conversion` for Camera images. If false, will use the default `Graphics\UI\pluginFeralCamera\` folder.
+**CAMERA** - `CONVERSIONSCREEN_CAMERASUBFOLDER` <br> This is an integer of value 0, 1 or 2.
+* If 2, will check \UI\pluginFeralCamera\FeralTamer_Conversion\ first and then \UI\pluginFeralCamera\ if no valid image can be found.
+* If 1, will only check \UI\pluginFeralCamera\FeralTamer.
+* If 0, will only check \UI\pluginFeralCamera\.
+		
+**DEXART** - `DEXART_USECUSTOMPOKEMON_CONVERSION` and `DEXART_USECUSTOMICONS_CONVERSION`<br>Format is `[state, "folder"]`. If using my plugin DexArt, you can use custom art instead of the Pokemon front sprite or icon. It will check this folder, and use the standard front sprite / icon if nothing is found.
+* Do not switch on either DEXART setting if not using my DexArt plugin!
 
 **MESSAGES** - `CONVERSIONSCREEN_ERROR` + `CONVERSION_MESSAGE_PRE` + `CONVERSION_MESSAGE_POST` + `CONVERT_OKTEXT`<br>
 Affects the text displayed. `_ERROR` shows if (somehow) the menu is called while having no valid conversion data. `_PRE` and `_POST` show after conversion, in a similar message to "Your Eevee evolved into Vaporeon!". If your options are "A wild" and "appeared!" respectively, the message will read e.g. "A wild Vaporeon appeared!"; pre and post here refer to being pre- and post- the name. Please note that spaces are not assumed, so your messages should include a space at the beginning/end respectively if necessary.
