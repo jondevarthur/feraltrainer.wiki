@@ -51,7 +51,7 @@ These settings affect how the menu appears.<br>
 * If 0, will only check \UI\pluginFeralCamera\.
 		
 **DEXART** - `DEXART_USECUSTOMPOKEMON_CONVERSION` and `DEXART_USECUSTOMICONS_CONVERSION`<br>Format is `[state, "folder"]`. If using my plugin DexArt, you can use custom art instead of the Pokemon front sprite or icon. It will check this folder, and use the standard front sprite / icon if nothing is found.
-* Do not switch on either DEXART setting if not using my DexArt plugin!
+* Do not switch on either `DEXART` setting if not using my [DexArt plugin](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)!
 
 **MESSAGES** - `CONVERSIONSCREEN_ERROR` + `CONVERSION_MESSAGE_PRE` + `CONVERSION_MESSAGE_POST` + `CONVERT_OKTEXT`<br>
 Affects the text displayed. `_ERROR` shows if (somehow) the menu is called while having no valid conversion data. `_PRE` and `_POST` show after conversion, in a similar message to "Your Eevee evolved into Vaporeon!". If your options are "A wild" and "appeared!" respectively, the message will read e.g. "A wild Vaporeon appeared!"; pre and post here refer to being pre- and post- the name. Please note that spaces are not assumed, so your messages should include a space at the beginning/end respectively if necessary.
