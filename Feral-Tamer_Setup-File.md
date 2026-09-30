@@ -115,7 +115,13 @@ Default Windowskins are in the \Graphics\UI\pluginFeralTamer folder NOT the stan
 **BUTTONS** - `EVO_BUTTONS` <br>
 An array in the format `[Help Button, Swap To Devolution, Swap To Evolution]`. Changes the buttons used to activate commands within the menu. Options are "ACTION" (default button Z or Shift), "SPECIAL" (default button D), "JUMPUP" (A), "JUMPDOWN" (S), "AUX1" (Q) and "AUX2" (W). USE (space/C) and BACK (escape/X) are reserved for basic interactions and cannot be used. All buttons must be assigned, even if not used.
 
-**CAMERA** - `EVOLUTION_CAMERASUBFOLDER` <br> If true, will check `Graphics\UI\pluginFeralCamera\feraltamer_conversion` for Camera images. If false, will use the default `Graphics\UI\pluginFeralCamera\` folder.
+**CAMERA** - `EVOLUTION_CAMERASUBFOLDER` <br> An integer of value 0, 1 or 2.
+* If 2, will check \UI\pluginFeralCamera\FeralTamer_Evolution\ first and then \UI\pluginFeralCamera\ if no valid image can be found.
+* If 1, will check \UI\pluginFeralCamera\FeralTamer_Evolution\.
+* If 0, will check \UI\pluginFeralCamera\
+		
+**DEXART** - `DEXART_USECUSTOMPOKEMON_EVOLUTION` and `DEXART_USECUSTOMICONS_EVOLUTION`<br>Format is `[state, "folder"]`. If using my plugin DexArt, you can use custom art instead of the Pokemon front sprite or icon. It will check this folder, and use the standard front sprite / icon if nothing is found.
+* Do not switch on either `DEXART` setting if not using my [DexArt plugin](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)!
 
 **HISTORY** - `EVOLUTION_HISTORYLENGTH` + `SHOW_EVOHISTORY` + `FADE_EVOHISTORY`<br>
 _New Feature (1.2)_ - Pokemon now track their own evolution history. This value sets the limit of history kept - e.g. 5 means 5 records. If set to 0, an endless number will be recorded. If `SHOW_EVOHISTORY` is true, this history (in full!) will be shown as icons next to the Pokemon's icon on the evo/devo screens, and the Pokemon's current type(s) will render at the bottom of the camera window. If false, types will render next to the Pokemon's icon as before.<br>
