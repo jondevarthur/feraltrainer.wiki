@@ -45,13 +45,13 @@ _A Trainer Card alternative built around adding additional stats and information
 
 _Adds adaptations of the Convert/Research function and Evolution Menus from the Digimon Story games to PE. The evolution menu has handling for Fusions, Form Changes and Devolution. A standalone plugin; a few shared bits of code with Feral Terminal have been made unique to avoid conflicts._ 
 > _Current working status: released as part of Wave 1. Feature updates pending work on other plugins._
-* Latest Release: 1.3 (Sun.2026-Sept-28): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTamer) / [Demonstration Video](https://youtu.be/Dk7As8Mq-FU) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer--%E2%80%90-Documentation) / [Setup File Detailed Instructions](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Files)
+* Latest Release: 1.3.5 (Sun.2026-Sept-30): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTamer) / [Demonstration Video](https://youtu.be/Dk7As8Mq-FU) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer--%E2%80%90-Documentation) / [Setup File Detailed Instructions](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Files)
 
 <img width="18" height="32" alt="bagPocket9" src="https://github.com/user-attachments/assets/3fffa202-fac5-4c63-a8b2-2196134a36b2" /><b>  FERAL TANK (Standalone)</b>
 
 _A basic, standalone equipment setup for your Pokemon! Adds a new equipment definition to every Pokemon, and a new menu for managing equipment (and traditional held items)! 1.1 adjusts stats, natures (for stat calculations only) and move learning - at this stage, equipment impacting move effects, associated item effects etc will be left to developers. Includes Auto-ReEquip for consumed Held Items._  
 > _Current working status: released as part of Wave 1. Feature updates pending work on other plugins._
-* Latest Release: 1.1.7 (Sword.2026-Sept-24): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTank) / [Demonstration Video](https://youtu.be/4ddCwAIiJmY) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Documentation) / [Readme](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Readme) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank_Files)
+* Latest Release: 1.1.9 (Sword.2026-Sept-30): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTank) / [Demonstration Video](https://youtu.be/4ddCwAIiJmY) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Documentation) / [Readme](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Readme) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank_Files)
 
 ***
 ## _OTHER PLUGINS_
@@ -87,7 +87,7 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 * Latest Release: 1.1: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/LoadScreenPlus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/LoadScreenPlus) 
 
 <b>TRIPLE TRIAD MENU PLUS (Standalone)</b> - gives the Triple Triad menu an overhaul using the Feral Camera system.
-* Latest Release: 1.1: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/TripleTriadMenuPlus)
+* Latest Release: 1.2: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/TripleTriadMenuPlus)
 
 ***
 **Ideas I'm playing with but are not in the release pipeline and may never happen so are free to a good home (no further than just some on-paper sketching of how they might work - feel free to DM me on reddit or Eevee Expo if you'd like my notes):**<br>
