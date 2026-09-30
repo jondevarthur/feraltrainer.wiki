@@ -25,6 +25,9 @@ _Important Note: This is fundamentally incompatible with anything that adjusts t
 `PKMNICON_XMODIFIER` and `PKMNICON_YMODIFIER` - modifies the spacing between the party Pokemon's icons. 
 
 `PKMNICON_XSTARTPOS` and `PKMNICON_YSTARTPOS` - modifies where the Pokemon Icons start being drawn.
+  
+`DEXART_USECUSTOMICONS` - Format [state,"folder name"]. If true, integrates my [DexArt plugin](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt) to swap out the Pokemon Icons for images in the folder name given. Icons will play by the same animation rules as standard Pokemon icons.
+
 ### GENERAL PANEL SETTINGS
 _Note: Panels are the name for the boxes drawn beneath text above the background._
 
