@@ -48,7 +48,7 @@ Setting up your equipment system is easy. The majority of work will be in defini
 * `SHOW_POKEMON` - if true, shows the Pokemon's sprite beneath their name.
 * `DEXART_USECUSTOMPOKEMON` - Format is [state, "folder"]. If using my plugin DexArt, you can use custom art instead of the Pokemon graphics. It will check this folder, and use the standard Pokemon Front Sprites if nothing is found. Only checked if SHOW_POKEMON is true.
 * `DEXART_USECUSTOMICONS` - Format is [state, "folder"]. If using my plugin DexArt, you can use custom art instead of the Pokemon icons. It will check this folder, and use the standard Pokemon icons if nothing is found.
-  *Do not switch on either `DEXART` setting if not using my [DexArt plugin](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)!
+  * Do not switch on either `DEXART` setting if not using my [DexArt plugin](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)!
 * `EQUIPMENTSLOTS_X`, `EQUIPMENTSLOTS_ICON_X`, `EQUIPMENTSLOTS_MENUICON_WIDTH`, `EQUIPMENTSLOTS_Y`, `EQUIPMENTSLOTS_HEIGHT`, `EQUIPMENTSLOTS_TEXT_X`, `EQUIPMENTSLOTS_TEXT_Y`, `TEXT_COLOR`, `TEXT_SHADOW` - adjusts the visual design of the equipment slots.
   * `EQUIPMENTSLOTS_ICON_X` sets where the equipped item's icon displays on the X axis; the Y value is set relative to the box itself.
   * `EQUIPMENTSLOTS_MENUICON_WIDTH` - the Category icon that renders will be rendered at `EQUIPMENTSLOTS_X` minus this value.
