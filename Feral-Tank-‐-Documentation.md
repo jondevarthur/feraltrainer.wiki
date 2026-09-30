@@ -41,7 +41,10 @@ Setting up your equipment system is easy. The majority of work will be in defini
 
 ### Design Settings:
 * `COLLAPSE_UNUSABLE` - if true, locked / unusable slots will not be visible to the player. Items may still be placed in these by game code, even when not visible.
-* `CAMERA_USESUBFOLDER` - if true, 'camera' images will be located in \Graphics\UI\pluginsFeralCamera\FeralTank\. if false, they will be located in the top-level \pluginsFeralCamera\ folder.
+* `CAMERA_USESUBFOLDER` - an integer of value 0, 1 or 2. 
+  * If 2, will check \UI\pluginFeralCamera\FeralTank\ first and then \UI\pluginFeralCamera\ if no valid image can be found (as per the below, the theme background will show if neither find a valid background).
+  * If 1, will check \UI\pluginFeralCamera\FeralTank\.
+  * If 0, will check \UI\pluginFeralCamera\
 * `SHOW_POKEMON` - if true, shows the Pokemon's sprite beneath their name.
 * `EQUIPMENTSLOTS_X`, `EQUIPMENTSLOTS_ICON_X`, `EQUIPMENTSLOTS_MENUICON_WIDTH`, `EQUIPMENTSLOTS_Y`, `EQUIPMENTSLOTS_HEIGHT`, `EQUIPMENTSLOTS_TEXT_X`, `EQUIPMENTSLOTS_TEXT_Y`, `TEXT_COLOR`, `TEXT_SHADOW` - adjusts the visual design of the equipment slots.
   * `EQUIPMENTSLOTS_ICON_X` sets where the equipped item's icon displays on the X axis; the Y value is set relative to the box itself.
