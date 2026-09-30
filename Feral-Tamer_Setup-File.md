@@ -47,7 +47,7 @@ These settings affect how the menu appears.<br>
 
 **CAMERA** - `CONVERSIONSCREEN_CAMERASUBFOLDER` <br> This is an integer of value 0, 1 or 2.
 * If 2, will check \UI\pluginFeralCamera\FeralTamer_Conversion\ first and then \UI\pluginFeralCamera\ if no valid image can be found.
-* If 1, will only check \UI\pluginFeralCamera\FeralTamer.
+* If 1, will only check \UI\pluginFeralCamera\FeralTamer_Conversion\.
 * If 0, will only check \UI\pluginFeralCamera\.
 		
 **DEXART** - `DEXART_USECUSTOMPOKEMON_CONVERSION` and `DEXART_USECUSTOMICONS_CONVERSION`<br>Format is `[state, "folder"]`. If using my plugin DexArt, you can use custom art instead of the Pokemon front sprite or icon. It will check this folder, and use the standard front sprite / icon if nothing is found.
