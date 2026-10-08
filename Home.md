@@ -79,7 +79,7 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 * Latest Release: 1.0.1: [Files and Install Info](https://github.com/jondevarthur/feraltrainer/releases/tag/TransferPlus)<br>
 
 <b>COLOUR MATCHED 'MON ICONS (Graphic Pack)</b> - recolours the default PE v21.1 icon sprites (ripped from the games, which use a limited palette) to match the correct front sprite colours. 
-* Latest Release: 1.3: [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/IconColourMatching) / [Image Gallery]() <br>
+* Latest Release: 1.3: [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/IconColourMatching) / [Image Gallery](https://github.com/jondevarthur/feraltrainer/wiki/Colour-Matching-Image-Gallery) <br>
 
 ### <u>Neglected Menu Updates</u>
 <b>HALL OF FAME PLUS (Standalone)</b> - adds additional Halls of Fame, so you can beat multiple Pokemon Leagues!
