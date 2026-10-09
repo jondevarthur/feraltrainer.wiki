@@ -2,4 +2,4 @@
 
 <img width="648" height="1220" alt="pkmnicon gallery A" src="https://github.com/user-attachments/assets/78237e9f-0f95-4a9a-bb61-2039925fa229" /> <br>
 
-<img width="324" height="244" alt="pkmn icons gallery b" src="https://github.com/user-attachments/assets/533c1ba7-9314-403d-b3b0-b3bde580104b" /><br>
+<img width="648" height="488" alt="pkmn icons gallery b" src="https://github.com/user-attachments/assets/0ec55fe2-ee0a-4ed6-83c8-20173cbc4cf9" /><br>
