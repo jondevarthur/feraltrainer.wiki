@@ -78,6 +78,9 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 <b>TRANSFER PLUS (Standalone)</b> - slight tweak to the default Essentials transfer handling that incorporates built-in 'location splashes', in the vein of FR/LG.
 * Latest Release: 1.0.1: [Files and Install Info](https://github.com/jondevarthur/feraltrainer/releases/tag/TransferPlus)<br>
 
+<b>EGGS PLUS (Standalone)</b> - adds Flag and Type checks to the method that determines Egg Graphics.
+* Latest Release: 1.0: [Files and Install Info](https://github.com/jondevarthur/feraltrainer/releases/tag/EggsPlus)<br>
+
 <b>COLOUR MATCHED 'MON ICONS (Graphic Pack)</b> - recolours the default PE v21.1 icon sprites (ripped from the games, which use a limited palette) to match the correct front sprite colours. 
 * Latest Release: 1.3: [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/IconColourMatching) / [Image Gallery](https://github.com/jondevarthur/feraltrainer/wiki/Colour-Matching-Image-Gallery) <br>
 
