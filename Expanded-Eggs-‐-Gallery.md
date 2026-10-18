@@ -1,1 +1,1 @@
-<img alt="egg galleryL" src="https://github.com/user-attachments/assets/75eba454-88d1-41fb-afe1-5d9f223a7f0f" />
+<img alt="egg galleryL" src="https://github.com/user-attachments/assets/63bf4462-8ccd-4358-ae02-9ef458d4c362" />
