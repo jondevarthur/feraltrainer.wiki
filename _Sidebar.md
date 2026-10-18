@@ -9,7 +9,7 @@
 **Transfer Plus (Standalone Release)<br> [Download and Install](https://github.com/jondevarthur/feraltrainer/releases/tag/TransferPlus)**<br>
 **Eggs Plus (Standalone Release)<br> [Download and Install](https://github.com/jondevarthur/feraltrainer/releases/tag/EggsPlus)**<br>
 **Color Matched Pokemon Icons (Graphic Pack)<br> [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/IconColourMatching)**<br>
-**Expanded Eggs (Graphic Pack)<br>[Download and Info](https://github.com/jondevarthur/feraltrainer/releases/tag/ExpandedEggs) / [Gallery](https://github.com/jondevarthur/feraltrainer/wiki/Expanded-Eggs-%E2%80%90-Gallery)**<br>
+**Expanded Eggs (Graphic Pack)<br>[Download and Info](https://github.com/jondevarthur/feraltrainer/releases/tag/ExpandedEggs) - [Gallery](https://github.com/jondevarthur/feraltrainer/wiki/Expanded-Eggs-%E2%80%90-Gallery)**<br>
 ### New Features
 **Dex Art (Standalone Release)<br>[Download and Documentation](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)**<br>
 **Keyring (Standalone Release)<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Keyring-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Keyring)**<br>
