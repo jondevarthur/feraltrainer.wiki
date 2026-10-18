@@ -57,8 +57,10 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 ## _OTHER PLUGINS_
 
 ### <u>Feral Suite Add-Ons</u>
-<b>FERAL CAMERA (not a plugin)</b> - a unified file directory setup for plugins that use the Feral Camera system. These are currently Feral Tamer and Triple Triad Menu Plus. 
+<b>FERAL CAMERA (File Structure)</b> - a unified file directory setup for plugins that use the Feral Camera system. 
 * Latest Release: Demonstration. [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Camera-%E2%80%90-Setup) / [Demo Files](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralCamera)
+<b>Expanded Eggs</b> - a graphic pack of new egg graphics (main and icon) for Pokemon. 
+* Latest Release: 1.151(Kanto). [Download and Info](https://github.com/jondevarthur/feraltrainer/releases/tag/ExpandedEggs) / [Gallery](https://github.com/jondevarthur/feraltrainer/wiki/Expanded-Eggs-%E2%80%90-Gallery)
 
 ### <u>New Features</u>
 <b>DEX ART (Standalone)</b> - adds a new Pokemon Sprite style called 'Art', handled the same way as e.g. Front and Back sprites. Default methods add these to the Pokedex.
