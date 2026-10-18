@@ -1,1 +1,1 @@
-<img src="https://i.ibb.co/zTxfmqwt/egg-gallery.png" alt="egg-gallery" border="0">
+<img src="https://i.ibb.co/XxcRSBLS/egg-gallery-L.png" alt="egg-gallery-L" border="0">
