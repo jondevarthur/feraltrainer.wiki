@@ -77,6 +77,7 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 	* Debug command - confirms if an item is valid for a pokemon and slot combo by checking flags beyond the default permissions. Returns true or false as appropriate - in theory, you could check if the pokemon in your first party slot can wield the legendary sword Excalibur by passing `ftFlagPass(:EXCALIBUR,$player.party[0],"eqrighthand_shiny")`.
 	* `"helditem"` is the slot name for held items.
 * `Item.includes_flag?(["array","of","flags"])` has been added, so you can check if any from a list of flags passed as an array is present on an item, same as the default `item.has_flag?`
+* `ftReapplyEquipmentParty` and `ftReapplyEquipment(pkmn)` - reapplies all equipment effects on a Pokemon (or the party) based on their current equipment. This also recalculates stats.
 	
 ## COMPATABILITY
 * Adds to `class Pokemon` the following attributes: `:equipment`, `:helditemauto`, `:equipmentmoves`, `equipmentmovestrail`.
@@ -89,6 +90,8 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 		*	rewrite to conditions of `:item`
 		*	rewrite of submenu `:party_menu_item` (`:give` and `:take`)
 * A non-overwriting addition has been made to the following `EventHandler`: `:on_end_battle`
+*  A change has been added to `class PokemonEvolutionScene > pbEvolutionMethodAfterEvolution`. Adds the following call. If you have another script that changes this, delete or comment out this section in 02_main (it is clearly marked) and insert the following call after `@pokemon.action...`:
+  * `ftReapplyEquipment(@pokemon) `
 
 ## ITEM FLAGS
 * You can add the name of any slot to an item as a flag to make it valid for that slot. This is overridden by per-Pokémon slot bans. 
