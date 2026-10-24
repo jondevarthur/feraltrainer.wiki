@@ -57,7 +57,8 @@ Setting up your equipment system is easy. The majority of work will be in defini
 * `NAME_X`, `NAME_Y`, `NAME_TEXT_COLOR`, `NAME_TEXT_SHADOW` - adjusts the appearance of the Pokemon's name section.
 * `STATS_X`, `STATS_Y`, `STATS_SPACING`, `STATS_COLUMN_SPACING`, `STATS_TEXT_COLOR`, `STATS_TEXT_SHADOW`, `STATS_ORDER` - adjusts the visual appearance of the stat box.
   * `STATS_SPACING` is the vertical spacing between lines. `STATS_COLUMN_SPACING` is the horizontal spacing between columns. 
-  * `ORDER` is the order in which stats will be drawn, 2 per column in this order (i.e. 1,2,new line,3,4). Valid values are `"hp", "speed", "attack", "defense", "spattack", "spdefense"`.	
+  * `STATS_ORDER` is the order in which stats will be drawn, 2 per column in this order (i.e. 1,2,new line,3,4). Valid values are `"hp", "speed", "attack", "defense", "spattack", "spdefense"`.	
+* `ABILITY` is an array of `[show?,x position,y position]`. If `show?` is `true`, it will write the Pokemon's current ability at the given coordinates. This is mostly useful if using items that change abilities.
 * `DESCRIPTIONLINES` - if set to 1, renders a single line of text at the bottom of the screen. 2 or higher, displays a fullsize message window of that many lines instead.
 * `DESCRIPTION_SHOWWINDOW` - if true and `DESCRIPTIONLINES` is set to 2 or higher, the window skin of the message box will be shown. If false, it will be hidden.
 * `DESCRIPTION_EMPTYTEXT`, `DESCRIPTION_BANTEXT`,`DESCRIPTION_LOCKTEXT` - Text to display when no valid item description is available (i.e. the item slot is empty) when hovering over Empty, per-Pokemon/Form banned and Locked slots respectively.
