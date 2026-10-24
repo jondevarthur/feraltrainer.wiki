@@ -77,7 +77,7 @@ Feral Tank introduces simple new properties to the behind-the-scenes definitions
 	* Debug command - confirms if an item is valid for a pokemon and slot combo by checking flags beyond the default permissions. Returns true or false as appropriate - in theory, you could check if the pokemon in your first party slot can wield the legendary sword Excalibur by passing `ftFlagPass(:EXCALIBUR,$player.party[0],"eqrighthand_shiny")`.
 	* `"helditem"` is the slot name for held items.
 * `Item.includes_flag?(["array","of","flags"])` has been added, so you can check if any from a list of flags passed as an array is present on an item, same as the default `item.has_flag?`
-* `ftReapplyEquipmentParty` and `ftReapplyEquipment(pkmn)` - reapplies all equipment effects on a Pokemon (or the party) based on their current equipment. This also recalculates stats.
+* `ftReapplyEquipmentParty` and `ftReapplyEquipment(pkmn)` - reapplies all equipment effects on a Pokemon (or the party) based on their current equipment. This also recalculates stats. This automatically applies after evolution now, but if you e.g. Form Change Rotom by interacting with an event, you may want to run this to be safe. If you add `true` to any of these as a condition (`ftReapplyEquipmentParty(true)` and `ftReapplyEquipment(pkmn,true)` ), items that learn moves will also attempt to relearn them (while respecting your settings around learning moves). I personally wouldn't, that could get messy.
 	
 ## COMPATABILITY
 * Adds to `class Pokemon` the following attributes: `:equipment`, `:helditemauto`, `:equipmentmoves`, `equipmentmovestrail`.
