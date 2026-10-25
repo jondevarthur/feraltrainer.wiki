@@ -8,37 +8,37 @@ Feral Trainer is a comprehensive but modular set of Plugins for Pokemon Essentia
 
 _Required install - manages the other Feral Trainer plugins and adds many of their individual attributes, as well as some methods and scripts used across multiple other Feral Trainer plugins._  
 > _Current implementation status: v1.0 complete, pending release as part of Wave 2._
-* Initial Release: 1.0 (Green) - Release Date TBD, est. Sept/Oct 2026 (Wave 2)
+* Initial Release: 1.0 (Green) - Release Date TBD, est. Nov 2026 (Wave 2)
 
 <img width="26" height="32" alt="bagPocket7" src="https://github.com/user-attachments/assets/381508e3-9c3d-45a3-9966-9845eb678f6d" /><b>  FERAL TERRAIN</b>
 
 _Expands terrain tags by introducing a number of new terrain tag functions including (but not limited to) Forced Movement, Splashes, Sinking (Marshes), Terrain Damage, Terrain-Handled Whirlpools, Pits and Ladders._ 
 > _Current implementation status: Large-scale bugfixes after migrating data-handling methods required; features implemented but rudimentary._
-* Initial Release: 1.0 (Gold) - Release Date TBD, est. Oct/Nov 2026 (Wave 3)
+* Initial Release: 1.0 (Gold) - Release Date TBD, est. Dec/Jan 2026 (Wave 3)
 
 <img width="24" height="32" alt="bagPocket8" src="https://github.com/user-attachments/assets/a2324aa7-bf72-4496-b8e7-35c75db671ef" /><b>  FERAL TOOLS</b>
 
 _Adds environmental interactors in the form of tools to expand dungeon and general exploration functions, as well as additional Terrain Tags to support new functions those tools interact with. Includes (but not limited to) HM Replacers, Gathering Tools, Disguise Kits, Room Resets, Event Activators and Terrain Manipulators. Many are upgradable to expand functions mid-game._  
 > _Current implementation status: Large-scale bugfixes after migrating data-handling methods required; features implemented but rudimentary._
-* Initial Release: 1.0 (Ruby) - Release Date TBD, est. Dec/Jan 2026 (Wave 4)
+* Initial Release: 1.0 (Ruby) - Release Date TBD, est. Jan/Feb 2026 (Wave 3)
 
 <img width="22" height="32" alt="bagPocket1" src="https://github.com/user-attachments/assets/4851fdc7-abc8-4945-8739-b01e62a0cc27" /><b>  FERAL TRADES</b>
 
 _Adds a multi-discipline 'blind' crafting system in the style of Star Ocean: The Second Story (i.e. based on the input item not desired output). Implements three varieties of crafting - Single Item (e.g. always Clay for Sculpting), Single Chosen Item (any metal from the bag for Metalwork) and Multiple Chosen Item (combining any two metals from the bag for Blacksmithing). Subvariants exist for Single Chosen Item: Item Duplication (input = output when successful), Item-based (each input has it's own set output list(s)) and Tier-based (multiple inputs contribute to the same output list(s))._  
 > _Current working status: final feature implementation (batch crafting, customisable levels) and bugfixes._
-* Initial Release: 1.0 (Diamond) - Release Date TBD, est. Sept/Oct 2026 (Wave 2)
+* Initial Release: 1.0 (Diamond) - Release Date TBD, est. Nov 2026 (Wave 2)
 
 <img width="22" height="32" alt="bagPocket5" src="https://github.com/user-attachments/assets/8579e901-16f2-4340-aa7f-cf183bd87a29" /><b>  FERAL TRANSIT</b>
 
 _A menu-maker disguised as a build-your-own-Fly alternative. Designed primarily to build menus for systems like Ferries, Taxis and Subways, but robust enough to create Starter Selections, Wardrobes and other simple visual menus._ 
 > _Current working status: Basic 1.0 features implemented; bugfixes and feel testing._
-* Initial Release: 1.0 (Black) - Release Date TBD, est. Sept/Oct 2026 (Wave 2)
+* Initial Release: 1.0 (Black) - Release Date TBD, est. Nov 2026 (Wave 2)
 
 <img width="24" height="32" alt="bagPocket6" src="https://github.com/user-attachments/assets/03ccb1d5-3dd9-4a45-825c-d2afde5384fb" /><b>  FERAL TALENTS</b>
 
 _A Trainer Card alternative built around adding additional stats and information to the game, with integrated Badge views, a reputation system with tracking and level tracking for Feral Trades. Designed to handle the default Essentials stats and FT suite data primarily but easily modified to add whatever info you like._  
 > _Current working status: Basic features implemented and tested, implementing final rounds of compatible stat blocks before testing._
-* Initial Release: 1.0 (X) - Release Date TBD, est. Sept/Oct 2026 (Wave 2)
+* Initial Release: 1.0 (X) - Release Date TBD, est. Nov 2026 (Wave 2)
 
 <img width="22" height="32" alt="bagPocket3" src="https://github.com/user-attachments/assets/03cba88a-4431-47dd-9bac-6aa739ff3bf2" /> <b>  FERAL TAMER 
 (Standalone)</b>
@@ -102,6 +102,7 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 * Memory Chain Dungeon - unlock rooms on a grid map by consuming tokens that change the room. A semi-roguelike mode based on Kingdom Hearts: Chain of Memories.
 * Licence Grid - trade BP to expand across a grid, unlocking new moves as an alternative to TMs/HMs etc.
   * Possibly integrate with Feral Tank to allow unlocking bonuses on Pokemon-specific boards?
+* Trainer-In-Party - A sort of 'beastmaster'-style function that would designate a Pokemon to match the visuals and name of the Player Character (i.e. to 'be' the trainer as a battler), and appropriately update the battle messages and animation if the trainer is in the first slot when Battle begins.
 
 ***
 
