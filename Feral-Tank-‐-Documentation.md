@@ -30,6 +30,7 @@ All items listed are pending the practicalities of implementation and are noted 
 * No code is necessary to run at the start of your game - all menus etc feature in-built redundancies should elements not be missing. It should work out of the box, but your own settings and items will be needed to make it your own.
 
 ## SETUP
+_Important note for v22: this version binds the Shift key under Input to ensure continuity with v21.1. This binding is at the bottom of the setup file._<br>
 Setting up your equipment system is easy. The majority of work will be in defining items, icons etc. Before beginning work on this, however, you should handle the setup file side of things. This is 01_setup in the \plugins\[FT07]Feral Tank\ folder. 
 ### Equipment Settings:
 * `EQUIP_SLOTS` - an array of arrays that defines your valid equipment slots. The format is ["itemflag","menu icon filename",game switch id] - e.g. ["eqrighthand","icon_sword",69].
