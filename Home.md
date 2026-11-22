@@ -47,12 +47,14 @@ _A Trainer Card alternative built around adding additional stats and information
 
 _Adds adaptations of the Convert/Research function and Evolution Menus from the Digimon Story games to PE. The evolution menu has handling for Fusions, Form Changes and Devolution. A standalone plugin; a few shared bits of code with Feral Terminal have been made unique to avoid conflicts._ 
 > _Current working status: released as part of Wave 1. Feature updates pending work on other plugins._
+Versions: v21.1.
 * Latest Release: 1.3.6 (Sun.2026-Oct-24): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTamer) / [Demonstration Video](https://youtu.be/Dk7As8Mq-FU) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer--%E2%80%90-Documentation) / [Setup File Detailed Instructions](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Files)
 
 <img width="18" height="32" alt="bagPocket9" src="https://github.com/user-attachments/assets/3fffa202-fac5-4c63-a8b2-2196134a36b2" /><b>  FERAL TANK (Standalone)</b>
 
 _A basic, standalone equipment setup for your Pokemon! Adds a new equipment definition to every Pokemon, and a new menu for managing equipment (and traditional held items)! 1.1 adjusts stats, natures (for stat calculations only) and move learning - at this stage, equipment impacting move effects, associated item effects etc will be left to developers. Includes Auto-ReEquip for consumed Held Items._  
 > _Current working status: released as part of Wave 1. Feature updates pending work on other plugins._
+Versions: v21.1.
 * Latest Release: 1.2 (Sword.2026-Oct-24): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTank) / [Demonstration Video](https://youtu.be/4ddCwAIiJmY) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Documentation) / [Readme](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Readme) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank_Files)
 
 ***
@@ -66,23 +68,33 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 
 ### <u>New Features</u>
 <b>DEX ART (Standalone)</b> - adds a new Pokemon Sprite style called 'Art', handled the same way as e.g. Front and Back sprites. Default methods add these to the Pokedex.
+Versions: v21.1 and v22.
 * Latest Release: 1.2: [Download and Information](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)
 
 <b>KEYRING (Standalone)</b> - store your keys (or similar) in a simple string rather than having them clog up your Key Items!
+Versions: v21.1 and v22.
 * Latest Release: 1.1: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Keyring-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Keyring) 
 
 <b>EMOTION SEEKER (Standalone)</b> - see the true feelings of your NPCs (or something else if you'd prefer!)
+Versions: v21.1.
 * Latest Release: 1.1: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Emotion-Seeker-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/EmotionSeeker) 
 
 ### <u>Quality of Life</u>
 
 <b>UNIVERSAL HM/TMS (Standalone)</b> - makes it possible to designate moves as universally learnable rather than requiring them be present in every Pokemon's TutorMoves list.
+Versions: v21.1 and v22.
 * Latest Release: 1.0: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Standalone)<br>
 
+<b>MOVE REMINDER PLUS (Standalone)</b> - moves consumable trading for Move Reminders into the menu itself, bypassing the need for the NPC to do independent checks.
+Versions: v21.1 and v22.
+* Latest Release: 1.0: [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/MoveRelearnerPlus)<br>
+
 <b>TRANSFER PLUS (Standalone)</b> - slight tweak to the default Essentials transfer handling that incorporates built-in 'location splashes', in the vein of FR/LG.
+Versions: v21.1.
 * Latest Release: 1.0.1: [Files and Install Info](https://github.com/jondevarthur/feraltrainer/releases/tag/TransferPlus)<br>
 
 <b>EGGS PLUS (Standalone)</b> - adds Flag and Type checks to the method that determines Egg Graphics.
+Versions: v21.1.
 * Latest Release: 1.0: [Files and Install Info](https://github.com/jondevarthur/feraltrainer/releases/tag/EggsPlus)<br>
 
 <b>COLOUR MATCHED 'MON ICONS (Graphic Pack)</b> - recolours the default PE v21.1 icon sprites (ripped from the games, which use a limited palette) to match the correct front sprite colours. 
@@ -90,12 +102,15 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 
 ### <u>Neglected Menu Updates</u>
 <b>HALL OF FAME PLUS (Standalone)</b> - adds additional Halls of Fame, so you can beat multiple Pokemon Leagues!
+Versions: v21.1.
 * Latest Release: 1.0: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Hall-Of-Fame-Plus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/HallOfFamePlus) 
 
 <b>LOAD SCREEN PLUS (Standalone)</b> - easily modify your load screen by adding BGM, themes and the Feral Camera background system!
+Versions: v21.1.
 * Latest Release: 1.1: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/LoadScreenPlus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/LoadScreenPlus) 
 
 <b>TRIPLE TRIAD MENU PLUS (Standalone)</b> - gives the Triple Triad menu an overhaul using the Feral Camera system.
+Versions: v21.1.
 * Latest Release: 1.2: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/TripleTriadMenuPlus)
 
 ***
