@@ -1,4 +1,4 @@
-_v22 of Essentials is here! All plugins will be developed or converted to support both v22 and v21.1 over time. For now, unless a plugin specifically mentions v22, it is only assumed to work with v21.1. Your patience as I test and bugfix is appreciated. This will delay new plugins unfortunately, as getting everything to play nicely with v22 takes precedence. New plugins will support both on release._
+_v22 of Essentials is here! All plugins will be developed or converted to support both v22 and v21.1 over time. For now, unless a plugin specifically mentions v22, it is only assumed to work with v21.1. Your patience as I test and bugfix is appreciated. This will delay new plugins unfortunately, as getting everything to play nicely with v22 takes precedence. New plugins will support both on release, at least until v22 is more established and becomes the 'common' version._
 
 <p align="center"><img 
     alt="FERAL TRAINER" src="https://github.com/user-attachments/assets/51045292-cbc0-4175-a20b-2e8d54e6806b" /></p>
