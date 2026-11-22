@@ -1,3 +1,5 @@
+_v22 of Essentials is here! All plugins will be developed or converted to support both v22 and v21.1 over time. For now, unless a plugin specifically mentions v22, it is only assumed to work with v21.1. Your patience as I test and bugfix is appreciated._
+
 <p align="center"><img 
     alt="FERAL TRAINER" src="https://github.com/user-attachments/assets/51045292-cbc0-4175-a20b-2e8d54e6806b" /></p>
 Feral Trainer is a comprehensive but modular set of Plugins for Pokemon Essentials v21.1 that add a number of RPG-friendly gameplay functions to help creators create different kinds of games. It consists of six plugins; all but one require the plugin Feral Terminal. One plugin, Feral Tamer, is a standalone and does not require any other plugins.
