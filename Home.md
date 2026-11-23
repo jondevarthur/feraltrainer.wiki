@@ -95,7 +95,7 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 * Latest Release: 1.0.1: [Files and Install Info](https://github.com/jondevarthur/feraltrainer/releases/tag/TransferPlus)<br>
 
 <b>EGGS PLUS (Standalone)</b> - adds Flag and Type checks to the method that determines Egg Graphics.
-<br>Versions: v21.1.
+<br>Versions: v21.1 & v22.
 * Latest Release: 1.0: [Files and Install Info](https://github.com/jondevarthur/feraltrainer/releases/tag/EggsPlus)<br>
 
 <b>COLOUR MATCHED 'MON ICONS (Graphic Pack)</b> - recolours the default PE v21.1 icon sprites (ripped from the games, which use a limited palette) to match the correct front sprite colours. 
