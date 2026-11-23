@@ -47,15 +47,15 @@ _A Trainer Card alternative built around adding additional stats and information
 
 _Adds adaptations of the Convert/Research function and Evolution Menus from the Digimon Story games to PE. The evolution menu has handling for Fusions, Form Changes and Devolution. A standalone plugin; a few shared bits of code with Feral Terminal have been made unique to avoid conflicts._ 
 > _Current working status: released as part of Wave 1. Feature updates pending work on other plugins._
-Versions: v21.1.
-* Latest Release: 1.3.6 (Sun.2026-Oct-24): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTamer) / [Demonstration Video](https://youtu.be/Dk7As8Mq-FU) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer--%E2%80%90-Documentation) / [Setup File Detailed Instructions](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Files)
+Versions: v21.1 & v22.
+* Latest Release: 1.3.7 (Sun.2026-Nov-23): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTamer) / [Demonstration Video](https://youtu.be/Dk7As8Mq-FU) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer--%E2%80%90-Documentation) / [Setup File Detailed Instructions](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Setup-File) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tamer_Files)
 
 <img width="18" height="32" alt="bagPocket9" src="https://github.com/user-attachments/assets/3fffa202-fac5-4c63-a8b2-2196134a36b2" /><b>  FERAL TANK (Standalone)</b>
 
 _A basic, standalone equipment setup for your Pokemon! Adds a new equipment definition to every Pokemon, and a new menu for managing equipment (and traditional held items)! 1.1 adjusts stats, natures (for stat calculations only) and move learning - at this stage, equipment impacting move effects, associated item effects etc will be left to developers. Includes Auto-ReEquip for consumed Held Items._  
 > _Current working status: released as part of Wave 1. Feature updates pending work on other plugins._
-Versions: v21.1.
-* Latest Release: 1.2 (Sword.2026-Oct-24): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTank) / [Demonstration Video](https://youtu.be/4ddCwAIiJmY) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Documentation) / [Readme](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Readme) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank_Files)
+Versions: v21.1 & v22.
+* Latest Release: 1.2.1 (Sword.2026-Nov-23): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTank) / [Demonstration Video](https://youtu.be/4ddCwAIiJmY) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Documentation) / [Readme](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Readme) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank_Files)
 
 ***
 ## _OTHER PLUGINS_
