@@ -91,7 +91,7 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 * Latest Release: 1.0: [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/MoveRelearnerPlus)<br>
 
 <b>TRANSFER PLUS (Standalone)</b> - slight tweak to the default Essentials transfer handling that incorporates built-in 'location splashes', in the vein of FR/LG.
-<br>Versions: v21.1.
+<br>Versions: v21.1 and v22.
 * Latest Release: 1.0.1: [Files and Install Info](https://github.com/jondevarthur/feraltrainer/releases/tag/TransferPlus)<br>
 
 <b>EGGS PLUS (Standalone)</b> - adds Flag and Type checks to the method that determines Egg Graphics.
@@ -111,7 +111,7 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 * Latest Release: 1.1: [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/LoadScreenPlus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/LoadScreenPlus) 
 
 <b>TRIPLE TRIAD MENU PLUS (Standalone)</b> - gives the Triple Triad menu an overhaul using the Feral Camera system.
-<br>Versions: v21.1.
+<br>Versions: v21.1 and v22.
 * Latest Release: 1.2: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/TripleTriadMenuPlus)
 
 ***
