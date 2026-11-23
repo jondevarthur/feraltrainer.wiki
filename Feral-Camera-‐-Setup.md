@@ -1,4 +1,4 @@
-Feral Camera is a simple series of folders used by multiple plugins, located at `\Graphics\UI\pluginFeralCamera\`.
+Feral Camera is a simple series of folders used by multiple plugins, located at `\Graphics\UI\pluginFeralCamera\`. This file structure is used by plugins for both v21.1 and v22.
 
 ## BASIC SETUP
 Subfolders are added for each plugin - these folders are **only** checked if the relevant setting is turned on in that plugin's setup file. Current subfolders are:
