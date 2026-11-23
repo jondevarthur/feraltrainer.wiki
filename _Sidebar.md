@@ -8,7 +8,7 @@
 **Universal TM/HMs [v21.1 & v22]<br>  [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/UniversalHMTM)**<br>
 **Move Reminder Plus [v21.1 & v22]<br>  [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/MoveRelearnerPlus)**<br>
 **Transfer Plus [v21.1]<br> [Download and Install](https://github.com/jondevarthur/feraltrainer/releases/tag/TransferPlus)**<br>
-**Eggs Plus [v21.1]<br> [Download and Install](https://github.com/jondevarthur/feraltrainer/releases/tag/EggsPlus)**<br>
+**Eggs Plus [v21.1 & v22]<br> [Download and Install](https://github.com/jondevarthur/feraltrainer/releases/tag/EggsPlus)**<br>
 **Color Matched Pokemon Icons [Graphic Pack]<br> [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/IconColourMatching)**<br>
 **Expanded Eggs [Graphic Pack]<br>[Download and Info](https://github.com/jondevarthur/feraltrainer/releases/tag/ExpandedEggs) - [Gallery](https://github.com/jondevarthur/feraltrainer/wiki/Expanded-Eggs-%E2%80%90-Gallery)**<br>
 ### New Features
