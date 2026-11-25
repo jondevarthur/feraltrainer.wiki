@@ -7,6 +7,7 @@
 ### Quality of Life
 **Universal TM/HMs [v21.1 & v22]<br>  [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/UniversalHMTM)**<br>
 **Move Reminder Plus [v21.1 & v22]<br>  [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/MoveRelearnerPlus)**<br>
+**Move Reminder Generics [v21.1 & v22]<br>  [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/MoveReminderGenerics)**<br>
 **Transfer Plus [v21.1]<br> [Download and Install](https://github.com/jondevarthur/feraltrainer/releases/tag/TransferPlus)**<br>
 **Eggs Plus [v21.1 & v22]<br> [Download and Install](https://github.com/jondevarthur/feraltrainer/releases/tag/EggsPlus)**<br>
 **Color Matched Pokemon Icons [Graphic Pack]<br> [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/IconColourMatching)**<br>
