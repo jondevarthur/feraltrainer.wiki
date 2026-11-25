@@ -57,15 +57,12 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 <br>Versions: v21.1 & v22.
 * Latest Release: 1.2.1 (Sword.2026-Nov-23): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralTank) / [Demonstration Video](https://youtu.be/4ddCwAIiJmY) - [Documentation, Help and Installation Info](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Documentation) / [Readme](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank-%E2%80%90-Readme) / [List of Included Files and Their Uses](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Tank_Files)
 
-***
-## _OTHER PLUGINS_
-
 ### <u>Feral Suite Add-Ons</u>
 <b>FERAL CAMERA (File Structure)</b> - a unified file directory setup for plugins that use the Feral Camera system. 
 * Latest Release: Demonstration. [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Camera-%E2%80%90-Setup) / [Demo Files](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralCamera)
 
-<b>EXPANDED EGGS</b> - a graphic pack of new egg graphics (main and icon) for Pokemon. 
-* Latest Release: 1.151(Kanto). [Download and Info](https://github.com/jondevarthur/feraltrainer/releases/tag/ExpandedEggs) / [Gallery](https://github.com/jondevarthur/feraltrainer/wiki/Expanded-Eggs-%E2%80%90-Gallery)
+***
+## _OTHER PLUGINS_
 
 ### <u>New Features</u>
 <b>DEX ART (Standalone)</b> - adds a new Pokemon Sprite style called 'Art', handled the same way as e.g. Front and Back sprites. Default methods add these to the Pokedex.
@@ -102,9 +99,6 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 <br>Versions: v21.1 and v22.
 * Latest Release: 1.0: [Files and Install Info](https://github.com/jondevarthur/feraltrainer/releases/tag/EggsPlus)<br>
 
-<b>COLOUR MATCHED 'MON ICONS (Graphic Pack)</b> - recolours the default PE v21.1 icon sprites (ripped from the games, which use a limited palette) to match the correct front sprite colours. 
-* Latest Release: 1.3: [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/IconColourMatching) / [Image Gallery](https://github.com/jondevarthur/feraltrainer/wiki/Colour-Matching-Image-Gallery) <br>
-
 ### <u>Neglected Menu Updates</u>
 <b>HALL OF FAME PLUS (Standalone)</b> - adds additional Halls of Fame, so you can beat multiple Pokemon Leagues!
 <br>Versions: v21.1.
@@ -117,6 +111,17 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 <b>TRIPLE TRIAD MENU PLUS (Standalone)</b> - gives the Triple Triad menu an overhaul using the Feral Camera system.
 <br>Versions: v21.1 and v22.
 * Latest Release: 1.2: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/TripleTriadMenuPlus)
+
+***
+## _NOT PLUGINS_
+
+### <u>Graphic Packs</u>
+
+<b>COLOUR MATCHED 'MON ICONS (Graphic Pack)</b> - recolours the default PE v21.1 icon sprites (ripped from the games, which use a limited palette) to match the correct front sprite colours. 
+* Latest Release: 1.3: [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/IconColourMatching) / [Image Gallery](https://github.com/jondevarthur/feraltrainer/wiki/Colour-Matching-Image-Gallery) <br>
+
+<b>EXPANDED EGGS</b> - a graphic pack of new egg graphics (main and icon) for Pokemon. 
+* Latest Release: 1.151(Kanto). [Download and Info](https://github.com/jondevarthur/feraltrainer/releases/tag/ExpandedEggs) / [Gallery](https://github.com/jondevarthur/feraltrainer/wiki/Expanded-Eggs-%E2%80%90-Gallery)
 
 ***
 **Ideas I'm playing with but are not in the release pipeline and may never happen so are free to a good home (no further than just some on-paper sketching of how they might work - feel free to DM me on reddit or Eevee Expo if you'd like my notes):**<br>
