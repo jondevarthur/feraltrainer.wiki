@@ -10,8 +10,6 @@
 **Move Reminder Generics [v21.1 & v22]<br>  [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/MoveReminderGenerics)**<br>
 **Transfer Plus [v21.1 & v22]<br> [Download and Install](https://github.com/jondevarthur/feraltrainer/releases/tag/TransferPlus)**<br>
 **Eggs Plus [v21.1 & v22]<br> [Download and Install](https://github.com/jondevarthur/feraltrainer/releases/tag/EggsPlus)**<br>
-**Color Matched Pokemon Icons [Graphic Pack]<br> [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/IconColourMatching)**<br>
-**Expanded Eggs [Graphic Pack]<br>[Download and Info](https://github.com/jondevarthur/feraltrainer/releases/tag/ExpandedEggs) - [Gallery](https://github.com/jondevarthur/feraltrainer/wiki/Expanded-Eggs-%E2%80%90-Gallery)**<br>
 ### New Features
 **Dex Art [v21.1 & v22]<br>[Download and Documentation](https://github.com/jondevarthur/feraltrainer/releases/tag/DexArt)**<br>
 **Keyring [v21.1 & v22]<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Keyring-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Keyring)**<br>
@@ -20,3 +18,7 @@
 **Hall Of Fame Plus [v21.1]<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Hall-Of-Fame-Plus-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/HallOfFamePlus)**<br>
 **Load Screen Plus [v21.1]<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/LoadScreenPlus-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/LoadScreenPlus)**<br>
 **Triple Triad Menu Plus [v21.1]<br> [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Triple-Triad-Menu-Plus-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/TripleTriadMenuPlus)**
+## Not Plugins
+### Graphic Packs
+**Color Matched Pokemon Icons [Graphic Pack]<br> [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/IconColourMatching)**<br>
+**Expanded Eggs [Graphic Pack]<br>[Download and Info](https://github.com/jondevarthur/feraltrainer/releases/tag/ExpandedEggs) - [Gallery](https://github.com/jondevarthur/feraltrainer/wiki/Expanded-Eggs-%E2%80%90-Gallery)**<br>
