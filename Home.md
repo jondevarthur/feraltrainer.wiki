@@ -85,7 +85,7 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 
 <b>MOVE REMINDER PLUS (Standalone)</b> - moves consumable trading for Move Reminders into the menu itself, bypassing the need for the NPC to do independent checks.
 <br>Versions: v21.1 and v22.
-* Latest Release: 1.0: [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/MoveRelearnerPlus)<br>
+* Latest Release: 1.1 (1.0 for v21.1): [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/MoveRelearnerPlus)<br>
 
 <b>MOVE REMINDER GENERICS (Standalone)</b> - defines generic moves (based on select criteria) that are automatically added to the possible move pool when using the Move Reminder.
 <br>Versions: v21.1 and v22.
