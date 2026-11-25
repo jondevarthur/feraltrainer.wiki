@@ -90,6 +90,10 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 <br>Versions: v21.1 and v22.
 * Latest Release: 1.0: [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/MoveRelearnerPlus)<br>
 
+<b>MOVE REMINDER GENERICS (Standalone)</b> - defines generic moves (based on select criteria) that are automatically added to the possible move pool when using the Move Reminder.
+<br>Versions: v21.1 and v22.
+* Latest Release: 1.0: [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/MoveReminderGenerics)<br>
+
 <b>TRANSFER PLUS (Standalone)</b> - slight tweak to the default Essentials transfer handling that incorporates built-in 'location splashes', in the vein of FR/LG.
 <br>Versions: v21.1 and v22.
 * Latest Release: 1.0.1: [Files and Install Info](https://github.com/jondevarthur/feraltrainer/releases/tag/TransferPlus)<br>
