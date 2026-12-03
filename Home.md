@@ -67,7 +67,7 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 ***
 ## _OTHER PLUGINS_
 
-### <u>New Features</u>
+### <u>Redone Menus</u>
 <b>pPhone 22 (Standalone)</b> - a simple Phone menu for v22 only, with wallpapers, themes and notifications.
 <br>Versions: v22.
 * Latest Release: 1.2: [Download and Information](https://github.com/jondevarthur/feraltrainer/releases/tag/pPhone)
