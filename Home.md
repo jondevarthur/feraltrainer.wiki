@@ -1,7 +1,7 @@
 _v22 of Essentials is here! New plugins will support both on release, at least until v22 is more established and becomes the 'common' version. All plugins have had v22 versions added, except where I have made the deliberate decision not to port them._
 
 <p align="center">
-JUMP TO: <b><a href =https://github.com/jondevarthur/feraltrainer/wiki#new-features>NEW FEATURES</a> | <a href = https://github.com/jondevarthur/feraltrainer/wiki#quality-of-life>QUALITY OF LIFE</a> | <a href = https://github.com/jondevarthur/feraltrainer/wiki#neglected-menu-updates>NEGLECTED MENUS</a> | <a href = https://github.com/jondevarthur/feraltrainer/wiki#graphic-packs>GRAPHICS PACKS</a></b>
+JUMP TO: <b><a href =https://github.com/jondevarthur/feraltrainer/wiki#new-features>NEW FEATURES</a> | <a href = https://github.com/jondevarthur/feraltrainer/wiki#redone-menus>REDONE MENUS</a> | <a href = https://github.com/jondevarthur/feraltrainer/wiki#quality-of-life>QUALITY OF LIFE</a> | <a href = https://github.com/jondevarthur/feraltrainer/wiki#neglected-menu-updates>NEGLECTED MENUS</a> | <a href = https://github.com/jondevarthur/feraltrainer/wiki#graphic-packs>GRAPHICS PACKS</a></b>
 
 <img 
     alt="FERAL TRAINER" src="https://github.com/user-attachments/assets/51045292-cbc0-4175-a20b-2e8d54e6806b" /></p>
