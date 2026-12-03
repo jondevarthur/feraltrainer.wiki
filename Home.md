@@ -3,8 +3,8 @@ _v22 of Essentials is here! New plugins will support both on release, at least u
 <p align="center">
 JUMP TO: <b><a href =https://github.com/jondevarthur/feraltrainer/wiki#new-features>NEW FEATURES</a> | <a href = https://github.com/jondevarthur/feraltrainer/wiki#redone-menus>REDONE MENUS</a> | <a href = https://github.com/jondevarthur/feraltrainer/wiki#quality-of-life>QUALITY OF LIFE</a> | <a href = https://github.com/jondevarthur/feraltrainer/wiki#neglected-menu-updates>NEGLECTED MENUS</a> | <a href = https://github.com/jondevarthur/feraltrainer/wiki#graphic-packs>GRAPHICS PACKS</a></b>
 
-<img 
-    alt="FERAL TRAINER" src="https://github.com/user-attachments/assets/51045292-cbc0-4175-a20b-2e8d54e6806b" /></p>
+<img alt="FERAL TRAINER" src="https://github.com/user-attachments/assets/51045292-cbc0-4175-a20b-2e8d54e6806b" />
+</p>
 Feral Trainer is a comprehensive but modular set of Plugins for Pokemon Essentials v21.1 that add a number of RPG-friendly gameplay functions to help creators create different kinds of games. It consists of six plugins; all but one require the plugin Feral Terminal. One plugin, Feral Tamer, is a standalone and does not require any other plugins.
 
 ***
