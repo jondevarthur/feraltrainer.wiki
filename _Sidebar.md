@@ -5,7 +5,7 @@
 **Feral Camera [Graphic Pack]<br>[Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Feral-Camera-%E2%80%90-Setup) - [Demo Files](https://github.com/jondevarthur/feraltrainer/releases/tag/FeralCamera)**
 ## Other Plugins
 ### Redone Menus
-**pPhone 22 [v22]<br>[Download](https://github.com/jondevarthur/feraltrainer/releases/tag/pPhone)**<br>
+**pPhone 22 [v22]<br>[Download](https://github.com/jondevarthur/feraltrainer/releases/tag/pPhone) - [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/pPhone-22-%E2%80%90-Settings-and-Documentation)**<br>
 ### Quality of Life
 **Universal TM/HMs [v21.1 & v22]<br>  [Documentation](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) - [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/UniversalHMTM)**<br>
 **Move Reminder Plus [v21.1 & v22]<br>  [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/MoveRelearnerPlus)**<br>
