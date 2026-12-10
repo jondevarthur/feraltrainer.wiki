@@ -1,3 +1,5 @@
+<img width="1028" height="416" alt="pPhone 2 0" src="https://github.com/user-attachments/assets/1a86f184-c9ff-45ca-80c4-f1ac9c688a2d" />
+
 ### HOW IT WORKS:
 - A layered image (wallpaper, overlay, pause menu), placing a copy of the standard pause menu (now with icons) on top of a phone display.
   - These layered images can display themes and wallpapers of the players' choosing.
