@@ -5,39 +5,11 @@ JUMP TO: <b><a href =https://github.com/jondevarthur/feraltrainer/wiki#new-featu
 
 <img alt="FERAL TRAINER" src="https://github.com/user-attachments/assets/51045292-cbc0-4175-a20b-2e8d54e6806b" />
 </p>
-Feral Trainer is a comprehensive but modular set of Plugins for Pokemon Essentials v21.1 that add a number of RPG-friendly gameplay functions to help creators create different kinds of games. It consists of six plugins; all but one require the plugin Feral Terminal. One plugin, Feral Tamer, is a standalone and does not require any other plugins.
+Feral Trainer is a set of Plugins for Pokemon Essentials v21.1 that add a number of RPG-friendly gameplay functions to help creators create different kinds of games. 
 
 ***
 
-<img width="24" height="32" alt="bagPocket4" src="https://github.com/user-attachments/assets/4ff6568d-31a0-4248-bcd9-3300075490f7" /><b>  FERAL TERMINAL</b>
-
-_Required install - manages the other Feral Trainer plugins and adds many of their individual attributes, as well as some methods and scripts used across multiple other Feral Trainer plugins._  
-> _Current implementation status: v1.0 complete, pending release as part of Wave 2._
-* Initial Release: 1.0 (Green) - Release Date TBD, est. Nov/Dec 2026 (Wave 2)
-
-<img width="26" height="32" alt="bagPocket7" src="https://github.com/user-attachments/assets/381508e3-9c3d-45a3-9966-9845eb678f6d" /><b>  FERAL TERRAIN</b>
-
-_Expands terrain tags by introducing a number of new terrain tag functions including (but not limited to) Forced Movement, Splashes, Sinking (Marshes), Terrain Damage, Terrain-Handled Whirlpools, Pits and Ladders._ 
-> _Current implementation status: Large-scale bugfixes after migrating data-handling methods required; features implemented but rudimentary._
-* Initial Release: 1.0 (Gold) - Release Date TBD, est. Dec26/Jan 2027 (Wave 3)
-
-<img width="24" height="32" alt="bagPocket8" src="https://github.com/user-attachments/assets/a2324aa7-bf72-4496-b8e7-35c75db671ef" /><b>  FERAL TOOLS</b>
-
-_Adds environmental interactors in the form of tools to expand dungeon and general exploration functions, as well as additional Terrain Tags to support new functions those tools interact with. Includes (but not limited to) HM Replacers, Gathering Tools, Disguise Kits, Room Resets, Event Activators and Terrain Manipulators. Many are upgradable to expand functions mid-game._  
-> _Current implementation status: Large-scale bugfixes after migrating data-handling methods required; features implemented but rudimentary._
-* Initial Release: 1.0 (Ruby) - Release Date TBD, est. Jan/Feb 2027 (Wave 3)
-
-<img width="22" height="32" alt="bagPocket1" src="https://github.com/user-attachments/assets/4851fdc7-abc8-4945-8739-b01e62a0cc27" /><b>  FERAL TRADES</b>
-
-_Adds a multi-discipline 'blind' crafting system in the style of Star Ocean: The Second Story (i.e. based on the input item not desired output). Implements three varieties of crafting - Single Item (e.g. always Clay for Sculpting), Single Chosen Item (any metal from the bag for Metalwork) and Multiple Chosen Item (combining any two metals from the bag for Blacksmithing). Subvariants exist for Single Chosen Item: Item Duplication (input = output when successful), Item-based (each input has it's own set output list(s)) and Tier-based (multiple inputs contribute to the same output list(s))._  
-> _Current working status: final feature implementation (batch crafting, customisable levels) and bugfixes._
-* Initial Release: 1.0 (Diamond) - Release Date TBD, est. Nov/Dec 2026 (Wave 2)
-
-<img width="22" height="32" alt="bagPocket5" src="https://github.com/user-attachments/assets/8579e901-16f2-4340-aa7f-cf183bd87a29" /><b>  FERAL TRANSIT</b>
-
-_A menu-maker disguised as a build-your-own-Fly alternative. Designed primarily to build menus for systems like Ferries, Taxis and Subways, but robust enough to create Starter Selections, Wardrobes and other simple visual menus._ 
-> _Current working status: Basic 1.0 features implemented; bugfixes and feel testing._
-* Initial Release: 1.0 (Black) - Release Date TBD, est. Nov/Dec 2026 (Wave 2)
+_**I have made the difficult decision to pause development on Feral Trainer. I want to get back to working on my own fan game, and quality is suffering a bit by making plugins designed for everyone and not the specific situations I need. Feral Trainer will return! Development will continue on existing plugins, and new plugins will still be released as I make cool features for my game. For now though, the planned features of Feral Trainer will be implemented and tested in my game first - and then made modular and released wider. Watch this space.**_
 
 <img width="24" height="32" alt="bagPocket6" src="https://github.com/user-attachments/assets/03ccb1d5-3dd9-4a45-825c-d2afde5384fb" /><b>  FERAL TALENTS</b>
 
