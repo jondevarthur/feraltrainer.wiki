@@ -11,12 +11,6 @@ Feral Trainer is a set of Plugins for Pokemon Essentials v21.1 that add a number
 
 _**I have made the difficult decision to pause development on Feral Trainer. I want to get back to working on my own fan game, and quality is suffering a bit by making plugins designed for everyone and not the specific situations I need. Feral Trainer will return! Development will continue on existing plugins, and new plugins will still be released as I make cool features for my game. For now though, the planned features of Feral Trainer will be implemented and tested in my game first - and then made modular and released wider. Watch this space.**_
 
-<img width="24" height="32" alt="bagPocket6" src="https://github.com/user-attachments/assets/03ccb1d5-3dd9-4a45-825c-d2afde5384fb" /><b>  FERAL TALENTS</b>
-
-_A Trainer Card alternative built around adding additional stats and information to the game, with integrated Badge views, a reputation system with tracking and level tracking for Feral Trades. Designed to handle the default Essentials stats and FT suite data primarily but easily modified to add whatever info you like._  
-> _Current working status: Basic features implemented and tested, implementing final rounds of compatible stat blocks before testing._
-* Initial Release: 1.0 (X) - Release Date TBD, est. Nov/Dec 2026 (Wave 2)
-
 <img width="22" height="32" alt="bagPocket3" src="https://github.com/user-attachments/assets/03cba88a-4431-47dd-9bac-6aa739ff3bf2" /> <b>  FERAL TAMER 
 (Standalone)</b>
 
