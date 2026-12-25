@@ -1,4 +1,4 @@
-A simple plugin that makes select TM/HM moves universally learnable without adding them to the Pokemon's tutor moves list. [Download Link](https://github.com/jondevarthur/feraltrainer/releases/tag/Standalone).
+A simple plugin that makes select TM/HM moves universally learnable without adding them to the Pokemon's tutor moves list. [Download Link](https://github.com/jondevarthur/feraltrainer/releases/tag/UniversalHMTM).
 
 Modifies:
 * class Pokemon
