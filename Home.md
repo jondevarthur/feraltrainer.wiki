@@ -55,7 +55,7 @@ _A basic, standalone equipment setup for your Pokemon! Adds a new equipment defi
 
 <b>UNIVERSAL HM/TMS (Standalone)</b> - makes it possible to designate moves as universally learnable rather than requiring them be present in every Pokemon's TutorMoves list.
 <br>Versions: v21.1 and v22.
-* Latest Release: 1.0: [Information](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) / [Download](https://github.com/jondevarthur/feraltrainer/releases/tag/Standalone)<br>
+* Latest Release: 2.0: [Download](https://github.com/jondevarthur/feraltrainer/wiki/Universal-HM-TMs-(Standalone-Release)) 
 
 <b>MOVE REMINDER PLUS (Standalone)</b> - moves consumable trading for Move Reminders into the menu itself, bypassing the need for the NPC to do independent checks.
 <br>Versions: v21.1 and v22.
